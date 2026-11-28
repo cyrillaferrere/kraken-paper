@@ -34,3 +34,9 @@ Format d'une entrée : date (Paris), titre, source, constat, conclusion, suite.
 - **RSI < 30** : c'est un modulateur d'exécution (acheter plus progressivement, plus bas, plus petit), **pas un détecteur de creux**. Un marché peut rester survendu longtemps.
 - **Conclusion** : fractionner les entrées (plusieurs ordres limites étagés plutôt qu'un seul niveau), avec stop et objectif sur chaque morceau.
 - **Suite** : backtest à faire sur l'historique Kraken (bougies 4 h et 1 j) avant d'en faire une règle.
+
+
+## Leçon du 28/11 : revoir la pertinence de chaque ordre à chaque session
+
+- **Constat** : des paliers SOL (60) et XRP (0,82) posés le 20/11 sont restés 8 jours sans réévaluation, loin du cours, dont un sous 1,5 de gain/risque net (XRP 0,82 vers 0,95 ≈ 1,20).
+- **Règle** : à chaque session, tout ordre de plus de 3 jours ou à plus de 10 % du cours est réévalué sur les supports et résistances du moment (recalé, gardé avec justification, ou annulé) ; tout ordre sous 1,5 de gain/risque est corrigé ou annulé dans la même session.
