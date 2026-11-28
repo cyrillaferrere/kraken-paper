@@ -1,0 +1,59 @@
+{
+ "id": "2026-11-28-21h45",
+ "timestamp": "2026-11-28T21:45:00+01:00",
+ "rationale": "Ce que je vois : SOL 70,44 (plus haut 24 h 72,20, plus bas 70,05), sous sa MA20 journalière 74,20, tendance de fond encore baissière. Plancher 14 et 30 jours 64,81 (21/11, gros volume), retesté en creux plus haut à 65,77 le 25/11, puis rebond à 73,82. XRP 0,937 (plus haut 24 h 0,955, plus bas 0,933), sous sa MA20 journalière 0,970. Plancher 14 et 30 jours 0,859 (21/11), retesté en creux plus haut à 0,888 le 25/11. Les paliers SOL à 60 et XRP à 0,82 datent du 20/11 : il faudrait encore 15 % et 12 % de baisse, et le palier XRP à 0,82 n'offre que 1,20 net vers 0,95, sous la règle de 1,5. Ce que je fais : poche moyen terme, j'annule O0043 et O0046, je les remplace sur les supports actuels, stop commun inchangé. SOL : 150 USDC à 65,50 (juste sous le creux plus haut du 25/11 à 65,77, au-dessus du plancher 64,81), stop 53, sorties moitié à 88 et reste à 96 (ancien palier de soutien de début novembre, devenu résistance). Gain/risque net ≈ 1,72 aux frais actuels vers 88, ≈ 1,65 aux frais prudents. XRP : 100 USDC à 0,88 (juste sous le creux plus haut du 25/11 à 0,888, au-dessus du plancher 0,859), stop 0,72, sorties moitié à 1,15 et reste à 1,25. Gain/risque net ≈ 1,61 aux frais actuels vers 1,15, ≈ 1,53 aux frais prudents. Je garde O0044 à 57 et O0047 à 0,78. Pas de point mort automatique tant que ces achats plus bas restent ouverts. Pas de trade court terme. Réserve intacte, notionnel inchangé. Pourquoi : rapprocher les entrées sous le cours, comme le 24/11 sur BTC et ETH, sans courir après le prix et sans resserrer les stops. Les anciens objectifs 72 et 0,95 seraient trop proches pour un palier plus haut et casseraient le 1,5 ; 88 et 1,15 visent la zone de rupture de début novembre. Revue globale par crypto : BTC stop 50 000 sous 56 800 / 55 000 / 53 500, ETH stop 1 350 sous 1 580 / 1 500 / 1 430, SOL stop 53 sous 65,50 / 57, XRP stop 0,72 sous 0,88 / 0,78, LINK 8,85 stop 8,40 ; aucun stop au-dessus d'un achat en attente. Ce que j'apprends : un palier moyen terme laissé trop loin sous le cours, avec un premier objectif trop proche, ne remplit ni l'exposition ni la règle de 1,5 ; le recaler sur un support actuel en relevant les sorties, tout en gardant le palier profond et le stop commun, remet l'ordre dans le marché sans acheter la baisse en cours.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0043"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0046"
+  },
+  {
+   "type": "place_limit",
+   "pair": "SOLUSDC",
+   "side": "buy",
+   "quote_amount": 150,
+   "price": 65.5,
+   "stop_loss": 53,
+   "take_profits": [
+    {
+     "price": 88,
+     "fraction": 0.5
+    },
+    {
+     "price": 96,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "XRPUSDC",
+   "side": "buy",
+   "quote_amount": 100,
+   "price": 0.88,
+   "stop_loss": 0.72,
+   "take_profits": [
+    {
+     "price": 1.15,
+     "fraction": 0.5
+    },
+    {
+     "price": 1.25,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "21h45 : poche moyen terme, paliers SOL 60 et XRP 0,82 annulés et remplacés sur les supports actuels. SOL 150 USDC à 65,50, stop 53, sorties 88 / 96. XRP 100 USDC à 0,88, stop 0,72, sorties 1,15 / 1,25. Paliers 57 et 0,78 conservés. Compartiment medium, pas de point mort automatique. Pas de court terme. Notionnel et réserve inchangés."
+  }
+ ]
+}
