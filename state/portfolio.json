@@ -135,7 +135,27 @@
       "entry_price": 57366.1028353071,
       "breakeven_after_tp1": false,
       "tp_filled": 1,
-      "compartment": "medium"
+      "compartment": "medium",
+      "pending_exits": {
+        "active_from": 1795940100,
+        "action": {
+          "take_profits": [
+            {
+              "price": 70000.0,
+              "fraction": 0.5
+            },
+            {
+              "price": 75000.0,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 50000.0,
+        "breakeven_after_tp1": false,
+        "entry_price": 57366.1028353071,
+        "parent": "2026-11-29-09h15",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0060",
@@ -270,33 +290,6 @@
       "breakeven_after_tp1": false
     },
     {
-      "id": "O0066",
-      "pair": "LINKUSDC",
-      "side": "buy",
-      "qty": 28.13604339,
-      "price": 8.85,
-      "stop_loss": 8.4,
-      "take_profit": null,
-      "created": "2026-11-25T20:07:04+01:00",
-      "active_from": 1795633800,
-      "parent": null,
-      "decision_id": "2026-11-25-20h10",
-      "compartment": "short",
-      "take_profits": [
-        {
-          "price": 9.48,
-          "fraction": 0.5,
-          "qty": 14.06802169
-        },
-        {
-          "price": 10.1,
-          "fraction": 0.5,
-          "qty": 14.0680217
-        }
-      ],
-      "breakeven_after_tp1": true
-    },
-    {
       "id": "O0067",
       "pair": "SOLUSDC",
       "side": "buy",
@@ -349,6 +342,33 @@
         }
       ],
       "breakeven_after_tp1": false
+    },
+    {
+      "id": "O0069",
+      "pair": "LINKUSDC",
+      "side": "buy",
+      "qty": 28.13604339,
+      "price": 8.85,
+      "stop_loss": 8.4,
+      "take_profit": null,
+      "created": "2026-11-29T09:14:16+01:00",
+      "active_from": 1795940100,
+      "parent": null,
+      "decision_id": "2026-11-29-09h15",
+      "compartment": "short",
+      "take_profits": [
+        {
+          "price": 9.68,
+          "fraction": 0.5,
+          "qty": 14.06802169
+        },
+        {
+          "price": 10.1,
+          "fraction": 0.5,
+          "qty": 14.0680217
+        }
+      ],
+      "breakeven_after_tp1": true
     }
   ],
   "closed_trades": [
@@ -1003,13 +1023,14 @@
     "2026-11-26-21h05",
     "2026-11-27-22h10",
     "2026-11-28-18h10",
-    "2026-11-28-21h45"
+    "2026-11-28-21h45",
+    "2026-11-29-09h15"
   ],
   "last_decision": {
-    "id": "2026-11-28-21h45",
-    "timestamp": "2026-11-28T21:45:00+01:00",
-    "rationale": "Ce que je vois : SOL 70,44 (plus haut 24 h 72,20, plus bas 70,05), sous sa MA20 journalière 74,20, tendance de fond encore baissière. Plancher 14 et 30 jours 64,81 (21/11, gros volume), retesté en creux plus haut à 65,77 le 25/11, puis rebond à 73,82. XRP 0,937 (plus haut 24 h 0,955, plus bas 0,933), sous sa MA20 journalière 0,970. Plancher 14 et 30 jours 0,859 (21/11), retesté en creux plus haut à 0,888 le 25/11. Les paliers SOL à 60 et XRP à 0,82 datent du 20/11 : il faudrait encore 15 % et 12 % de baisse, et le palier XRP à 0,82 n'offre que 1,20 net vers 0,95, sous la règle de 1,5. Ce que je fais : poche moyen terme, j'annule O0043 et O0046, je les remplace sur les supports actuels, stop commun inchangé. SOL : 150 USDC à 65,50 (juste sous le creux plus haut du 25/11 à 65,77, au-dessus du plancher 64,81), stop 53, sorties moitié à 88 et reste à 96 (ancien palier de soutien de début novembre, devenu résistance). Gain/risque net ≈ 1,72 aux frais actuels vers 88, ≈ 1,65 aux frais prudents. XRP : 100 USDC à 0,88 (juste sous le creux plus haut du 25/11 à 0,888, au-dessus du plancher 0,859), stop 0,72, sorties moitié à 1,15 et reste à 1,25. Gain/risque net ≈ 1,61 aux frais actuels vers 1,15, ≈ 1,53 aux frais prudents. Je garde O0044 à 57 et O0047 à 0,78. Pas de point mort automatique tant que ces achats plus bas restent ouverts. Pas de trade court terme. Réserve intacte, notionnel inchangé. Pourquoi : rapprocher les entrées sous le cours, comme le 24/11 sur BTC et ETH, sans courir après le prix et sans resserrer les stops. Les anciens objectifs 72 et 0,95 seraient trop proches pour un palier plus haut et casseraient le 1,5 ; 88 et 1,15 visent la zone de rupture de début novembre. Revue globale par crypto : BTC stop 50 000 sous 56 800 / 55 000 / 53 500, ETH stop 1 350 sous 1 580 / 1 500 / 1 430, SOL stop 53 sous 65,50 / 57, XRP stop 0,72 sous 0,88 / 0,78, LINK 8,85 stop 8,40 ; aucun stop au-dessus d'un achat en attente. Ce que j'apprends : un palier moyen terme laissé trop loin sous le cours, avec un premier objectif trop proche, ne remplit ni l'exposition ni la règle de 1,5 ; le recaler sur un support actuel en relevant les sorties, tout en gardant le palier profond et le stop commun, remet l'ordre dans le marché sans acheter la baisse en cours.",
-    "applied": "2026-11-28T21:45:11+01:00"
+    "id": "2026-11-29-09h15",
+    "timestamp": "2026-11-29T09:15:00+01:00",
+    "rationale": "Ce que je vois : dimanche matin calme, BTC 59 300 (stable sur 24 h, −3,1 % sur 7 jours), toujours sous sa MA20 journalière (63 600), plancher 3 mois 55 116 (19/11). ETH 1 646 (−4,3 % sur 7 jours), SOL 70,8 et XRP 0,928 à plat sur 7 jours, donc un peu plus forts que BTC, mais sous leur MA20 journalière et sans pic de volume ni clôture de confirmation. LINK 9,28, +5,4 % sur 7 jours, nettement plus fort que BTC, creux plus haut à 9,00 le 28/11 au-dessus du plancher 8,45 du 25/11 (gros volume), résistance 9,55 à 9,70 (23/11 et 27/11). Revue de pertinence aux frais actuels (0,22 / 0,38 %) et 0,2 % de glissement sur stop : la position BTC moyen terme (PRU 57 366, stop 50 000, sortie 68 000) n'offre que ≈ 1,33 de gain/risque, sous la règle de 1,5 ; l'achat LINK O0066 (8,85, stop 8,40) n'offre que ≈ 1,1 vers son TP1 à 9,48. Tout le reste passe : BTC 56 800 ≈ 1,51, 55 000 ≈ 2,3, 53 500 ≈ 3,5 ; ETH position et 1 580 ≈ 1,5, 1 500 ≈ 2,7, 1 430 ≈ 5,3 ; SOL 65,50 ≈ 1,7, 57 ≈ 3,2 ; XRP 0,88 ≈ 1,6, 0,78 ≈ 2,4. Ce que je fais : poche moyen terme, sorties de la position BTC passées de 68 000 en bloc à moitié à 70 000 et reste à 75 000 (le plan des trois poches), stop commun 50 000 inchangé, pas de point mort tant que les paliers plus bas sont ouverts ; gain/risque TP1 ≈ 1,59. Poche court terme, j'annule O0066 et je repose 250 USDC sur LINK à 8,85 (au-dessus du plancher 8,45), stop 8,40 inchangé, moitié à 9,68 (juste sous la résistance 9,70 du 27/11) et reste à 10,10, point mort après TP1 ; gain/risque TP1 ≈ 1,52. Je garde tous les autres paliers, revus hier soir et toujours sur des supports valables (SOL 57 et XRP 0,78 restent les paliers profonds sous les planchers 64,81 et 0,859, gain/risque élevé). Pas de nouveau trade court terme : pas de confirmation sur BTC, ETH, SOL ni XRP. Réserve intacte. Revue globale par crypto : BTC stop 50 000 sous 56 800 / 55 000 / 53 500, ETH stop 1 350 sous 1 580 / 1 500 / 1 430, SOL stop 53 sous 65,50 / 57, XRP stop 0,72 sous 0,88 / 0,78, LINK stop 8,40 sous 8,85 ; aucun stop au-dessus d'un achat en attente. Pourquoi : un objectif trop proche d'un PRU avec un stop large casse la règle de 1,5 ; mieux vaut viser la zone de résistance suivante que resserrer le stop en pleine baisse. Ce que j'apprends : le gain/risque d'une position doit être recalculé quand le PRU ou les frais changent, pas seulement à la pose de l'ordre ; et un TP1 placé juste sous la première résistance doit quand même laisser 1,5 de marge, sinon il faut viser la résistance suivante.",
+    "applied": "2026-11-29T09:14:16+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1071,10 +1092,10 @@
     "LINKUSDC": 1795935600
   },
   "last_prices": {
-    "XBTUSDC": 59297.44,
-    "ETHUSDC": 1646.54,
-    "SOLUSDC": 70.81,
-    "XRPUSDC": 0.92873,
+    "XBTUSDC": 59262.72,
+    "ETHUSDC": 1646.06,
+    "SOLUSDC": 70.77,
+    "XRPUSDC": 0.9274,
     "LINKUSDC": 9.28413
   },
   "benchmark": {
@@ -1086,11 +1107,11 @@
   "fees_total": 66.802322,
   "realized_pnl": -228.494478,
   "seq": {
-    "order": 68,
+    "order": 69,
     "trade": 32
   },
-  "last_cycle": "2026-11-29T09:09:19+01:00",
-  "last_cycle_ts": 1795939759,
+  "last_cycle": "2026-11-29T09:14:16+01:00",
+  "last_cycle_ts": 1795940056,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1098,11 +1119,11 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1795939200,
-    "SOLUSDC": 1795939200,
-    "XBTUSDC": 1795939200,
-    "XRPUSDC": 1795939200,
-    "LINKUSDC": 1795939200
+    "ETHUSDC": 1795939500,
+    "SOLUSDC": 1795939500,
+    "XBTUSDC": 1795939500,
+    "XRPUSDC": 1795939500,
+    "LINKUSDC": 1795939500
   },
   "engine_version": "0.2.2",
   "price_move_watch": {
