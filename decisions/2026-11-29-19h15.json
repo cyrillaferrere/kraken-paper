@@ -1,0 +1,15 @@
+{
+ "id": "2026-11-29-19h15",
+ "timestamp": "2026-11-29T19:15:00+01:00",
+ "rationale": "Ce que je vois : rebond de dimanche soir sur faibles volumes. BTC 60 070 (+1,3 % sur 24 h, −1,8 % sur 7 jours), creux plus haut à 58 230 ce midi au-dessus de 57 100 (7 jours) et du plancher 3 mois 55 116, mais toujours sous sa MA20 journalière (63 640) et sans pic de volume (volume du jour ≈ 0,4 fois la moyenne). ETH 1 657 (−3,7 % sur 7 jours), plus faible que BTC. SOL 71,9 (+1,8 % sur 7 jours) et XRP 0,943 (+1,7 %) un peu plus forts que BTC avec des creux plus hauts, mais sous leur MA20 et sans volume. LINK 9,25 revient pile sur sa MA20 (9,24), creux plus hauts 8,45 puis 8,96, volume faible. Revue globale et de pertinence (frais 0,22 / 0,38 %, glissement stop 0,2 %) : aucune exécution depuis 9h15. Ordres de plus de 3 jours ou à plus de 10 % du cours : BTC 53 500 (−10,9 %) reste le palier sous le plancher 3 et 6 mois 55 116, gain/risque ≈ 3,5 ; ETH 1 430 (−13,7 %) et 1 500 (−9,5 %) restent les paliers de chute sous le plancher 6 mois 1 507, ≈ 5,3 et 2,7 ; SOL 57 (−20,7 %) reste le palier de krach sous le plancher 6 mois 60,18, ≈ 3,2 ; XRP 0,78 (−17 %) reste le palier sous le plancher 3 mois 0,859, ≈ 2,4 ; BTC 56 800 et 55 000, ETH 1 580 inchangés et valides (≈ 1,5 à 2,3). SOL 65,50, XRP 0,88 (posés hier) et LINK 8,85 (ce matin) restent sur leurs supports. Aucun stop au-dessus d'un achat en attente. Ce que je fais : aucune modification d'ordre, je garde tout. Pas de nouveau trade court terme. Pourquoi : un rebond du dimanche sans volume n'est pas une confirmation ; un achat BTC proche du cours avec le stop commun 50 000 ne passe pas 1,5 de gain/risque, et remonter ce stop serait le resserrer en tendance baissière. Ce que j'apprends : les paliers profonds moyen terme sur SOL, XRP, BTC et ETH empêchent aussi tout trade court terme sur ces cryptos (le stop court terme devrait passer sous le palier le plus bas) ; la poche court terme dépend donc de LINK ou d'un signal assez fort pour justifier un stop très large.",
+ "actions": [
+  {
+   "type": "note",
+   "text": "19h15 : revue de pertinence, tous les ordres gardés (paliers profonds justifiés sous les planchers 3 et 6 mois), aucun nouveau trade : rebond du dimanche sans volume ni clôture au-dessus de la MA20."
+  },
+  {
+   "type": "note",
+   "text": "Mini-bilan du 29/11 : portefeuille 6 414,93 USDC, −2,9 % depuis le départ (6 606,42) contre −12,6 % pour le BTC gardé (5 774,51 USDC), soit +9,7 points d'avance. Sur 24 h : +0,1 % contre +1,0 % pour le BTC gardé (on est surtout en cash quand le marché rebondit). Frais cumulés 66,80 USDC, résultat réalisé −228,49 USDC (pertes surtout des 14 et 17/11), aucune exécution aujourd'hui. Poche moyen terme : BTC 0,01131 au PRU 57 366 (+31 USDC latents) et ETH 0,0949 au PRU 1 578 (+7 USDC latents). Poche court terme : vide, achat LINK 8,85 en attente. Réserve intacte, environ 87 % en cash. Ce qui marche : ne pas acheter la baisse sans confirmation a préservé l'avance sur le BTC gardé. Ce qui ne marche pas : trop de cash, le portefeuille ne profite pas des rebonds."
+  }
+ ]
+}
