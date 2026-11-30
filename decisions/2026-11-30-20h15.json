@@ -1,0 +1,15 @@
+{
+ "id": "2026-11-30-20h15",
+ "timestamp": "2026-11-30T20:15:00+01:00",
+ "rationale": "Ce que je vois : lente glissade de lundi sur faibles volumes. BTC 58 250 (−2,7 % sur 3 jours, −4,8 % sur 7 jours), sous sa MA20 journalière (63 630), plus bas 4h successifs 58 410 puis 58 185, volume du jour ≈ 0,5 fois la moyenne ; au-dessus du plus bas 7 jours 57 100 et du plancher 3 mois 55 116. ETH 1 628 (−4,8 % sur 7 jours), aussi faible que BTC. SOL 70,35 (−2,3 %) et XRP 0,924 (−1,4 %) un peu plus forts que BTC mais sous leur MA20 et sans volume. LINK 9,01 (stable sur 7 jours, −3,8 % sur 3 jours) repasse sous sa MA20 (9,24). Aucun marqueur de rebond confirmé (ni pic de volume ni clôture au-dessus de la MA20). Revue globale et de pertinence (frais 0,22 / 0,38 %, glissement stop 0,2 %) : aucune exécution depuis le 23/11. Ordres de plus de 3 jours ou à plus de 10 % du cours, réévalués : BTC 56 800 (−2,5 %), 55 000 et 53 500 restent les paliers autour du plus bas 7 jours et sous le plancher 3 mois 55 116, gain/risque ≈ 1,6 à 3,5 ; ETH 1 580, 1 500 et 1 430 restent sur et sous le plancher 30/90 jours 1 537, ≈ 1,6 à 5,3 ; SOL 57 (−19 %) palier de krach sous le plancher 3 mois 64,81, ≈ 3,2 ; XRP 0,78 (−16 %) palier sous le plancher 3 mois 0,859, ≈ 2,4 ; SOL 65,50 et XRP 0,88 (28/11) et LINK 8,85 court terme (29/11, ≈ 1,7) restent sur leurs supports. Positions BTC (PRU 57 366) et ETH (PRU 1 578) en léger gain latent, stops larges 50 000 et 1 350 sous les vrais planchers, objectifs inchangés. Aucun stop au-dessus d'un achat en attente. Ce que je fais : aucune modification d'ordre, aucun nouveau trade. Pourquoi : acheter une baisse lente sans confirmation est exactement l'erreur du 14/11 ; les paliers déjà posés captent une poursuite de la baisse vers les planchers ; remonter un stop maintenant serait le resserrer en pleine baisse. Ce que j'apprends : en marché qui glisse sans volume, la patience coûte peu (−0,5 % sur 24 h contre −3,7 % pour le BTC gardé). Poches : tous les ordres BTC, ETH, SOL, XRP sont moyen terme, LINK est court terme, réserve intacte.",
+ "actions": [
+  {
+   "type": "note",
+   "text": "20h15 : revue de pertinence, tous les ordres gardés (paliers justifiés sur les planchers 7 jours, 30 jours et 3 mois, gain/risque ≥ 1,5), aucun nouveau trade : glissade lente sans volume ni clôture au-dessus de la MA20."
+  },
+  {
+   "type": "note",
+   "text": "Mini-bilan du 30/11 : portefeuille 6 393,19 USDC, −3,2 % depuis le départ (6 606,42) contre −15,1 % pour le BTC gardé (5 611,62 USDC), soit +11,8 points d'avance. Sur 24 h : −0,5 % contre −3,7 % pour le BTC gardé. Frais cumulés 66,80 USDC (aucun aujourd'hui), résultat réalisé −228,49 USDC inchangé, aucune exécution aujourd'hui. Poche moyen terme : BTC 0,01131 au PRU 57 366 (≈ +10 USDC latents) et ETH 0,0949 au PRU 1 578 (≈ +5 USDC latents). Poche court terme : vide, achat LINK 8,85 en attente. Réserve intacte, environ 87 % en cash. Ce qui marche : le cash protège bien dans la baisse. Ce qui ne marche pas : aucune position nouvelle depuis une semaine, peu d'apprentissage en direct."
+  }
+ ]
+}
