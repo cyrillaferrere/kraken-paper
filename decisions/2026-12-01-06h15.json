@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-01-06h15",
+ "timestamp": "2026-12-01T06:15:00+01:00",
+ "rationale": "Ce que je vois : rebond de BTC dans la nuit. Mèche basse à 57 828 (creux plus haut que le plus bas 7 jours 57 103), puis bougie 4h de reprise sur un volume environ deux fois la moyenne, BTC 60 455 (+1,9 % sur 3 jours), encore sous la MA20 journalière 62 920. ETH 1 697 (+3,1 % sur 3 jours) suit BTC. SOL 73,38 repasse au-dessus de sa MA20 (72,89) avec des creux de plus en plus hauts (64,81, 65,77, 69,10, 70,15, 71,81), plus fort que BTC sur 7 jours (+5,4 % contre +1,2 %). LINK 9,36 au-dessus de sa MA20, range 8,95–9,70. Signal moyen terme BTC : plancher 57 100–57 800, deux marqueurs (creux plus haut, longue mèche basse) et confirmation par pic de volume. Revue globale et de pertinence (frais 0,22 / 0,38 %, glissement stop 0,2 %) : le palier BTC 56 800 (posé le 24/11) est trop loin pour profiter du rebond alors que la poche moyen terme n'est investie qu'à environ un tiers ; le palier BTC 53 500 (−11,5 %, plus de 3 jours) faisait double emploi et aurait été au-dessus d'un stop resserré. Ce que je fais : poche moyen terme BTC, j'annule O0060 (56 800) et O0062 (53 500) et je pose un palier de 600 USDC à 59 300, juste au-dessus du support 4h 59 190–59 225 ; je remonte le stop du groupe BTC moyen terme de 50 000 à 52 800, sous le plancher 3 mois 55 116 et sous le palier 55 000 conservé (O0061, stop aligné par le groupe), sorties inchangées 70 000 (moitié) puis 75 000. Gain/risque net depuis le PRU actuel 57 366 ≈ 2,4 ; après exécution à 59 300 (PRU ≈ 58 300) ≈ 1,9 ; palier seul depuis 59 300 ≈ 1,6. Le stop n'est relevé qu'en phase de rebond, pas en pleine baisse, et reste sous tous les achats en attente. Gardés en le justifiant : ETH 1 580 / 1 500 / 1 430 sur et sous le plancher 30/90 jours 1 537 ; SOL 65,50 et 57, XRP 0,88 et 0,78 paliers de krach sous les planchers 3 mois ; LINK 8,85 court terme (29/11) sous le bas du range 8,95, TP1 9,68 sous la résistance 9,70, ≈ 1,5. Pas de trade court terme SOL : son stop devrait rester sous le palier moyen terme 65,50 (règle du 17/11), trop large pour un trade de quelques jours. Pourquoi : avoir une vraie position BTC sur un signal confirmé plutôt que rester à 87 % en cash. Ce que j'apprends : vérifier si un pic de volume 4h tient à la clôture journalière. Poches : BTC, ETH, SOL, XRP moyen terme, LINK court terme, réserve intacte.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0060"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0062"
+  },
+  {
+   "type": "place_limit",
+   "pair": "XBTUSDC",
+   "side": "buy",
+   "quote_amount": 600,
+   "price": 59300,
+   "stop_loss": 52800,
+   "take_profits": [
+    {
+     "price": 70000,
+     "fraction": 0.5
+    },
+    {
+     "price": 75000,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "update_exits",
+   "pair": "XBTUSDC",
+   "stop_loss": 52800,
+   "take_profits": [
+    {
+     "price": 70000,
+     "fraction": 0.5
+    },
+    {
+     "price": 75000,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "06h15 : rebond BTC confirmé (creux plus haut 57 828, mèche basse, pic de volume 4h). Poche moyen terme : paliers BTC 56 800 et 53 500 annulés, nouveau palier 600 USDC à 59 300, stop du groupe BTC relevé de 50 000 à 52 800 (sous le plancher 3 mois et le palier 55 000 gardé), sorties 70 000 / 75 000. Autres ordres gardés."
+  }
+ ]
+}
