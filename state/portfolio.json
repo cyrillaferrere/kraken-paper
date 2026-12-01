@@ -111,7 +111,27 @@
       "entry_price": 1578.067299722942,
       "breakeven_after_tp1": false,
       "tp_filled": 1,
-      "compartment": "medium"
+      "compartment": "medium",
+      "pending_exits": {
+        "active_from": 1796155800,
+        "action": {
+          "take_profits": [
+            {
+              "price": 1985.0,
+              "fraction": 0.5
+            },
+            {
+              "price": 2150.0,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 1350.0,
+        "breakeven_after_tp1": false,
+        "entry_price": 1578.067299722942,
+        "parent": "2026-12-01-21h10",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0061",
@@ -131,28 +151,6 @@
           "price": 68000.0,
           "fraction": 1.0,
           "qty": 0.00733429
-        }
-      ],
-      "breakeven_after_tp1": false
-    },
-    {
-      "id": "O0063",
-      "pair": "ETHUSDC",
-      "side": "buy",
-      "qty": 0.11031822,
-      "price": 1580.0,
-      "stop_loss": 1350.0,
-      "take_profit": null,
-      "created": "2026-11-24T23:32:16+01:00",
-      "active_from": 1795559700,
-      "parent": null,
-      "decision_id": "2026-11-24-23h35",
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 1950.0,
-          "fraction": 1.0,
-          "qty": 0.11031822
         }
       ],
       "breakeven_after_tp1": false
@@ -256,33 +254,6 @@
       "breakeven_after_tp1": false
     },
     {
-      "id": "O0069",
-      "pair": "LINKUSDC",
-      "side": "buy",
-      "qty": 28.13604339,
-      "price": 8.85,
-      "stop_loss": 8.4,
-      "take_profit": null,
-      "created": "2026-11-29T09:14:16+01:00",
-      "active_from": 1795940100,
-      "parent": null,
-      "decision_id": "2026-11-29-09h15",
-      "compartment": "short",
-      "take_profits": [
-        {
-          "price": 9.68,
-          "fraction": 0.5,
-          "qty": 14.06802169
-        },
-        {
-          "price": 10.1,
-          "fraction": 0.5,
-          "qty": 14.0680217
-        }
-      ],
-      "breakeven_after_tp1": true
-    },
-    {
       "id": "O0071",
       "pair": "XBTUSDC",
       "side": "buy",
@@ -337,6 +308,33 @@
       "entry_price": 57366.1028353071,
       "breakeven_after_tp1": false,
       "tp_filled": 1
+    },
+    {
+      "id": "O0073",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.11031822,
+      "price": 1580.0,
+      "stop_loss": 1350.0,
+      "take_profit": null,
+      "created": "2026-12-01T21:05:29+01:00",
+      "active_from": 1796155800,
+      "parent": null,
+      "decision_id": "2026-12-01-21h10",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1985.0,
+          "fraction": 0.5,
+          "qty": 0.05515911
+        },
+        {
+          "price": 2150.0,
+          "fraction": 0.5,
+          "qty": 0.05515911
+        }
+      ],
+      "breakeven_after_tp1": false
     }
   ],
   "closed_trades": [
@@ -995,13 +993,14 @@
     "2026-11-29-09h15",
     "2026-11-29-19h15",
     "2026-11-30-20h15",
-    "2026-12-01-06h15"
+    "2026-12-01-06h15",
+    "2026-12-01-21h10"
   ],
   "last_decision": {
-    "id": "2026-12-01-06h15",
-    "timestamp": "2026-12-01T06:15:00+01:00",
-    "rationale": "Ce que je vois : rebond de BTC dans la nuit. Mèche basse à 57 828 (creux plus haut que le plus bas 7 jours 57 103), puis bougie 4h de reprise sur un volume environ deux fois la moyenne, BTC 60 455 (+1,9 % sur 3 jours), encore sous la MA20 journalière 62 920. ETH 1 697 (+3,1 % sur 3 jours) suit BTC. SOL 73,38 repasse au-dessus de sa MA20 (72,89) avec des creux de plus en plus hauts (64,81, 65,77, 69,10, 70,15, 71,81), plus fort que BTC sur 7 jours (+5,4 % contre +1,2 %). LINK 9,36 au-dessus de sa MA20, range 8,95–9,70. Signal moyen terme BTC : plancher 57 100–57 800, deux marqueurs (creux plus haut, longue mèche basse) et confirmation par pic de volume. Revue globale et de pertinence (frais 0,22 / 0,38 %, glissement stop 0,2 %) : le palier BTC 56 800 (posé le 24/11) est trop loin pour profiter du rebond alors que la poche moyen terme n'est investie qu'à environ un tiers ; le palier BTC 53 500 (−11,5 %, plus de 3 jours) faisait double emploi et aurait été au-dessus d'un stop resserré. Ce que je fais : poche moyen terme BTC, j'annule O0060 (56 800) et O0062 (53 500) et je pose un palier de 600 USDC à 59 300, juste au-dessus du support 4h 59 190–59 225 ; je remonte le stop du groupe BTC moyen terme de 50 000 à 52 800, sous le plancher 3 mois 55 116 et sous le palier 55 000 conservé (O0061, stop aligné par le groupe), sorties inchangées 70 000 (moitié) puis 75 000. Gain/risque net depuis le PRU actuel 57 366 ≈ 2,4 ; après exécution à 59 300 (PRU ≈ 58 300) ≈ 1,9 ; palier seul depuis 59 300 ≈ 1,6. Le stop n'est relevé qu'en phase de rebond, pas en pleine baisse, et reste sous tous les achats en attente. Gardés en le justifiant : ETH 1 580 / 1 500 / 1 430 sur et sous le plancher 30/90 jours 1 537 ; SOL 65,50 et 57, XRP 0,88 et 0,78 paliers de krach sous les planchers 3 mois ; LINK 8,85 court terme (29/11) sous le bas du range 8,95, TP1 9,68 sous la résistance 9,70, ≈ 1,5. Pas de trade court terme SOL : son stop devrait rester sous le palier moyen terme 65,50 (règle du 17/11), trop large pour un trade de quelques jours. Pourquoi : avoir une vraie position BTC sur un signal confirmé plutôt que rester à 87 % en cash. Ce que j'apprends : vérifier si un pic de volume 4h tient à la clôture journalière. Poches : BTC, ETH, SOL, XRP moyen terme, LINK court terme, réserve intacte.",
-    "applied": "2026-12-01T06:12:25+01:00"
+    "id": "2026-12-01-21h10",
+    "timestamp": "2026-12-01T21:10:00+01:00",
+    "rationale": "Ce que je vois : BTC 60 520 (+2,0 % sur 3 jours, +1,3 % sur 7), toujours sous sa MA20 journalière 62 250. ETH 1 686 (+2,5 % / +0,6 %) sous sa MA20 1 741. SOL 73,57 est le plus fort (+5,7 % sur 7 jours) au-dessus de sa MA20 avec des creux plus hauts, mais bute sous 74,1 puis 75,5. XRP 0,956 juste au-dessus de sa MA20. LINK 9,12 repasse sous sa MA20 (9,13) et fait moins bien que BTC sur 3 jours (+0,7 % contre +2,0 %). Revue globale par crypto (frais 0,22 / 0,38 %, glissement stop 0,2 %) : aucun stop au-dessus d'un achat en attente (BTC 52 800 < 55 000 < 59 300 ; ETH 1 350 < 1 430 ; SOL et XRP stops sous leurs paliers). Revue de pertinence et gain/risque net depuis le prix d'entrée : BTC 59 300 ≈ 1,6 et 55 000 > 5 gardés ; SOL 65,50 ≈ 1,7 et 57 ≈ 3,6 gardés comme paliers de krach sur le plancher 64,81 ; XRP 0,88 ≈ 1,6 et 0,78 ≈ 2,5 gardés sous le plancher 30 jours 0,859 ; ETH 1 500 ≈ 3 et 1 430 > 6 gardés. Deux ordres passent sous 1,5 : ETH 1 580 (TP 1 950, stop 1 350, ≈ 1,49) et LINK 8,85 (TP1 9,68 sous la résistance 9,70, stop 8,40, ≈ 1,49). Ce que je fais : poche court terme, j'annule LINK O0069 (gain/risque insuffisant et LINK n'est plus plus fort que BTC sur 3 jours, la règle altcoin n'est plus remplie). Poche moyen terme ETH, j'annule O0063 et je repose le même palier 1 580 (175 USDC) avec des sorties par paliers 1 985 (moitié, sous la barre des 2 000) puis 2 150, stop 1 350 inchangé sous le plancher 6 mois 1 507 : gain/risque ≈ 1,6. Je mets les mêmes sorties sur la position ETH détenue (PRU 1 578, ≈ 1,65). Pas de remontée du stop au prix d'achat après TP1 pour ETH, car elle le placerait au-dessus des paliers 1 500 et 1 430. Pas de nouveau trade court terme : SOL a un vrai signal (plancher 64,8–65,8, creux plus hauts, clôture au-dessus de la MA20) mais avec un stop sous le vrai plancher 70,15 et un objectif sous la résistance 78,4, le gain/risque tombe à ≈ 1,2, et la règle du 17/11 imposerait de toute façon un stop sous les paliers 65,50 et 57. ADA est plus fort que BTC mais seulement sur sa MA20, sans confirmation. Pourquoi : ne garder que des ordres qui respectent 1,5 net. Ce que j'apprends : les paliers de krach moyen terme sur SOL, XRP, ETH et BTC bloquent tout trade court terme sur ces cryptos (règle du 17/11) ; il faudra choisir entre ces paliers et la poche court terme, la réserve pouvant jouer le rôle d'achat sur krach. Poches : ETH, BTC, SOL, XRP moyen terme ; court terme vide ; réserve intacte. Mini-bilan du jour : portefeuille 6 426,56 USDC (−2,7 % depuis le départ du 13/11), BTC simplement gardé −11,5 %, soit +582 USDC d'avance ; sur les dernières 24 h +0,4 % contre +3,0 % pour BTC gardé, car 87 % du portefeuille est en cash. Aucune exécution aujourd'hui, frais cumulés 66,80 USDC, résultat réalisé de la poche moyen terme −228 USDC, poche court terme sans trade clôturé. Ce qui a marché : rester peu exposé pendant la chute de novembre. Ce qui n'a pas marché : trop de cash pour profiter du rebond.",
+    "applied": "2026-12-01T21:05:29+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1056,17 +1055,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796148000,
-    "ETHUSDC": 1796148000,
-    "SOLUSDC": 1796148000,
-    "XRPUSDC": 1796148000,
+    "XBTUSDC": 1796151600,
+    "ETHUSDC": 1796151600,
+    "SOLUSDC": 1796151600,
+    "XRPUSDC": 1796151600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 60718.66,
-    "ETHUSDC": 1691.01,
-    "SOLUSDC": 73.83,
-    "XRPUSDC": 0.9594,
+    "XBTUSDC": 60485.16,
+    "ETHUSDC": 1686.02,
+    "SOLUSDC": 73.51,
+    "XRPUSDC": 0.95619,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1078,11 +1077,11 @@
   "fees_total": 66.802322,
   "realized_pnl": -228.494478,
   "seq": {
-    "order": 72,
+    "order": 73,
     "trade": 32
   },
-  "last_cycle": "2026-12-01T20:09:23+01:00",
-  "last_cycle_ts": 1796152163,
+  "last_cycle": "2026-12-01T21:05:29+01:00",
+  "last_cycle_ts": 1796155529,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1090,10 +1089,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796151600,
-    "SOLUSDC": 1796151600,
-    "XBTUSDC": 1796151600,
-    "XRPUSDC": 1796151600,
+    "ETHUSDC": 1796155200,
+    "SOLUSDC": 1796155200,
+    "XBTUSDC": 1796155200,
+    "XRPUSDC": 1796155200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
@@ -1115,11 +1114,6 @@
     },
     "XRPUSDC": {
       "reference_price": 0.95783,
-      "reference_ts": 1796141365,
-      "last_session_id": "heartbeat-20261201-1615"
-    },
-    "LINKUSDC": {
-      "reference_price": 9.18732,
       "reference_ts": 1796141365,
       "last_session_id": "heartbeat-20261201-1615"
     }
