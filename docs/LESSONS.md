@@ -6,6 +6,15 @@ Format d'une entrée : date (Paris), titre, source, constat, conclusion, suite.
 
 ---
 
+## Leçon du 02/12 : trop de paliers de krach lointains, trop peu investi
+
+- **Source** : bilan du 02/12 à 22h10 (22 % du portefeuille investi) et remarque de Cyril, qui veut être plus gourmand et laisse la décision à Grok Bot.
+- **Constat** : presque tous les paliers moyen terme étaient à plus de 5 % du cours (BTC 55 000, ETH 1 430 / 1 500, SOL 57 / 65,5, XRP 0,78 / 0,88) ; ils s'exécutent rarement, donc on apprend peu. Leurs stops bas empêchent aussi tout achat proche avec un stop serré (règle du 17/11), et le signal court terme était trop strict.
+- **Règle** : viser environ 40 % investis ou engagés dans des achats à moins de 5 % du cours, avec un seul filet de krach financé par la réserve, des paliers posés sur les planchers récents (7 et 30 jours), des stops sous ces planchers, un gain/risque net d'au moins 1,5 (idéalement 2) et une perte maximale tous stops touchés sous 8 % du portefeuille.
+- **Suite** : décision `2026-12-02-22h40` (≈ 41 % engagés, perte maximale ≈ 4 %) ; pas de nouveau trade court terme avant l'emploi américain du jeudi 04/12 à 14h30, puis court terme rouvert avec un signal moins strict.
+
+---
+
 ## 17/11/2026 · Gérer les ordres globalement par crypto
 
 - **Source** : journal du 17/11, le stop du trade court BTC O0020 a vendu à 63 636 à 16h45, puis le palier moyen terme O0015 a racheté à 63 400 à 16h50 (deux fois des frais, perte 8,3 USDC). Remarque de Cyril.

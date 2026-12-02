@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-02-22h40",
+ "timestamp": "2026-12-02T22:40:00+01:00",
+ "rationale": "Ce que je vois : marché plat sous les MA20 (BTC 59 200 sous 61 600, ETH 1 657 sous 1 722), SOL 71,8 toujours le plus fort (+2,7 % sur 7 jours, creux plus hauts 65,8 / 69,1 / 70,1), XRP 0,932 sous sa MA20. Seulement 22 % du portefeuille est investi et presque tous les paliers en attente sont à plus de 5 % du cours (BTC 55 000, ETH 1 430 / 1 500, SOL 57 / 65,5, XRP 0,78 / 0,88) : ils ne s'exécutent presque jamais et on n'apprend rien. Cyril veut être plus gourmand et me laisse décider. Ce que je fais : je rapproche les achats moyen terme des planchers récents pour viser environ 41 % investis ou engagés à moins de 5 % du cours (6 410 USDC de valeur : positions 1 420, achats proches 1 225). J'annule O0064 (ETH 1 500), O0065 (ETH 1 430), O0067 (SOL 65,5), O0044 (SOL 57), O0068 (XRP 0,88) et O0047 (XRP 0,78) : trop loin du cours, et leurs stops bas (53 et 0,72) interdisent, par la règle du 17/11 (aucun stop au-dessus d'un achat en attente), tout achat proche avec un stop serré. Je garde un seul vrai filet de krach, financé par la réserve : BTC O0061 à 55 000 (juste sous le plancher 3 mois 55 116, stop 50 000 puis 52 800 une fois fusionné avec la position, gain/risque net ≈ 2,4 à 4,8 selon le stop). Je garde ETH O0073 à 1 580 (gain/risque net ≈ 2,0). Nouveaux achats, tous poche moyen terme, sans breakeven (il placerait le stop au-dessus d'un autre achat en attente) : (1) BTC 300 USDC à 58 000, sur le groupe de planchers 57 828 / 58 227 testés quatre fois en 12 jours, stop 52 800 sous le plancher 3 mois 55 116 (le même que la position, qui le conserve à la fusion), sorties 70 000 (moitié) puis 75 000 : gain/risque net ≈ 2,5 sur les deux paliers, ≈ 2,0 sur le seul premier. (2) SOL 200 USDC à 70,30 et (3) SOL 250 USDC à 69,40, au-dessus du plancher de 7 jours 69,1 (testé à 69,73, 70,05, 70,15), stop commun 68,30 juste sous ce plancher, sorties 73,90 (sous la résistance 74,14) puis 78,00 (sous 78,4) : gain/risque net ≈ 2,0 pour 70,30 et ≈ 3,7 pour 69,40 ; SOL est choisi car il est plus fort que BTC. (4) XRP 300 USDC à 0,89, sur le creux 0,888 du 25/11, stop 0,845 sous le plancher 30 jours 0,859, sorties 1,02 (résistance 1,006 à 1,025) puis 1,15 : gain/risque net ≈ 3,6 (≈ 2,4 sur le premier palier seul). Contrôles : aucun stop au-dessus d'un achat en attente (BTC 52 800 < 55 000 < 58 000 ; ETH 1 350 < 1 580 ; SOL 68,30 < 69,40 < 70,30 ; XRP 0,845 < 0,89), tous les achats sont sous le cours donc non exécutables tout de suite, et le total des pertes si tous les achats s'exécutent puis touchent leurs stops (glissement 0,2 %, frais inclus) est d'environ 255 USDC, soit ≈ 4,0 % du portefeuille, sous la limite de 8 %. BTC, ETH, SOL et XRP restent un seul pari corrélé, d'où ce plafond. Pourquoi pas de court terme : l'emploi américain tombe jeudi 04/12 à 14h30 et la Fed les 8 et 9/12, donc aucun nouveau trade court terme avant jeudi 14h30 ; on le rouvre ensuite avec un signal moins strict. Ce que j'apprends : trop de paliers de krach lointains et un signal trop strict donnent 22 % investis et peu d'apprentissage ; viser environ 40 %, avec un seul filet de krach, des paliers sur les planchers récents et des stops sous ces planchers. Poches : BTC, SOL, XRP, ETH moyen terme ; poche court terme vide ; réserve en USDC, filet de krach BTC 55 000 inclus.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0064"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0065"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0067"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0044"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0068"
+  },
+  {
+   "type": "cancel",
+   "order_id": "O0047"
+  },
+  {
+   "type": "place_limit",
+   "pair": "XBTUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 58000,
+   "stop_loss": 52800,
+   "take_profits": [
+    {
+     "price": 70000,
+     "fraction": 0.5
+    },
+    {
+     "price": 75000,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "SOLUSDC",
+   "side": "buy",
+   "quote_amount": 200,
+   "price": 70.3,
+   "stop_loss": 68.3,
+   "take_profits": [
+    {
+     "price": 73.9,
+     "fraction": 0.5
+    },
+    {
+     "price": 78.0,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "SOLUSDC",
+   "side": "buy",
+   "quote_amount": 250,
+   "price": 69.4,
+   "stop_loss": 68.3,
+   "take_profits": [
+    {
+     "price": 73.9,
+     "fraction": 0.5
+    },
+    {
+     "price": 78.0,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "XRPUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 0.89,
+   "stop_loss": 0.845,
+   "take_profits": [
+    {
+     "price": 1.02,
+     "fraction": 0.5
+    },
+    {
+     "price": 1.15,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "Session exceptionnelle 02/12 22h40 : passage d'environ 22 % à environ 41 % investis ou engagés à moins de 5 % du cours (positions 1 420 + achats proches 1 225 sur 6 410 USDC). Filet de krach unique conservé : BTC O0061 à 55 000. Perte maximale si tous les achats s'exécutent puis touchent leurs stops : ≈ 255 USDC (≈ 4,0 %, limite 8 %). Court terme rouvert après l'emploi américain de jeudi 04/12 14h30."
+  }
+ ]
+}
