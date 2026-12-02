@@ -1047,10 +1047,10 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 60381.51,
-    "ETHUSDC": 1686.04,
-    "SOLUSDC": 73.37,
-    "XRPUSDC": 0.95282,
+    "XBTUSDC": 60152.4,
+    "ETHUSDC": 1683.52,
+    "SOLUSDC": 73.03,
+    "XRPUSDC": 0.95082,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1065,8 +1065,8 @@
     "order": 74,
     "trade": 32
   },
-  "last_cycle": "2026-12-02T09:09:20+01:00",
-  "last_cycle_ts": 1796198960,
+  "last_cycle": "2026-12-02T09:48:10+01:00",
+  "last_cycle_ts": 1796201290,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1074,10 +1074,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796198400,
-    "SOLUSDC": 1796198400,
-    "XBTUSDC": 1796198400,
-    "XRPUSDC": 1796198400,
+    "ETHUSDC": 1796200800,
+    "SOLUSDC": 1796200800,
+    "XBTUSDC": 1796200800,
+    "XRPUSDC": 1796200800,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
