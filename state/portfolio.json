@@ -995,13 +995,14 @@
     "2026-11-29-19h15",
     "2026-11-30-20h15",
     "2026-12-01-06h15",
-    "2026-12-01-21h10"
+    "2026-12-01-21h10",
+    "2026-12-02-22h10"
   ],
   "last_decision": {
-    "id": "2026-12-01-21h10",
-    "timestamp": "2026-12-01T21:10:00+01:00",
-    "rationale": "Ce que je vois : BTC 60 520 (+2,0 % sur 3 jours, +1,3 % sur 7), toujours sous sa MA20 journalière 62 250. ETH 1 686 (+2,5 % / +0,6 %) sous sa MA20 1 741. SOL 73,57 est le plus fort (+5,7 % sur 7 jours) au-dessus de sa MA20 avec des creux plus hauts, mais bute sous 74,1 puis 75,5. XRP 0,956 juste au-dessus de sa MA20. LINK 9,12 repasse sous sa MA20 (9,13) et fait moins bien que BTC sur 3 jours (+0,7 % contre +2,0 %). Revue globale par crypto (frais 0,22 / 0,38 %, glissement stop 0,2 %) : aucun stop au-dessus d'un achat en attente (BTC 52 800 < 55 000 < 59 300 ; ETH 1 350 < 1 430 ; SOL et XRP stops sous leurs paliers). Revue de pertinence et gain/risque net depuis le prix d'entrée : BTC 59 300 ≈ 1,6 et 55 000 > 5 gardés ; SOL 65,50 ≈ 1,7 et 57 ≈ 3,6 gardés comme paliers de krach sur le plancher 64,81 ; XRP 0,88 ≈ 1,6 et 0,78 ≈ 2,5 gardés sous le plancher 30 jours 0,859 ; ETH 1 500 ≈ 3 et 1 430 > 6 gardés. Deux ordres passent sous 1,5 : ETH 1 580 (TP 1 950, stop 1 350, ≈ 1,49) et LINK 8,85 (TP1 9,68 sous la résistance 9,70, stop 8,40, ≈ 1,49). Ce que je fais : poche court terme, j'annule LINK O0069 (gain/risque insuffisant et LINK n'est plus plus fort que BTC sur 3 jours, la règle altcoin n'est plus remplie). Poche moyen terme ETH, j'annule O0063 et je repose le même palier 1 580 (175 USDC) avec des sorties par paliers 1 985 (moitié, sous la barre des 2 000) puis 2 150, stop 1 350 inchangé sous le plancher 6 mois 1 507 : gain/risque ≈ 1,6. Je mets les mêmes sorties sur la position ETH détenue (PRU 1 578, ≈ 1,65). Pas de remontée du stop au prix d'achat après TP1 pour ETH, car elle le placerait au-dessus des paliers 1 500 et 1 430. Pas de nouveau trade court terme : SOL a un vrai signal (plancher 64,8–65,8, creux plus hauts, clôture au-dessus de la MA20) mais avec un stop sous le vrai plancher 70,15 et un objectif sous la résistance 78,4, le gain/risque tombe à ≈ 1,2, et la règle du 17/11 imposerait de toute façon un stop sous les paliers 65,50 et 57. ADA est plus fort que BTC mais seulement sur sa MA20, sans confirmation. Pourquoi : ne garder que des ordres qui respectent 1,5 net. Ce que j'apprends : les paliers de krach moyen terme sur SOL, XRP, ETH et BTC bloquent tout trade court terme sur ces cryptos (règle du 17/11) ; il faudra choisir entre ces paliers et la poche court terme, la réserve pouvant jouer le rôle d'achat sur krach. Poches : ETH, BTC, SOL, XRP moyen terme ; court terme vide ; réserve intacte. Mini-bilan du jour : portefeuille 6 426,56 USDC (−2,7 % depuis le départ du 13/11), BTC simplement gardé −11,5 %, soit +582 USDC d'avance ; sur les dernières 24 h +0,4 % contre +3,0 % pour BTC gardé, car 87 % du portefeuille est en cash. Aucune exécution aujourd'hui, frais cumulés 66,80 USDC, résultat réalisé de la poche moyen terme −228 USDC, poche court terme sans trade clôturé. Ce qui a marché : rester peu exposé pendant la chute de novembre. Ce qui n'a pas marché : trop de cash pour profiter du rebond.",
-    "applied": "2026-12-01T21:05:29+01:00"
+    "id": "2026-12-02-22h10",
+    "timestamp": "2026-12-02T22:10:00+01:00",
+    "rationale": "Ce que je vois : marché plat depuis 17h. BTC 59 400 (−1,7 % sur 7 jours) sous sa MA20 journalière 61 600 et sous sa MA20 4h ; ETH 1 666 sous sa MA20 1 722 ; SOL 72,3 reste le plus fort (+2,7 % sur 7 jours) juste au-dessus de sa MA20 mais sous la résistance 74,1 sans pic de volume ; XRP 0,937 sous sa MA20 ; LINK, AVAX, ADA plus faibles ou pas plus forts que BTC. Ce que je fais : rien. Revue globale par crypto : aucun stop au-dessus d'un achat en attente (BTC 52 800 < 55 000 ; ETH 1 350 < 1 430 < 1 500 < 1 580 ; SOL 53 < 57 < 65,5 ; XRP 0,72 < 0,78 < 0,88). Revue de pertinence (frais 0,22/0,38 %, glissement stop 0,2 %) : gain/risque net depuis l'entrée BTC position ≈ 2,1, ETH position ≈ 1,8, ETH 1 580 ≈ 1,75, SOL 65,5 ≈ 1,8, XRP 0,88 ≈ 1,65, paliers de krach BTC 55 000, ETH 1 500/1 430, SOL 57, XRP 0,78 entre 2,5 et 6 ; ces paliers anciens ou à plus de 10 % sont gardés volontairement comme filets sur les planchers 30 jours et 6 mois. Pourquoi : pas de signal d'achat complet (plancher + deux marqueurs de rebond + confirmation), un trade court terme SOL aurait un stop sous le vrai plancher 64,8 trop loin pour un gain/risque ≥ 1,5 vers 74. Briefing ChatGPT du 02/12 déjà exploité (peur extrême, emploi US le 04/12 14h30, Fed 8-9/12) : prudence maintenue. Ce que j'apprends : en marché plat sous les MA20, la patience coûte moins que des entrées sans confirmation. Toutes les positions et ordres sont en poche moyen terme ; poche court terme vide.",
+    "applied": "2026-12-02T22:09:57+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1066,7 +1067,7 @@
     "XBTUSDC": 59452.06,
     "ETHUSDC": 1666.49,
     "SOLUSDC": 72.27,
-    "XRPUSDC": 0.93683,
+    "XRPUSDC": 0.9371,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1081,8 +1082,8 @@
     "order": 74,
     "trade": 33
   },
-  "last_cycle": "2026-12-02T22:09:24+01:00",
-  "last_cycle_ts": 1796245764,
+  "last_cycle": "2026-12-02T22:09:57+01:00",
+  "last_cycle_ts": 1796245797,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
