@@ -1021,9 +1021,9 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 59136.33,
+    "XBTUSDC": 59136.55,
     "ETHUSDC": 1658.09,
-    "SOLUSDC": 71.74,
+    "SOLUSDC": 71.75,
     "XRPUSDC": 0.93155,
     "LINKUSDC": 9.09784
   },
@@ -1039,8 +1039,8 @@
     "order": 78,
     "trade": 33
   },
-  "last_cycle": "2026-12-02T22:37:30+01:00",
-  "last_cycle_ts": 1796247450,
+  "last_cycle": "2026-12-02T22:37:48+01:00",
+  "last_cycle_ts": 1796247468,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
