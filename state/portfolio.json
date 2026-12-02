@@ -1040,17 +1040,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796202000,
-    "ETHUSDC": 1796202000,
-    "SOLUSDC": 1796202000,
-    "XRPUSDC": 1796202000,
+    "XBTUSDC": 1796205600,
+    "ETHUSDC": 1796205600,
+    "SOLUSDC": 1796205600,
+    "XRPUSDC": 1796205600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 59600.0,
-    "ETHUSDC": 1665.73,
-    "SOLUSDC": 72.34,
-    "XRPUSDC": 0.93884,
+    "XBTUSDC": 59760.0,
+    "ETHUSDC": 1671.59,
+    "SOLUSDC": 72.37,
+    "XRPUSDC": 0.93741,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1065,8 +1065,8 @@
     "order": 74,
     "trade": 32
   },
-  "last_cycle": "2026-12-02T11:09:18+01:00",
-  "last_cycle_ts": 1796206158,
+  "last_cycle": "2026-12-02T12:05:08+01:00",
+  "last_cycle_ts": 1796209508,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1074,33 +1074,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796205600,
-    "SOLUSDC": 1796205600,
-    "XBTUSDC": 1796205600,
-    "XRPUSDC": 1796205600,
+    "ETHUSDC": 1796209200,
+    "SOLUSDC": 1796209200,
+    "XBTUSDC": 1796209200,
+    "XRPUSDC": 1796209200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
   "price_move_watch": {
     "ETHUSDC": {
-      "reference_price": 1663.67,
-      "reference_ts": 1796195359,
-      "last_session_id": "heartbeat-20261202-0715"
+      "reference_price": 1671.59,
+      "reference_ts": 1796209508,
+      "last_session_id": "heartbeat-20261202-1205"
     },
     "SOLUSDC": {
-      "reference_price": 72.33,
-      "reference_ts": 1796195359,
-      "last_session_id": "heartbeat-20261202-0715"
+      "reference_price": 72.37,
+      "reference_ts": 1796209508,
+      "last_session_id": "heartbeat-20261202-1205"
     },
     "XBTUSDC": {
-      "reference_price": 59744.09,
-      "reference_ts": 1796195359,
-      "last_session_id": "heartbeat-20261202-0715"
+      "reference_price": 59760.0,
+      "reference_ts": 1796209508,
+      "last_session_id": "heartbeat-20261202-1205"
     },
     "XRPUSDC": {
-      "reference_price": 0.94634,
-      "reference_ts": 1796195359,
-      "last_session_id": "heartbeat-20261202-0715"
+      "reference_price": 0.93741,
+      "reference_ts": 1796209508,
+      "last_session_id": "heartbeat-20261202-1205"
     }
   },
   "signaled_conflicts": []
