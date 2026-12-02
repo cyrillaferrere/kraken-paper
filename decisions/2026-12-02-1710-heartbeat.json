@@ -1,0 +1,7 @@
+{
+ "id": "heartbeat-20261202-1710",
+ "type": "heartbeat",
+ "timestamp": "2026-12-02T17:10:00+01:00",
+ "note": "Session vérifiée à 17h10 : moteur OK (cycle 16h09 réussi). Achat BTC moyen terme O0071 exécuté à 59 300 à 15h10 (déjà signalé) : position 0,0214 BTC, PRU 58 339, stop 52 800 sous le plancher 3 mois 55 116, objectifs 70 000 / 75 000, gain/risque ≈ 2. Revue globale et de pertinence : aucun stop au-dessus d'un achat en attente ; paliers anciens ou éloignés (BTC 55 000, ETH 1 500 / 1 430, SOL 65,50 / 57, XRP 0,88 / 0,78) gardés comme paliers de krach sur les planchers 30 jours et 6 mois, inchangés depuis la revue d'hier 21h10, gain/risque ≥ 1,5. Aucun nouveau trade court terme : BTC, ETH, XRP sous leur MA20, SOL juste dessous, pas de confirmation. Briefing ChatGPT du 02/12 (v2) lu : peur extrême 12/100, sorties ETF BTC, emploi US le 04/12 à 14h30 puis Fed 8-9/12, prudence. Aucune modification. Portefeuille 6 409 USDC.",
+ "actions": []
+}
