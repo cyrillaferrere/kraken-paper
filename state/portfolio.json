@@ -1356,17 +1356,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796313600,
-    "ETHUSDC": 1796313600,
-    "SOLUSDC": 1796313600,
-    "XRPUSDC": 1796313600,
+    "XBTUSDC": 1796317200,
+    "ETHUSDC": 1796317200,
+    "SOLUSDC": 1796317200,
+    "XRPUSDC": 1796317200,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 53894.76,
-    "ETHUSDC": 1608.27,
-    "SOLUSDC": 68.2,
-    "XRPUSDC": 0.87378,
+    "XBTUSDC": 52421.92,
+    "ETHUSDC": 1592.79,
+    "SOLUSDC": 67.54,
+    "XRPUSDC": 0.8539,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1381,8 +1381,8 @@
     "order": 92,
     "trade": 44
   },
-  "last_cycle": "2026-12-03T18:11:32+01:00",
-  "last_cycle_ts": 1796317892,
+  "last_cycle": "2026-12-03T19:09:22+01:00",
+  "last_cycle_ts": 1796321362,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1390,33 +1390,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796317500,
-    "SOLUSDC": 1796317500,
-    "XBTUSDC": 1796317500,
-    "XRPUSDC": 1796317500,
+    "ETHUSDC": 1796320800,
+    "SOLUSDC": 1796320800,
+    "XBTUSDC": 1796320800,
+    "XRPUSDC": 1796320800,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
   "price_move_watch": {
     "ETHUSDC": {
-      "reference_price": 1608.16,
-      "reference_ts": 1796317760,
-      "last_session_id": "2026-12-03-17h15"
+      "reference_price": 1592.79,
+      "reference_ts": 1796321362,
+      "last_session_id": "2026-12-03-18h15"
     },
     "XRPUSDC": {
-      "reference_price": 0.87378,
-      "reference_ts": 1796317760,
-      "last_session_id": "2026-12-03-17h15"
+      "reference_price": 0.8539,
+      "reference_ts": 1796321362,
+      "last_session_id": "2026-12-03-18h15"
     },
     "SOLUSDC": {
-      "reference_price": 68.48,
-      "reference_ts": 1796317760,
-      "last_session_id": "2026-12-03-17h15"
+      "reference_price": 67.54,
+      "reference_ts": 1796321362,
+      "last_session_id": "2026-12-03-18h15"
     },
     "XBTUSDC": {
-      "reference_price": 53878.53,
-      "reference_ts": 1796317760,
-      "last_session_id": "2026-12-03-17h15"
+      "reference_price": 52421.92,
+      "reference_ts": 1796321362,
+      "last_session_id": "2026-12-03-18h15"
     }
   },
   "signaled_conflicts": []
