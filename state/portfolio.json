@@ -206,6 +206,60 @@
         }
       ],
       "breakeven_after_tp1": false
+    },
+    {
+      "id": "O0091",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "qty": 0.00569694,
+      "price": 52450.0,
+      "stop_loss": 49000.0,
+      "take_profit": null,
+      "created": "2026-12-03T18:11:32+01:00",
+      "active_from": 1796318100,
+      "parent": null,
+      "decision_id": "2026-12-03-18h15",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 57500.0,
+          "fraction": 0.5,
+          "qty": 0.00284847
+        },
+        {
+          "price": 61500.0,
+          "fraction": 0.5,
+          "qty": 0.00284847
+        }
+      ],
+      "breakeven_after_tp1": false
+    },
+    {
+      "id": "O0092",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.19154152,
+      "price": 1560.0,
+      "stop_loss": 1350.0,
+      "take_profit": null,
+      "created": "2026-12-03T18:11:32+01:00",
+      "active_from": 1796318100,
+      "parent": null,
+      "decision_id": "2026-12-03-18h15",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1745.0,
+          "fraction": 0.4,
+          "qty": 0.0766166
+        },
+        {
+          "price": 1990.0,
+          "fraction": 0.6,
+          "qty": 0.11492492
+        }
+      ],
+      "breakeven_after_tp1": false
     }
   ],
   "closed_trades": [
@@ -1240,13 +1294,14 @@
     "2026-12-03-07h20",
     "2026-12-03-11h15",
     "2026-12-03-13h15",
-    "2026-12-03-17h15"
+    "2026-12-03-17h15",
+    "2026-12-03-18h15"
   ],
   "last_decision": {
-    "id": "2026-12-03-17h15",
-    "timestamp": "2026-12-03T17:15:00+01:00",
-    "rationale": "Ce que je vois : purge puis rebond violent. Plus bas du jour BTC 50 755 (plus bas sur deux ans de bougies Kraken), ETH 1 479, SOL 62,32, XRP 0,850, avec un volume journalier ≈ 5 fois la moyenne (BTC) : c'est une capitulation sur plancher. Depuis, rebond de 5 à 8 % : BTC 54 593, ETH 1 618, SOL 68,61, XRP 0,889. ETH est la plus forte (≈ −1,7 % sur la journée contre −7,3 % pour BTC). Marqueurs : RSI 1h sorti de la survente (ETH 43, SOL 41), ETH et SOL au-dessus de leur moyenne 20 heures, longue mèche basse en 4h. Mais pas encore de creux plus haut, BTC reste sous sa moyenne 20 heures (56 130), RSI 4h et jour entre 24 et 38, volume horaire du rebond faible : pas de vraie confirmation, et emploi américain demain 04/12 à 14h30. Exécutions depuis 13h15 : achat XRP O0080 à 0,865 (345,44 XRP, moyen terme) au cycle de 14h09 ; aucun stop ni objectif touché (SOL est descendu à 62,32, à 1,3 % de son stop 61,50). Portefeuille 6 242,22 USDC au cycle de 17h09, −5,5 % depuis le départ contre −20,7 % pour le BTC gardé (5 240,84), −2,9 % sur 7 jours (garde-fou −8 % loin). Revue globale par crypto (tout est en poche moyen terme, court terme vide) : BTC PRU 52 816, stop 49 000 sous le plancher du jour, sorties 57 500 / 61 500, gardé. SOL PRU 65,14, stop 61,50 sous le plancher 6 mois 61,98, sorties 70,30 / 73,90, gardé. XRP PRU 0,867, stop 0,835 sous le plancher 0,850, sorties 0,95 / 1,02, gardé. ETH PRU 1 550, stop 1 350 sous le plancher deux ans 1 385, sorties 1 745 / 1 990 (gain/risque net ≈ 1,6), gardé. Seul ordre à revoir : l'achat ETH O0087 à 1 455, qui est maintenant à 10 % du cours et sous le plancher du jour 1 479 ; il ne s'exécuterait que si la capitulation est cassée. Ce que je fais (poche moyen terme) : j'annule O0087 et je repose le même palier ETH 350 USDC à 1 490, juste au-dessus du plus bas du jour, pour acheter un retest de ce plancher (le futur creux plus haut) plutôt que sa cassure ; à 7,9 % sous le cours, je ne chasse pas le rebond. Stop du groupe 1 350 inchangé, à 9,4 % sous 1 490 (plus que l'écart minimal de 6 %). S'il s'exécute : PRU ETH ≈ 1 528, gain/risque net ≈ 1,9. Pas d'achat BTC, SOL ou XRP : rebond non confirmé et stops de groupe trop proches pour y loger un palier. Contrôles : aucun stop au-dessus d'un achat en attente (ETH 1 350 < 1 490), pas de couple vendre puis racheter. Engagé ≈ 28 % (investi ≈ 23 %), perte maximale si tout s'exécute puis touche les stops ≈ 155 USDC (≈ 2,5 %). Ce que j'apprends : après une capitulation, un palier posé sous le plancher qui vient de tenir devient un pari sur sa cassure ; il faut le remonter au-dessus de ce plancher pour acheter le retest, ou l'annuler.",
-    "applied": "2026-12-03T17:12:03+01:00"
+    "id": "2026-12-03-18h15",
+    "timestamp": "2026-12-03T18:15:00+01:00",
+    "rationale": "Ce que je vois : depuis 17h15 le marché se stabilise après le rebond de la capitulation de midi. BTC 53 908 (plus bas du jour 50 755, moyenne 20 heures 55 840 au-dessus), ETH 1 608 (au-dessus de sa moyenne 20 heures 1 596, la plus forte des quatre), SOL 68,43 (juste au-dessus de sa moyenne 20 heures 67,99), XRP 0,874 (sous sa moyenne 20 heures 0,898, la plus faible). Aucune exécution depuis 17h12. Portefeuille 6 233,21 USDC (−5,6 % depuis le départ, BTC gardé −21,5 %), investi ≈ 22,7 %, engagé ≈ 28 % : sous la cible d'environ 40 % demandée par Cyril le 02/12. Ce que je fais (poche moyen terme uniquement, emploi américain demain 14h30 donc aucun trade court terme) : 1) BTC 300 USDC à 52 450, juste au-dessus des plus bas de 11h-12h (52 400) et à 2,7 % sous le cours ; il fusionnera dans le groupe BTC et prendra son stop 49 000 : marge 6,6 % (au-dessus des 6 % minimum). PRU BTC ≈ 52 620 s'il s'exécute, gain/risque net (objectifs moyens 59 500, stop 49 000 avec 0,2 % de glissement, frais 0,22/0,38 %) ≈ 1,6 contre ≈ 1,5 aujourd'hui. 2) ETH 300 USDC à 1 560, au-dessus de la zone de cassure de 14h-15h (1 549-1 555) et à 3 % sous le cours ; stop hérité 1 350 à 13,5 % sous l'achat. PRU ETH ≈ 1 553, gain/risque net ≈ 1,5 (≈ 1,7 si le palier 1 490 s'exécute aussi). ETH est préférée car la plus forte face à BTC sur la journée. Pas de SOL : avec le stop de groupe 61,50, un palier à au moins 6 % de marge (65,50) donne un gain/risque ≈ 1,49, sous le seuil. Pas de XRP : un achat sous le cours resterait à moins de 6 % du stop 0,835. Revue globale par crypto : BTC stop 49 000 < achat 52 450 ; ETH stop 1 350 < achats 1 490 et 1 560 ; SOL et XRP inchangés ; aucun couple vendre puis racheter, aucun ordre de plus de 3 jours ni à plus de 10 % du cours. Engagé après cette décision ≈ 38 % (2 363 USDC). Perte maximale si tout s'exécute puis touche les stops ≈ 260 USDC (≈ 4,2 %), garde-fou 8 % sur 7 jours loin (−2,9 %). Ce que j'apprends : avec des stops de groupe larges, la règle des 6 % de marge laisse quand même de la place pour renforcer près du cours ; c'est le gain/risque du PRU fusionné qui tranche.",
+    "applied": "2026-12-03T18:11:32+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1308,9 +1363,9 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 53878.53,
-    "ETHUSDC": 1608.16,
-    "SOLUSDC": 68.48,
+    "XBTUSDC": 53894.76,
+    "ETHUSDC": 1608.27,
+    "SOLUSDC": 68.2,
     "XRPUSDC": 0.87378,
     "LINKUSDC": 9.09784
   },
@@ -1323,11 +1378,11 @@
   "fees_total": 81.781517,
   "realized_pnl": -414.126664,
   "seq": {
-    "order": 90,
+    "order": 92,
     "trade": 44
   },
-  "last_cycle": "2026-12-03T18:09:20+01:00",
-  "last_cycle_ts": 1796317760,
+  "last_cycle": "2026-12-03T18:11:32+01:00",
+  "last_cycle_ts": 1796317892,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1335,10 +1390,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796317200,
-    "SOLUSDC": 1796317200,
-    "XBTUSDC": 1796317200,
-    "XRPUSDC": 1796317200,
+    "ETHUSDC": 1796317500,
+    "SOLUSDC": 1796317500,
+    "XBTUSDC": 1796317500,
+    "XRPUSDC": 1796317500,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
