@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-04-00h15",
+  "timestamp": "2026-12-04T00:15:00+01:00",
+  "rationale": "Ce que je vois : l'objectif 1 de SOL (70,30, poche moyen terme) s'est exécuté à 23h20 : moitié de la position vendue, +7,67 USDC réalisés. Reste 1,532 SOL, PRU 65,14, stop encore à 61,50 et objectif 2 à 73,90. Cours vers minuit : SOL 69,43, BTC 53 508, ETH 1 628, XRP 0,861, le rebond du soir tient après le creux de midi (BTC 50 755). Actualité : la chute du 03/12 vient de l'alerte des agences américaines sur la cryptographie post-quantique (environ 2 milliards de liquidations) ; les agences précisent qu'il n'y a pas de menace immédiate, mais la peur peut revenir par vagues, et l'emploi américain tombe à 14h30. Ce que je fais (poche moyen terme) : j'applique la règle des sorties par paliers, stop SOL remonté au prix d'achat net de frais, 65,60 (5,5 % sous le cours), objectif 2 gardé à 73,90 sur tout le reste. Ce n'est pas un resserrement en pleine baisse : le marché rebondit et l'objectif 1 vient d'être touché. Aucun achat SOL en attente, donc pas de conflit stop/achat. Revue des autres ordres : achat BTC 52 800 (marge 7,2 % au-dessus du stop hérité 49 000), achats ETH 1 560 et 1 490 (stop 1 350), XRP stop 0,81 : tous cohérents, aucun ordre de plus de 3 jours, aucun couple vendre puis racheter. Pas de court terme avant l'emploi américain. Ce que j'apprends : après l'objectif 1, sécuriser le reste au prix d'achat transforme le trade en pari sans perte, ce qui compte quand la volatilité reste extrême.",
+  "actions": [
+    {
+      "type": "update_exits",
+      "pair": "SOLUSDC",
+      "stop_loss": 65.6,
+      "take_profits": [
+        {
+          "price": 73.9,
+          "fraction": 1
+        }
+      ],
+      "breakeven_after_tp1": false,
+      "compartment": "medium"
+    }
+  ]
+}
