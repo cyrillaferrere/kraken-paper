@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-03-18h15",
+ "timestamp": "2026-12-03T18:15:00+01:00",
+ "rationale": "Ce que je vois : depuis 17h15 le marché se stabilise après le rebond de la capitulation de midi. BTC 53 908 (plus bas du jour 50 755, moyenne 20 heures 55 840 au-dessus), ETH 1 608 (au-dessus de sa moyenne 20 heures 1 596, la plus forte des quatre), SOL 68,43 (juste au-dessus de sa moyenne 20 heures 67,99), XRP 0,874 (sous sa moyenne 20 heures 0,898, la plus faible). Aucune exécution depuis 17h12. Portefeuille 6 233,21 USDC (−5,6 % depuis le départ, BTC gardé −21,5 %), investi ≈ 22,7 %, engagé ≈ 28 % : sous la cible d'environ 40 % demandée par Cyril le 02/12. Ce que je fais (poche moyen terme uniquement, emploi américain demain 14h30 donc aucun trade court terme) : 1) BTC 300 USDC à 52 450, juste au-dessus des plus bas de 11h-12h (52 400) et à 2,7 % sous le cours ; il fusionnera dans le groupe BTC et prendra son stop 49 000 : marge 6,6 % (au-dessus des 6 % minimum). PRU BTC ≈ 52 620 s'il s'exécute, gain/risque net (objectifs moyens 59 500, stop 49 000 avec 0,2 % de glissement, frais 0,22/0,38 %) ≈ 1,6 contre ≈ 1,5 aujourd'hui. 2) ETH 300 USDC à 1 560, au-dessus de la zone de cassure de 14h-15h (1 549-1 555) et à 3 % sous le cours ; stop hérité 1 350 à 13,5 % sous l'achat. PRU ETH ≈ 1 553, gain/risque net ≈ 1,5 (≈ 1,7 si le palier 1 490 s'exécute aussi). ETH est préférée car la plus forte face à BTC sur la journée. Pas de SOL : avec le stop de groupe 61,50, un palier à au moins 6 % de marge (65,50) donne un gain/risque ≈ 1,49, sous le seuil. Pas de XRP : un achat sous le cours resterait à moins de 6 % du stop 0,835. Revue globale par crypto : BTC stop 49 000 < achat 52 450 ; ETH stop 1 350 < achats 1 490 et 1 560 ; SOL et XRP inchangés ; aucun couple vendre puis racheter, aucun ordre de plus de 3 jours ni à plus de 10 % du cours. Engagé après cette décision ≈ 38 % (2 363 USDC). Perte maximale si tout s'exécute puis touche les stops ≈ 260 USDC (≈ 4,2 %), garde-fou 8 % sur 7 jours loin (−2,9 %). Ce que j'apprends : avec des stops de groupe larges, la règle des 6 % de marge laisse quand même de la place pour renforcer près du cours ; c'est le gain/risque du PRU fusionné qui tranche.",
+ "actions": [
+  {
+   "type": "place_limit",
+   "pair": "XBTUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 52450,
+   "stop_loss": 49000,
+   "take_profits": [
+    {
+     "price": 57500,
+     "fraction": 0.5
+    },
+    {
+     "price": 61500,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "ETHUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 1560,
+   "stop_loss": 1350,
+   "take_profits": [
+    {
+     "price": 1745,
+     "fraction": 0.4
+    },
+    {
+     "price": 1990,
+     "fraction": 0.6
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "Bilan du 03/12 : portefeuille 6 233,21 USDC, −5,6 % depuis le départ contre −21,5 % pour le BTC gardé (5 186,22), soit +15,9 points d'avance. Frais payés depuis le départ 81,78 USDC. Résultat réalisé : poche moyen terme −414,13 USDC sur 17 sorties (dont aujourd'hui −185,63 : stop SOL −12,97 et stop BTC −172,66 hérité par fusion), latent ≈ +41 USDC ; poche court terme vide, réserve intacte. Investi 22,7 %, engagé 38 % après la session de 18h15. Ce qui a marché : les achats de capitulation (BTC 52 700, ETH 1 515, XRP 0,865, SOL 65) sont tous en gain latent. Ce qui n'a pas marché : le filet BTC 55 000 fusionné sous un stop trop proche (leçon du 03/12). Session 18h15 : ajout de deux paliers moyen terme proches du cours, BTC 300 USDC à 52 450 et ETH 300 USDC à 1 560."
+  }
+ ]
+}
