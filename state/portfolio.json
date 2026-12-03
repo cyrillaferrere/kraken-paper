@@ -84,7 +84,23 @@
       "entry_price": 65.14299999653143,
       "breakeven_after_tp1": false,
       "tp_filled": 1,
-      "tp_blocked_until": 1796290800
+      "tp_blocked_until": 1796290800,
+      "pending_exits": {
+        "active_from": 1796339700,
+        "action": {
+          "take_profits": [
+            {
+              "price": 73.9,
+              "fraction": 1.0
+            }
+          ]
+        },
+        "stop_loss": 65.6,
+        "breakeven_after_tp1": false,
+        "entry_price": 65.14299999653143,
+        "parent": "2026-12-04-00h15",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0086",
@@ -1354,13 +1370,14 @@
     "2026-12-03-17h15",
     "2026-12-03-18h15",
     "2026-12-03-20h15",
-    "2026-12-03-23h10"
+    "2026-12-03-23h10",
+    "2026-12-04-00h15"
   ],
   "last_decision": {
-    "id": "2026-12-03-23h10",
-    "timestamp": "2026-12-03T23:10:00+01:00",
-    "rationale": "Ce que je vois : rebond du soir. BTC 53 700 (creux plus haut à 51 125 à 20h après 50 755 à midi, longues mèches basses, clôture 1h au-dessus de 53 400), ETH 1 640, SOL 69,7, XRP 0,866. Actualité : la chute venait de l'alerte cryptographie post-quantique (plus de 2 milliards de liquidations) ; ce soir les développeurs Bitcoin Core promettent des propositions de signatures post-quantiques d'ici fin janvier 2027, ce qui calme le marché, mais la peur peut revenir par vagues et l'emploi américain tombe demain à 14h30. Investi 27 %, engagé ≈ 32 % avec l'achat ETH 1 560 : sous la cible de 40 %. Ce que je fais (poche moyen terme) : un palier BTC de 400 USDC à 52 800, juste au-dessus de la zone retestée à 17h-18h (52 744). Il héritera du stop de la position, 49 000 : marge 7,2 %, au-dessus des 6 % requis. Objectifs de la position 57 500 / 61 500 ; gain/risque net de frais et de glissement ≈ 1,6 sur l'objectif moyen pondéré, même convention que les sessions précédentes. Engagé ≈ 38 % après cet ordre. Revue de pertinence : SOL stop 61,50 sous le plancher 62,32, objectifs 70,30 / 73,90 ; ETH achats 1 560 (marge 13,5 % au-dessus du stop 1 350) et 1 490 (9 % sous le cours, posé à 17h15, gardé car juste au-dessus du plancher du jour 1 479) ; XRP stop 0,81, cours revenu au PRU ; aucun ordre de plus de 3 jours, aucun stop au-dessus d'un achat en attente, aucun couple vendre puis racheter. Pas de court terme avant l'emploi américain. Ce que j'apprends : un creux plus haut après une capitulation est le premier vrai marqueur de rebond ; on s'expose par palier proche plutôt qu'en chassant le cours.",
-    "applied": "2026-12-03T23:05:57+01:00"
+    "id": "2026-12-04-00h15",
+    "timestamp": "2026-12-04T00:15:00+01:00",
+    "rationale": "Ce que je vois : l'objectif 1 de SOL (70,30, poche moyen terme) s'est exécuté à 23h20 : moitié de la position vendue, +7,67 USDC réalisés. Reste 1,532 SOL, PRU 65,14, stop encore à 61,50 et objectif 2 à 73,90. Cours vers minuit : SOL 69,43, BTC 53 508, ETH 1 628, XRP 0,861, le rebond du soir tient après le creux de midi (BTC 50 755). Actualité : la chute du 03/12 vient de l'alerte des agences américaines sur la cryptographie post-quantique (environ 2 milliards de liquidations) ; les agences précisent qu'il n'y a pas de menace immédiate, mais la peur peut revenir par vagues, et l'emploi américain tombe à 14h30. Ce que je fais (poche moyen terme) : j'applique la règle des sorties par paliers, stop SOL remonté au prix d'achat net de frais, 65,60 (5,5 % sous le cours), objectif 2 gardé à 73,90 sur tout le reste. Ce n'est pas un resserrement en pleine baisse : le marché rebondit et l'objectif 1 vient d'être touché. Aucun achat SOL en attente, donc pas de conflit stop/achat. Revue des autres ordres : achat BTC 52 800 (marge 7,2 % au-dessus du stop hérité 49 000), achats ETH 1 560 et 1 490 (stop 1 350), XRP stop 0,81 : tous cohérents, aucun ordre de plus de 3 jours, aucun couple vendre puis racheter. Pas de court terme avant l'emploi américain. Ce que j'apprends : après l'objectif 1, sécuriser le reste au prix d'achat transforme le trade en pari sans perte, ce qui compte quand la volatilité reste extrême.",
+    "applied": "2026-12-04T00:10:44+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1422,10 +1439,10 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 53507.7,
-    "ETHUSDC": 1627.5,
-    "SOLUSDC": 69.48,
-    "XRPUSDC": 0.85719,
+    "XBTUSDC": 53468.67,
+    "ETHUSDC": 1627.57,
+    "SOLUSDC": 69.41,
+    "XRPUSDC": 0.86066,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1440,8 +1457,8 @@
     "order": 94,
     "trade": 46
   },
-  "last_cycle": "2026-12-04T00:09:23+01:00",
-  "last_cycle_ts": 1796339363,
+  "last_cycle": "2026-12-04T00:10:44+01:00",
+  "last_cycle_ts": 1796339444,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1449,10 +1466,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796338800,
-    "SOLUSDC": 1796338800,
-    "XBTUSDC": 1796338800,
-    "XRPUSDC": 1796338800,
+    "ETHUSDC": 1796339100,
+    "SOLUSDC": 1796339100,
+    "XBTUSDC": 1796339100,
+    "XRPUSDC": 1796339100,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
