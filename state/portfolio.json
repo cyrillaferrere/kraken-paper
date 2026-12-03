@@ -63,7 +63,27 @@
       "entry_price": 1580.9750764592611,
       "breakeven_after_tp1": false,
       "tp_filled": 1,
-      "tp_blocked_until": 1796277900
+      "tp_blocked_until": 1796277900,
+      "pending_exits": {
+        "active_from": 1796292900,
+        "action": {
+          "take_profits": [
+            {
+              "price": 1750.0,
+              "fraction": 0.5
+            },
+            {
+              "price": 1900.0,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 1350.0,
+        "breakeven_after_tp1": false,
+        "entry_price": 1580.9750764592611,
+        "parent": "2026-12-03-11h15",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0080",
@@ -121,6 +141,60 @@
       "breakeven_after_tp1": false,
       "tp_filled": 0,
       "tp_blocked_until": 1796290800
+    },
+    {
+      "id": "O0083",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.19723087,
+      "price": 1515.0,
+      "stop_loss": 1350.0,
+      "take_profit": null,
+      "created": "2026-12-03T11:12:35+01:00",
+      "active_from": 1796292900,
+      "parent": null,
+      "decision_id": "2026-12-03-11h15",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1750.0,
+          "fraction": 0.5,
+          "qty": 0.09861543
+        },
+        {
+          "price": 1900.0,
+          "fraction": 0.5,
+          "qty": 0.09861544
+        }
+      ],
+      "breakeven_after_tp1": false
+    },
+    {
+      "id": "O0084",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "qty": 0.00472493,
+      "price": 52700.0,
+      "stop_loss": 49000.0,
+      "take_profit": null,
+      "created": "2026-12-03T11:12:35+01:00",
+      "active_from": 1796292900,
+      "parent": null,
+      "decision_id": "2026-12-03-11h15",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 57500.0,
+          "fraction": 0.5,
+          "qty": 0.00236246
+        },
+        {
+          "price": 61500.0,
+          "fraction": 0.5,
+          "qty": 0.00236247
+        }
+      ],
+      "breakeven_after_tp1": false
     }
   ],
   "closed_trades": [
@@ -1070,13 +1144,14 @@
     "2026-12-01-21h10",
     "2026-12-02-22h10",
     "2026-12-02-22h40",
-    "2026-12-03-07h20"
+    "2026-12-03-07h20",
+    "2026-12-03-11h15"
   ],
   "last_decision": {
-    "id": "2026-12-03-07h20",
-    "timestamp": "2026-12-03T07:20:00+01:00",
-    "rationale": "Ce que je vois : purge générale ce matin entre 6h et 7h (bougie 4h à −4,5 % sur BTC avec un pic de volume, toutes les cryptos au plus bas de 7 jours : BTC 56 280, ETH 1 571, SOL 67,2, XRP 0,897, RSI journaliers 29 à 36). Exécutions du cycle 07h09 : achat SOL 69,40 (O0077) puis stop SOL 68,19 sur toute la position (O0079, −13 USDC), achat BTC 58 000 (O0075, fusionné dans O0072, stop 52 800 inchangé, prix moyen 58 298), achat ETH 1 580 (O0073, fusionné dans O0074, stop 1 350 inchangé, prix moyen 1 581). Portefeuille 6 316 USDC, −1,7 % sur 7 jours, loin du garde-fou de −8 %. Ce que je fais : je ne touche à aucun stop (jamais resserrer en pleine baisse ; BTC 52 800 sous le plancher 3 mois 55 116, ETH 1 350 sous le plancher 6 mois 1 511). Je garde le filet BTC O0061 à 55 000 (2,3 % sous le cours, juste sous le plancher 3 mois). J'annule l'achat XRP O0078 à 0,89 : le cours glisse sans aucun marqueur de rebond et 0,89 n'est plus un plancher, je le replace plus bas sur le vrai plancher 30 jours 0,859 : achat 300 USDC à 0,865, stop 0,835 sous ce plancher, sorties 0,95 (sous la MA20 0,946 à 0,95) puis 1,02, gain/risque net ≈ 3,4. SOL n'a plus de position ni d'ordre : je pose un palier moyen terme de 200 USDC à 65,00 juste au-dessus du plancher 30 jours 64,81, stop 61,50 sous le plancher 6 mois 61,98, sorties 70,30 puis 73,90, gain/risque net ≈ 1,7. Pourquoi : la leçon du 14/11 dit de ne pas acheter un marché qui chute sans marqueurs de rebond, donc les paliers vont sur les vrais planchers et non au milieu de la glissade. Contrôles : aucun stop au-dessus d'un achat en attente (BTC 52 800 < 55 000 ; XRP 0,835 < 0,865 ; SOL 61,50 < 65,00), aucun couple vendre puis racheter, perte maximale si tout s'exécute puis touche les stops ≈ 245 USDC (≈ 3,9 %), sous la limite de 8 % même en ajoutant la baisse de la semaine. Pas de court terme avant l'emploi américain du 04/12 14h30. Ce que j'apprends : le stop SOL 68,30, à 1,6 % sous l'achat 69,40 et juste sous un plancher de 7 jours, a été balayé dans la même heure que l'achat ; c'est la même leçon que le 17/11 : un stop trop proche sous un plancher récent est emporté par la première purge, il faut le poser sous un plancher plus profond (30 jours ou 6 mois) et réduire la taille en conséquence. Poches : BTC, ETH, SOL, XRP moyen terme ; court terme vide ; réserve en USDC.",
-    "applied": "2026-12-03T07:10:49+01:00"
+    "id": "2026-12-03-11h15",
+    "timestamp": "2026-12-03T11:15:00+01:00",
+    "rationale": "Ce que je vois : nouvelle purge entre 10h et 11h. BTC est descendu à 52 555 (plus bas depuis septembre 2024, plancher 52 599 de 2024 testé) avec un pic de volume horaire 4 à 8 fois la normale, puis remonte à 54 260 ; ETH a touché 1 504, juste sous son plancher 6 mois 1 511, puis 1 538 ; SOL 64,09 puis 65,9 ; XRP 0,870 puis 0,891. RSI 4h entre 15 et 20, RSI journaliers 25 à 33. Exécutions du cycle 11h09 : achat SOL 65,00 (O0081, moyen terme) ; achat BTC filet 55 000 (O0061, moyen terme) fusionné dans le groupe BTC O0072, qui a gardé son stop 52 800 au lieu du stop 50 000 du filet ; 15 minutes plus tard, stop 52 800 touché, vente de toute la position BTC à 52 713 (−172,7 USDC). Portefeuille 6 186 USDC, −3,8 % sur 7 jours, sous le garde-fou de −8 %. Ce que je fais (poche moyen terme pour tout, court terme vide avant l'emploi américain du 04/12 14h30) : ETH, plus solide que BTC (−8,9 % contre −10,3 % sur 7 jours) et qui a rebondi sur son plancher 6 mois avec pic de volume et longue mèche basse : palier 300 USDC à 1 515, au-dessus de ce plancher, stop du groupe 1 350 inchangé (sous le plancher d'avril 2025 à 1 385). Sorties ETH recalées sur les résistances du moment, car 1 985 et 2 150 étaient à +29 % et +40 % du cours (règle du 28/11) : 1 750 (plus haut 7 jours) puis 1 900 ; gain/risque net du palier ≈ 1,7. BTC : réentrée modeste de 250 USDC à 52 700, juste au-dessus du plancher 2024 qui vient de tenir, stop 49 000 sous le plancher d'août 2024 à 49 104, sorties 57 500 (ancien support devenu résistance) puis 61 500 ; gain/risque net ≈ 1,65. Un seul ordre BTC pour éviter toute fusion avec un stop plus haut. XRP O0080 à 0,865 gardé (plancher 30 jours 0,859, 3 % sous le cours, crypto la plus solide). SOL : position et sorties O0082 gardées (stop 61,50 sous le plancher 6 mois 61,98). Pourquoi pas 40 % investis : régime de stress sans accumulation confirmée (briefing du jour, peur extrême), veille de l'emploi américain ; engagé après décision ≈ 22 %. Contrôles : aucun stop au-dessus d'un achat en attente (ETH 1 350 < 1 515 ; BTC 49 000 < 52 700 ; XRP 0,835 < 0,865), aucun couple vendre puis racheter, perte maximale si tout s'exécute puis touche les stops ≈ 120 USDC (≈ 1,9 %), soit ≈ −5,7 % sur 7 jours au pire. Ce que j'apprends : le 01/12, le stop du groupe BTC a été relevé à 52 800 alors que le filet 55 000 restait en attente avec son propre stop 50 000 ; à l'exécution, le moteur garde le stop du groupe existant, donc le filet a été acheté seulement 4 % au-dessus du stop et vendu dans le quart d'heure. Un achat en attente sur une crypto déjà en position hérite du stop de la position : il doit être à bonne distance au-dessus de ce stop (au moins l'écart prévu pour son propre stop), sinon on achète juste avant de tout vendre. Poches : ETH, BTC, SOL, XRP moyen terme ; court terme vide ; réserve en USDC.",
+    "applied": "2026-12-03T11:12:35+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1138,10 +1213,10 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 54169.21,
-    "ETHUSDC": 1539.45,
-    "SOLUSDC": 65.84,
-    "XRPUSDC": 0.89071,
+    "XBTUSDC": 53974.83,
+    "ETHUSDC": 1534.76,
+    "SOLUSDC": 65.57,
+    "XRPUSDC": 0.8899,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1153,11 +1228,11 @@
   "fees_total": 79.918968,
   "realized_pnl": -414.126664,
   "seq": {
-    "order": 82,
+    "order": 84,
     "trade": 41
   },
-  "last_cycle": "2026-12-03T11:09:21+01:00",
-  "last_cycle_ts": 1796292561,
+  "last_cycle": "2026-12-03T11:12:35+01:00",
+  "last_cycle_ts": 1796292755,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1165,10 +1240,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796292000,
-    "SOLUSDC": 1796292000,
-    "XBTUSDC": 1796292000,
-    "XRPUSDC": 1796292000,
+    "ETHUSDC": 1796292300,
+    "SOLUSDC": 1796292300,
+    "XBTUSDC": 1796292300,
+    "XRPUSDC": 1796292300,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
@@ -1186,6 +1261,11 @@
     "SOLUSDC": {
       "reference_price": 67.02,
       "reference_ts": 1796281944,
+      "last_session_id": "heartbeat-20261203-0812"
+    },
+    "XBTUSDC": {
+      "reference_price": 53974.83,
+      "reference_ts": 1796292755,
       "last_session_id": "heartbeat-20261203-0812"
     }
   },
