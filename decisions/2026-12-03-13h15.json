@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-03-13h15",
+ "timestamp": "2026-12-03T13:15:00+01:00",
+ "rationale": "Ce que je vois : la purge continue. BTC 52 253 (plus bas du jour 52 250), il a cassé le plancher 2024 de 52 599 qui avait tenu à 11h ; ETH 1 518 (plus bas 1 504), SOL 63,9, XRP 0,867. RSI 1h entre 11 et 19, RSI jour 17 à 26 : survente extrême mais aucun creux plus haut, aucun marqueur de rebond, volumes en baisse sur la dernière heure. Exécutions du cycle 12h19 : achats ETH 1 515 (300 USDC) et BTC 52 700 (250 USDC), tous deux moyen terme. Portefeuille 6 181 USDC, −6,4 % depuis le départ contre −22,8 % pour le BTC gardé, −3,8 % sur 7 jours (garde-fou −8 % loin). Revue globale : ETH a désormais un PRU de 1 550 (fusion) ; avec stop 1 350 et sorties 1 750 / 1 900, son gain/risque net tombe à ≈ 1,3, sous 1,5 : je recale les sorties à 1 745 (40 %, sous le plus haut 7 jours 1 752) et 1 990 (60 %, sous la résistance ronde 2 000), stop 1 350 inchangé (on ne resserre pas en pleine baisse) : gain/risque ≈ 1,6. BTC (PRU 52 816, stop 49 000, sorties 57 500 / 61 500) ≈ 1,55 ; SOL (PRU 65,14, stop 61,50, sorties 70,30 / 73,90) ≈ 1,65 ; XRP O0080 à 0,865 (stop 0,835, sorties 0,95 / 1,02) ≈ 2,3, posé ce matin à 0,3 % du cours : tous gardés. Ce que je fais (poche moyen terme) : pour avancer vers l'exposition cible sans acheter un couteau qui tombe, un seul nouveau palier ETH 350 USDC à 1 455, à 4 % sous le cours, au-dessus du seuil rond 1 450 et 7,8 % au-dessus du stop du groupe 1 350 (leçon de 11h15 : un palier hérite du stop du groupe, il doit en être loin) ; s'il s'exécute, PRU ETH ≈ 1 514 et gain/risque ≈ 2. Pas de palier BTC, SOL ou XRP supplémentaire : leurs stops de groupe (49 000, 61,50, 0,835) sont trop proches du cours pour y loger un achat sans le faire vendre aussitôt, et il n'y a pas de vrai plancher justifiant de les descendre. Court terme vide : pas de signal et veille de l'emploi américain du 04/12 à 14h30. Part investie ≈ 17 %, engagée avec XRP et ETH ≈ 28 % ; je n'atteins pas 40 % volontairement tant que la chute n'a pas montré un premier creux plus haut. Contrôles : aucun stop au-dessus d'un achat en attente (ETH 1 350 < 1 455, XRP 0,835 < 0,865), pas de couple vendre puis racheter ; perte maximale si tout s'exécute puis touche les stops ≈ 300 USDC (≈ 4,9 %), soit ≈ −8,6 % sur 7 jours dans le pire cas théorique simultané. Ce que j'apprends : une fusion de groupe change le PRU donc le gain/risque ; il faut le recalculer après chaque exécution d'un palier. Note technique : le groupe ETH a hérité d'un compteur tp_filled=1 d'une ancienne sortie, sans effet sur l'exécution des objectifs (breakeven désactivé). Briefing du jour déjà exploité à 7h20 et 11h15 (peur extrême, emploi US demain).",
+ "actions": [
+  {
+   "type": "update_exits",
+   "pair": "ETHUSDC",
+   "stop_loss": 1350,
+   "take_profits": [
+    {
+     "price": 1745,
+     "fraction": 0.4
+    },
+    {
+     "price": 1990,
+     "fraction": 0.6
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "ETHUSDC",
+   "side": "buy",
+   "quote_amount": 350,
+   "price": 1455,
+   "stop_loss": 1350,
+   "take_profits": [
+    {
+     "price": 1745,
+     "fraction": 0.4
+    },
+    {
+     "price": 1990,
+     "fraction": 0.6
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "Session 03/12 13h15 : BTC casse le plancher 2024 (52 250). Sorties ETH recalées 1 745 (40 %) / 1 990 (60 %) car le gain/risque était tombé à 1,3 après fusion ; nouveau palier ETH 350 USDC à 1 455. Investi ≈ 17 %, engagé ≈ 28 %."
+  }
+ ]
+}
