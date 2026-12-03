@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-03-23h10",
+  "timestamp": "2026-12-03T23:10:00+01:00",
+  "rationale": "Ce que je vois : rebond du soir. BTC 53 700 (creux plus haut à 51 125 à 20h après 50 755 à midi, longues mèches basses, clôture 1h au-dessus de 53 400), ETH 1 640, SOL 69,7, XRP 0,866. Actualité : la chute venait de l'alerte cryptographie post-quantique (plus de 2 milliards de liquidations) ; ce soir les développeurs Bitcoin Core promettent des propositions de signatures post-quantiques d'ici fin janvier 2027, ce qui calme le marché, mais la peur peut revenir par vagues et l'emploi américain tombe demain à 14h30. Investi 27 %, engagé ≈ 32 % avec l'achat ETH 1 560 : sous la cible de 40 %. Ce que je fais (poche moyen terme) : un palier BTC de 400 USDC à 52 800, juste au-dessus de la zone retestée à 17h-18h (52 744). Il héritera du stop de la position, 49 000 : marge 7,2 %, au-dessus des 6 % requis. Objectifs de la position 57 500 / 61 500 ; gain/risque net de frais et de glissement ≈ 1,6 sur l'objectif moyen pondéré, même convention que les sessions précédentes. Engagé ≈ 38 % après cet ordre. Revue de pertinence : SOL stop 61,50 sous le plancher 62,32, objectifs 70,30 / 73,90 ; ETH achats 1 560 (marge 13,5 % au-dessus du stop 1 350) et 1 490 (9 % sous le cours, posé à 17h15, gardé car juste au-dessus du plancher du jour 1 479) ; XRP stop 0,81, cours revenu au PRU ; aucun ordre de plus de 3 jours, aucun stop au-dessus d'un achat en attente, aucun couple vendre puis racheter. Pas de court terme avant l'emploi américain. Ce que j'apprends : un creux plus haut après une capitulation est le premier vrai marqueur de rebond ; on s'expose par palier proche plutôt qu'en chassant le cours.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "quote_amount": 400,
+      "price": 52800,
+      "stop_loss": 49000,
+      "take_profits": [
+        {
+          "price": 57500,
+          "fraction": 0.5
+        },
+        {
+          "price": 61500,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": false,
+      "compartment": "medium"
+    }
+  ]
+}
