@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-03-07h20",
+ "timestamp": "2026-12-03T07:20:00+01:00",
+ "rationale": "Ce que je vois : purge générale ce matin entre 6h et 7h (bougie 4h à −4,5 % sur BTC avec un pic de volume, toutes les cryptos au plus bas de 7 jours : BTC 56 280, ETH 1 571, SOL 67,2, XRP 0,897, RSI journaliers 29 à 36). Exécutions du cycle 07h09 : achat SOL 69,40 (O0077) puis stop SOL 68,19 sur toute la position (O0079, −13 USDC), achat BTC 58 000 (O0075, fusionné dans O0072, stop 52 800 inchangé, prix moyen 58 298), achat ETH 1 580 (O0073, fusionné dans O0074, stop 1 350 inchangé, prix moyen 1 581). Portefeuille 6 316 USDC, −1,7 % sur 7 jours, loin du garde-fou de −8 %. Ce que je fais : je ne touche à aucun stop (jamais resserrer en pleine baisse ; BTC 52 800 sous le plancher 3 mois 55 116, ETH 1 350 sous le plancher 6 mois 1 511). Je garde le filet BTC O0061 à 55 000 (2,3 % sous le cours, juste sous le plancher 3 mois). J'annule l'achat XRP O0078 à 0,89 : le cours glisse sans aucun marqueur de rebond et 0,89 n'est plus un plancher, je le replace plus bas sur le vrai plancher 30 jours 0,859 : achat 300 USDC à 0,865, stop 0,835 sous ce plancher, sorties 0,95 (sous la MA20 0,946 à 0,95) puis 1,02, gain/risque net ≈ 3,4. SOL n'a plus de position ni d'ordre : je pose un palier moyen terme de 200 USDC à 65,00 juste au-dessus du plancher 30 jours 64,81, stop 61,50 sous le plancher 6 mois 61,98, sorties 70,30 puis 73,90, gain/risque net ≈ 1,7. Pourquoi : la leçon du 14/11 dit de ne pas acheter un marché qui chute sans marqueurs de rebond, donc les paliers vont sur les vrais planchers et non au milieu de la glissade. Contrôles : aucun stop au-dessus d'un achat en attente (BTC 52 800 < 55 000 ; XRP 0,835 < 0,865 ; SOL 61,50 < 65,00), aucun couple vendre puis racheter, perte maximale si tout s'exécute puis touche les stops ≈ 245 USDC (≈ 3,9 %), sous la limite de 8 % même en ajoutant la baisse de la semaine. Pas de court terme avant l'emploi américain du 04/12 14h30. Ce que j'apprends : le stop SOL 68,30, à 1,6 % sous l'achat 69,40 et juste sous un plancher de 7 jours, a été balayé dans la même heure que l'achat ; c'est la même leçon que le 17/11 : un stop trop proche sous un plancher récent est emporté par la première purge, il faut le poser sous un plancher plus profond (30 jours ou 6 mois) et réduire la taille en conséquence. Poches : BTC, ETH, SOL, XRP moyen terme ; court terme vide ; réserve en USDC.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0078"
+  },
+  {
+   "type": "place_limit",
+   "pair": "XRPUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 0.865,
+   "stop_loss": 0.835,
+   "take_profits": [
+    {
+     "price": 0.95,
+     "fraction": 0.5
+    },
+    {
+     "price": 1.02,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "place_limit",
+   "pair": "SOLUSDC",
+   "side": "buy",
+   "quote_amount": 200,
+   "price": 65,
+   "stop_loss": 61.5,
+   "take_profits": [
+    {
+     "price": 70.3,
+     "fraction": 0.5
+    },
+    {
+     "price": 73.9,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "Réveil 03/12 07h09 : achats SOL 69,40, BTC 58 000, ETH 1 580 exécutés, stop SOL 68,19 touché (−13 USDC). Stops inchangés, XRP redescendu sur le plancher 30 jours (0,865), nouveau palier SOL 65,00. Perte maximale ≈ 245 USDC (≈ 3,9 %)."
+  }
+ ]
+}
