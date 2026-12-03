@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-03-17h15",
+ "timestamp": "2026-12-03T17:15:00+01:00",
+ "rationale": "Ce que je vois : purge puis rebond violent. Plus bas du jour BTC 50 755 (plus bas sur deux ans de bougies Kraken), ETH 1 479, SOL 62,32, XRP 0,850, avec un volume journalier ≈ 5 fois la moyenne (BTC) : c'est une capitulation sur plancher. Depuis, rebond de 5 à 8 % : BTC 54 593, ETH 1 618, SOL 68,61, XRP 0,889. ETH est la plus forte (≈ −1,7 % sur la journée contre −7,3 % pour BTC). Marqueurs : RSI 1h sorti de la survente (ETH 43, SOL 41), ETH et SOL au-dessus de leur moyenne 20 heures, longue mèche basse en 4h. Mais pas encore de creux plus haut, BTC reste sous sa moyenne 20 heures (56 130), RSI 4h et jour entre 24 et 38, volume horaire du rebond faible : pas de vraie confirmation, et emploi américain demain 04/12 à 14h30. Exécutions depuis 13h15 : achat XRP O0080 à 0,865 (345,44 XRP, moyen terme) au cycle de 14h09 ; aucun stop ni objectif touché (SOL est descendu à 62,32, à 1,3 % de son stop 61,50). Portefeuille 6 242,22 USDC au cycle de 17h09, −5,5 % depuis le départ contre −20,7 % pour le BTC gardé (5 240,84), −2,9 % sur 7 jours (garde-fou −8 % loin). Revue globale par crypto (tout est en poche moyen terme, court terme vide) : BTC PRU 52 816, stop 49 000 sous le plancher du jour, sorties 57 500 / 61 500, gardé. SOL PRU 65,14, stop 61,50 sous le plancher 6 mois 61,98, sorties 70,30 / 73,90, gardé. XRP PRU 0,867, stop 0,835 sous le plancher 0,850, sorties 0,95 / 1,02, gardé. ETH PRU 1 550, stop 1 350 sous le plancher deux ans 1 385, sorties 1 745 / 1 990 (gain/risque net ≈ 1,6), gardé. Seul ordre à revoir : l'achat ETH O0087 à 1 455, qui est maintenant à 10 % du cours et sous le plancher du jour 1 479 ; il ne s'exécuterait que si la capitulation est cassée. Ce que je fais (poche moyen terme) : j'annule O0087 et je repose le même palier ETH 350 USDC à 1 490, juste au-dessus du plus bas du jour, pour acheter un retest de ce plancher (le futur creux plus haut) plutôt que sa cassure ; à 7,9 % sous le cours, je ne chasse pas le rebond. Stop du groupe 1 350 inchangé, à 9,4 % sous 1 490 (plus que l'écart minimal de 6 %). S'il s'exécute : PRU ETH ≈ 1 528, gain/risque net ≈ 1,9. Pas d'achat BTC, SOL ou XRP : rebond non confirmé et stops de groupe trop proches pour y loger un palier. Contrôles : aucun stop au-dessus d'un achat en attente (ETH 1 350 < 1 490), pas de couple vendre puis racheter. Engagé ≈ 28 % (investi ≈ 23 %), perte maximale si tout s'exécute puis touche les stops ≈ 155 USDC (≈ 2,5 %). Ce que j'apprends : après une capitulation, un palier posé sous le plancher qui vient de tenir devient un pari sur sa cassure ; il faut le remonter au-dessus de ce plancher pour acheter le retest, ou l'annuler.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0087"
+  },
+  {
+   "type": "place_limit",
+   "pair": "ETHUSDC",
+   "side": "buy",
+   "quote_amount": 350,
+   "price": 1490,
+   "stop_loss": 1350,
+   "take_profits": [
+    {
+     "price": 1745,
+     "fraction": 0.4
+    },
+    {
+     "price": 1990,
+     "fraction": 0.6
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  },
+  {
+   "type": "note",
+   "text": "Session 03/12 17h15 : capitulation (BTC 50 755, ETH 1 479) puis rebond de 5 à 8 % non confirmé. Palier ETH 350 USDC recalé de 1 455 à 1 490, au-dessus du plancher du jour. Autres ordres gardés. Engagé ≈ 28 %."
+  }
+ ]
+}
