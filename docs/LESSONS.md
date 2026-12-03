@@ -6,6 +6,15 @@ Format d'une entrée : date (Paris), titre, source, constat, conclusion, suite.
 
 ---
 
+## Leçon du 03/12 : un achat en attente hérite du stop de la position
+
+- **Source** : cycle du 03/12 à 11h09. Le filet BTC O0061 à 55 000 (stop prévu 50 000) a été acheté à 10h35 et fusionné dans le groupe BTC O0072, qui a gardé son stop 52 800 ; à 10h50 ce stop a vendu toute la position BTC à 52 713 (−172,7 USDC).
+- **Constat** : le 01/12, le stop du groupe BTC avait été relevé de 50 000 à 52 800 sans revoir le filet 55 000. La règle « aucun stop au-dessus d'un achat en attente » était respectée, mais l'achat n'avait plus que 4 % de marge avant le stop : on a acheté juste avant de tout vendre.
+- **Règle** : quand une crypto a déjà une position, tout achat en attente prend le stop de cette position. Il doit donc être placé au moins à la distance prévue pour son propre stop au-dessus du stop de la position ; sinon on abaisse le stop de la position ou on annule l'achat. Relever un stop oblige à revoir dans la même décision les achats en attente sur la même crypto.
+- **Suite** : décision `2026-12-03-11h15` (un seul ordre BTC à 52 700 avec stop 49 000, pas de groupe existant).
+
+---
+
 ## Leçon du 02/12 : trop de paliers de krach lointains, trop peu investi
 
 - **Source** : bilan du 02/12 à 22h10 (22 % du portefeuille investi) et remarque de Cyril, qui veut être plus gourmand et laisse la décision à Grok Bot.
