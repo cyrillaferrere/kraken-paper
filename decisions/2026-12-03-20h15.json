@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-03-20h15",
+ "timestamp": "2026-12-03T20:15:00+01:00",
+ "rationale": "Ce que je vois : le palier BTC 52 450 (O0091, poche moyen terme) s'est exécuté à 19h05 et a fusionné comme prévu dans la position BTC : 0,01042 BTC, PRU 52 679, stop hérité 49 000 (marge 6,6 %), objectifs 57 500 / 61 500 recalculés sur toute la quantité. BTC 51 800 (RSI 4h 20, plus bas du jour 50 755 tenu), ETH 1 580, SOL 67,5, XRP 0,845. XRP est la plus faible : nouveau plus bas à 0,8364 il y a une heure, sous le plancher de midi (0,850), et son stop 0,835 n'est plus qu'à 1,2 % du cours et 0,2 % sous une simple mèche, pas sous un vrai plancher. Ce que je fais (poche moyen terme) : j'élargis le stop XRP de 0,835 à 0,81, sous le seuil rond 0,82, soit 6,6 % sous le PRU 0,867 comme pour BTC ; objectifs inchangés 0,95 / 1,02. Perte maximale XRP ≈ 21 USDC au lieu de ≈ 12 ; gain/risque net depuis le cours ≈ 3,8. Ce n'est pas un resserrement en pleine baisse, c'est l'inverse. Rien d'autre : BTC stop 49 000 sous son PRU, pas de nouvel achat BTC (le plan de krach 47 500 ne s'active que si la position est stoppée) ; ETH stop 1 350 sous les achats 1 560 et 1 490 ; SOL stop 61,50 sous le plancher 62,32 ; aucun couple vendre puis racheter, aucun ordre de plus de 3 jours ni à plus de 10 % du cours. Pas de court terme avant l'emploi américain de demain 14h30. Ce que j'apprends : un stop posé juste sous un plancher récent devient une cible quand ce plancher casse ; il faut le replacer sous le niveau suivant, pas le laisser collé à la mèche.",
+ "actions": [
+  {
+   "type": "update_exits",
+   "pair": "XRPUSDC",
+   "stop_loss": 0.81,
+   "take_profits": [
+    {
+     "price": 0.95,
+     "fraction": 0.5
+    },
+    {
+     "price": 1.02,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": false,
+   "compartment": "medium"
+  }
+ ]
+}
