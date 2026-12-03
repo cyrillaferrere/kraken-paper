@@ -232,6 +232,33 @@
       "entry_price": 0.8669030013955686,
       "breakeven_after_tp1": false,
       "tp_filled": 0
+    },
+    {
+      "id": "O0094",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "qty": 0.00754557,
+      "price": 52800.0,
+      "stop_loss": 49000.0,
+      "take_profit": null,
+      "created": "2026-12-03T23:05:57+01:00",
+      "active_from": 1796335800,
+      "parent": null,
+      "decision_id": "2026-12-03-23h10",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 57500.0,
+          "fraction": 0.5,
+          "qty": 0.00377278
+        },
+        {
+          "price": 61500.0,
+          "fraction": 0.5,
+          "qty": 0.00377279
+        }
+      ],
+      "breakeven_after_tp1": false
     }
   ],
   "closed_trades": [
@@ -1310,13 +1337,14 @@
     "2026-12-03-13h15",
     "2026-12-03-17h15",
     "2026-12-03-18h15",
-    "2026-12-03-20h15"
+    "2026-12-03-20h15",
+    "2026-12-03-23h10"
   ],
   "last_decision": {
-    "id": "2026-12-03-20h15",
-    "timestamp": "2026-12-03T20:15:00+01:00",
-    "rationale": "Ce que je vois : le palier BTC 52 450 (O0091, poche moyen terme) s'est exécuté à 19h05 et a fusionné comme prévu dans la position BTC : 0,01042 BTC, PRU 52 679, stop hérité 49 000 (marge 6,6 %), objectifs 57 500 / 61 500 recalculés sur toute la quantité. BTC 51 800 (RSI 4h 20, plus bas du jour 50 755 tenu), ETH 1 580, SOL 67,5, XRP 0,845. XRP est la plus faible : nouveau plus bas à 0,8364 il y a une heure, sous le plancher de midi (0,850), et son stop 0,835 n'est plus qu'à 1,2 % du cours et 0,2 % sous une simple mèche, pas sous un vrai plancher. Ce que je fais (poche moyen terme) : j'élargis le stop XRP de 0,835 à 0,81, sous le seuil rond 0,82, soit 6,6 % sous le PRU 0,867 comme pour BTC ; objectifs inchangés 0,95 / 1,02. Perte maximale XRP ≈ 21 USDC au lieu de ≈ 12 ; gain/risque net depuis le cours ≈ 3,8. Ce n'est pas un resserrement en pleine baisse, c'est l'inverse. Rien d'autre : BTC stop 49 000 sous son PRU, pas de nouvel achat BTC (le plan de krach 47 500 ne s'active que si la position est stoppée) ; ETH stop 1 350 sous les achats 1 560 et 1 490 ; SOL stop 61,50 sous le plancher 62,32 ; aucun couple vendre puis racheter, aucun ordre de plus de 3 jours ni à plus de 10 % du cours. Pas de court terme avant l'emploi américain de demain 14h30. Ce que j'apprends : un stop posé juste sous un plancher récent devient une cible quand ce plancher casse ; il faut le replacer sous le niveau suivant, pas le laisser collé à la mèche.",
-    "applied": "2026-12-03T20:10:37+01:00"
+    "id": "2026-12-03-23h10",
+    "timestamp": "2026-12-03T23:10:00+01:00",
+    "rationale": "Ce que je vois : rebond du soir. BTC 53 700 (creux plus haut à 51 125 à 20h après 50 755 à midi, longues mèches basses, clôture 1h au-dessus de 53 400), ETH 1 640, SOL 69,7, XRP 0,866. Actualité : la chute venait de l'alerte cryptographie post-quantique (plus de 2 milliards de liquidations) ; ce soir les développeurs Bitcoin Core promettent des propositions de signatures post-quantiques d'ici fin janvier 2027, ce qui calme le marché, mais la peur peut revenir par vagues et l'emploi américain tombe demain à 14h30. Investi 27 %, engagé ≈ 32 % avec l'achat ETH 1 560 : sous la cible de 40 %. Ce que je fais (poche moyen terme) : un palier BTC de 400 USDC à 52 800, juste au-dessus de la zone retestée à 17h-18h (52 744). Il héritera du stop de la position, 49 000 : marge 7,2 %, au-dessus des 6 % requis. Objectifs de la position 57 500 / 61 500 ; gain/risque net de frais et de glissement ≈ 1,6 sur l'objectif moyen pondéré, même convention que les sessions précédentes. Engagé ≈ 38 % après cet ordre. Revue de pertinence : SOL stop 61,50 sous le plancher 62,32, objectifs 70,30 / 73,90 ; ETH achats 1 560 (marge 13,5 % au-dessus du stop 1 350) et 1 490 (9 % sous le cours, posé à 17h15, gardé car juste au-dessus du plancher du jour 1 479) ; XRP stop 0,81, cours revenu au PRU ; aucun ordre de plus de 3 jours, aucun stop au-dessus d'un achat en attente, aucun couple vendre puis racheter. Pas de court terme avant l'emploi américain. Ce que j'apprends : un creux plus haut après une capitulation est le premier vrai marqueur de rebond ; on s'expose par palier proche plutôt qu'en chassant le cours.",
+    "applied": "2026-12-03T23:05:57+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1371,17 +1399,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796328000,
-    "ETHUSDC": 1796328000,
-    "SOLUSDC": 1796328000,
-    "XRPUSDC": 1796328000,
+    "XBTUSDC": 1796331600,
+    "ETHUSDC": 1796331600,
+    "SOLUSDC": 1796331600,
+    "XRPUSDC": 1796331600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 51985.21,
-    "ETHUSDC": 1603.85,
-    "SOLUSDC": 67.86,
-    "XRPUSDC": 0.85091,
+    "XBTUSDC": 53650.17,
+    "ETHUSDC": 1635.94,
+    "SOLUSDC": 69.69,
+    "XRPUSDC": 0.86694,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1393,11 +1421,11 @@
   "fees_total": 82.438887,
   "realized_pnl": -414.126664,
   "seq": {
-    "order": 93,
+    "order": 94,
     "trade": 45
   },
-  "last_cycle": "2026-12-03T22:09:31+01:00",
-  "last_cycle_ts": 1796332171,
+  "last_cycle": "2026-12-03T23:05:57+01:00",
+  "last_cycle_ts": 1796335557,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1405,10 +1433,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796331600,
-    "SOLUSDC": 1796331600,
-    "XBTUSDC": 1796331600,
-    "XRPUSDC": 1796331600,
+    "ETHUSDC": 1796335200,
+    "SOLUSDC": 1796335200,
+    "XBTUSDC": 1796335200,
+    "XRPUSDC": 1796335200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
