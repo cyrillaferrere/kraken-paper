@@ -62,3 +62,6 @@ Format d'une entrée : date (Paris), titre, source, constat, conclusion, suite.
 
 - **Constat** : entre 23h35 et 00h05, BTC est passé de 48 000 à 43 000 et ETH de 1 500 à 1 323. Le palier ETH 1 490 s'est exécuté et a hérité du stop 1 350, posé pratiquement sur le plus bas du jour (1 350,01) : la cassure suivante a emporté toute la position ETH moyen terme (0,83 ETH), plus SOL (stop 59), le court terme ETH (stop 1 468) et le filet BTC (stop 43 500).
 - **Règle** : un stop doit être nettement sous le plancher (pas pile dessus), et quand le marché enchaîne des vagues de baisse sans signal de rebond, ne pas laisser un palier proche grossir une position dont le stop est serré. Le garde-fou des 8 % sur 7 jours a été atteint : plus de nouveau trade avant le point avec Cyril.
+
+## 05/12/2026 00h15 – Pause après garde-fou
+Cyril a délégué le choix : pause, aucun nouvel ordre jusqu'au lundi 07/12 inclus. Ensuite, reprise seulement s'il y a un vrai plancher et une confirmation (clôture journalière au-dessus d'un niveau repris), avec de petits paliers loin sous le cours et des stops nettement sous les planchers.
