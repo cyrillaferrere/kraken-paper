@@ -5,36 +5,18 @@
   "start_capital": 6606.42,
   "start_time": "2026-11-13T22:56:24+01:00",
   "start_ts": 1794606984,
-  "cash": 4537.415762,
+  "cash": 4591.893047,
   "positions": {
     "ETHUSDC": {
       "base": "ETH",
-      "qty": 0.7565084,
-      "avg_cost": 1550.4036431849272,
-      "fees_paid": 3.27912,
+      "qty": 0.82793664,
+      "avg_cost": 1537.2119542867435,
+      "fees_paid": 4.951219,
       "by_compartment": {
         "medium": {
-          "qty": 0.59397317,
-          "avg_cost": 1554.517349832485,
-          "fees_paid": 2.731311
-        },
-        "short": {
-          "qty": 0.16253523,
-          "avg_cost": 1535.3704016046245,
-          "fees_paid": 0.547809
-        }
-      }
-    },
-    "SOLUSDC": {
-      "base": "SOL",
-      "qty": 2.84575981,
-      "avg_cost": 63.13859989118336,
-      "fees_paid": 0.394422,
-      "by_compartment": {
-        "medium": {
-          "qty": 2.84575981,
-          "avg_cost": 63.13859989118336,
-          "fees_paid": 0.394422
+          "qty": 0.82793664,
+          "avg_cost": 1537.2119542867435,
+          "fees_paid": 3.498243
         }
       }
     },
@@ -54,37 +36,10 @@
   },
   "open_orders": [
     {
-      "id": "O0090",
-      "pair": "ETHUSDC",
-      "side": "buy",
-      "qty": 0.23396347,
-      "price": 1490.0,
-      "stop_loss": 1350.0,
-      "take_profit": null,
-      "created": "2026-12-03T17:12:03+01:00",
-      "active_from": 1796314500,
-      "parent": null,
-      "decision_id": "2026-12-03-17h15",
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 1745.0,
-          "fraction": 0.4,
-          "qty": 0.09358538
-        },
-        {
-          "price": 1990.0,
-          "fraction": 0.6,
-          "qty": 0.14037809
-        }
-      ],
-      "breakeven_after_tp1": false
-    },
-    {
       "id": "O0098",
       "pair": "ETHUSDC",
       "side": "sell",
-      "qty": 0.59397317,
+      "qty": 0.82793664,
       "price": 1890.0,
       "stop_loss": 1350.0,
       "take_profit": null,
@@ -97,72 +52,18 @@
         {
           "price": 1890.0,
           "fraction": 0.5,
-          "qty": 0.29698658
+          "qty": 0.41396831
         },
         {
           "price": 1990.0,
           "fraction": 0.5,
-          "qty": 0.29698659
+          "qty": 0.41396833
         }
       ],
-      "entry_price": 1554.517349832485,
+      "entry_price": 1537.2119542867435,
       "breakeven_after_tp1": true,
-      "tp_filled": 1
-    },
-    {
-      "id": "O0102",
-      "pair": "SOLUSDC",
-      "side": "sell",
-      "qty": 2.84575981,
-      "price": 70.3,
-      "stop_loss": 59.0,
-      "take_profit": null,
-      "created": "2026-12-04T19:00:00+01:00",
-      "active_from": 1796407500,
-      "parent": "O0100",
-      "decision_id": null,
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 70.3,
-          "fraction": 0.5,
-          "qty": 1.4228799
-        },
-        {
-          "price": 73.9,
-          "fraction": 0.5,
-          "qty": 1.42287991
-        }
-      ],
-      "entry_price": 63.13859989118336,
-      "breakeven_after_tp1": true,
-      "tp_filled": 0,
-      "tp_blocked_until": 1796407500
-    },
-    {
-      "id": "O0105",
-      "pair": "ETHUSDC",
-      "side": "sell",
-      "qty": 0.16253523,
-      "price": 1655.0,
-      "stop_loss": 1468.0,
-      "take_profit": null,
-      "created": "2026-12-04T21:05:00+01:00",
-      "active_from": 1796415000,
-      "parent": "O0103",
-      "decision_id": null,
-      "compartment": "short",
-      "take_profits": [
-        {
-          "price": 1655.0,
-          "fraction": 1.0,
-          "qty": 0.16253523
-        }
-      ],
-      "entry_price": 1535.3704016046245,
-      "breakeven_after_tp1": false,
-      "tp_filled": 0,
-      "tp_blocked_until": 1796415000
+      "tp_filled": 1,
+      "tp_blocked_until": 1796424000
     },
     {
       "id": "O0106",
@@ -1444,6 +1345,90 @@
       "compartment": "medium",
       "time_source": "m5",
       "slippage_rate": 0.0015306097415435462
+    },
+    {
+      "id": "T0055",
+      "order_id": "O0090",
+      "pair": "ETHUSDC",
+      "base": "ETH",
+      "side": "buy",
+      "qty": 0.23396347,
+      "price": 1490.0,
+      "fee": 0.766932,
+      "fee_rate": 0.0022,
+      "volume_30d_usd": 22642.81,
+      "engine_version": "0.2.2",
+      "liquidity": "maker",
+      "reason": "limit",
+      "time": "2026-12-04T23:35:00+01:00",
+      "ts": 1796423700,
+      "realized_pnl": null,
+      "compartment": "medium",
+      "time_source": "m5",
+      "exit_merge": {
+        "order_id": "O0098",
+        "previous_qty": 0.59397317,
+        "new_qty": 0.82793664,
+        "added_qty": 0.23396347,
+        "stop_loss": 1350.0,
+        "ignored_stop_loss": 1350.0,
+        "ignored_take_profits": [
+          {
+            "price": 1745.0,
+            "fraction": 0.4,
+            "qty": 0.09358538
+          },
+          {
+            "price": 1990.0,
+            "fraction": 0.6,
+            "qty": 0.14037809
+          }
+        ],
+        "new_entry_price": 1537.2119542867435,
+        "compartment": "medium"
+      }
+    },
+    {
+      "id": "T0056",
+      "order_id": "O0105",
+      "pair": "ETHUSDC",
+      "base": "ETH",
+      "side": "sell",
+      "qty": 0.16253523,
+      "price": 1465.54,
+      "fee": 0.905167,
+      "fee_rate": 0.0038,
+      "volume_30d_usd": 22991.42,
+      "engine_version": "0.2.2",
+      "liquidity": "taker",
+      "reason": "stop_loss",
+      "time": "2026-12-04T23:40:00+01:00",
+      "ts": 1796424000,
+      "realized_pnl": -12.255067,
+      "compartment": "short",
+      "time_source": "m5",
+      "slippage_rate": 0.0016763146264611132
+    },
+    {
+      "id": "T0057",
+      "order_id": "O0102",
+      "pair": "SOLUSDC",
+      "base": "SOL",
+      "side": "sell",
+      "qty": 2.84575981,
+      "price": 58.75,
+      "fee": 0.635316,
+      "fee_rate": 0.0038,
+      "volume_30d_usd": 23229.62,
+      "engine_version": "0.2.2",
+      "liquidity": "taker",
+      "reason": "stop_loss",
+      "time": "2026-12-04T23:45:00+01:00",
+      "ts": 1796424300,
+      "realized_pnl": -13.124217,
+      "compartment": "medium",
+      "time_source": "m5",
+      "slippage_rate": 0.004271157445641214
     }
   ],
   "processed_decisions": [
@@ -1569,16 +1554,16 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796418000,
-    "ETHUSDC": 1796418000,
-    "SOLUSDC": 1796418000,
+    "XBTUSDC": 1796421600,
+    "ETHUSDC": 1796421600,
+    "SOLUSDC": 1796421600,
     "XRPUSDC": 1796414400,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 48557.73,
-    "ETHUSDC": 1511.54,
-    "SOLUSDC": 60.98,
+    "XBTUSDC": 43000.0,
+    "ETHUSDC": 1339.53,
+    "SOLUSDC": 56.33,
     "XRPUSDC": 0.78052,
     "LINKUSDC": 9.09784
   },
@@ -1588,14 +1573,14 @@
     "start_price": 68358.17,
     "start_time": "2026-11-13T22:56:49+01:00"
   },
-  "fees_total": 90.309695,
-  "realized_pnl": -516.792196,
+  "fees_total": 92.61711,
+  "realized_pnl": -542.17148,
   "seq": {
     "order": 106,
-    "trade": 54
+    "trade": 57
   },
-  "last_cycle": "2026-12-04T23:09:24+01:00",
-  "last_cycle_ts": 1796422164,
+  "last_cycle": "2026-12-05T00:09:21+01:00",
+  "last_cycle_ts": 1796425761,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1603,28 +1588,25 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796421600,
-    "SOLUSDC": 1796421600,
-    "XBTUSDC": 1796421600,
+    "ETHUSDC": 1796425200,
+    "SOLUSDC": 1796425200,
+    "XBTUSDC": 1796425200,
     "XRPUSDC": 1796418000,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
   "price_move_watch": {
     "ETHUSDC": {
-      "reference_price": 1533.06,
-      "reference_ts": 1796414972,
-      "last_session_id": "2026-12-04-20h15"
-    },
-    "SOLUSDC": {
-      "reference_price": 61.58,
-      "reference_ts": 1796414972,
-      "last_session_id": "2026-12-04-20h15"
+      "reference_price": 1339.53,
+      "reference_ts": 1796425761,
+      "last_session_id": "2026-12-04-20h15",
+      "last_wakeup_ts": 1796425761
     },
     "XBTUSDC": {
-      "reference_price": 48358.78,
-      "reference_ts": 1796414972,
-      "last_session_id": "2026-12-04-20h15"
+      "reference_price": 43000.0,
+      "reference_ts": 1796425761,
+      "last_session_id": "2026-12-04-20h15",
+      "last_wakeup_ts": 1796425761
     }
   },
   "signaled_conflicts": []
