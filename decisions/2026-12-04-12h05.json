@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04-12h05",
+  "timestamp": "2026-12-04T12:05:00+01:00",
+  "rationale": "Demande explicite de Cyril (04/12 12h00) : descendre le stop XRP de 0,81 à 0,76, sous le plancher de novembre. XRP cote 0,813, à 0,4 % de son stop posé juste sous un plancher visible, donc exposé à une sortie sur simple mèche. Élargir un stop n'est pas un resserrement. Perte maximale sur XRP portée d'environ 20 à environ 38 USDC (0,6 % du portefeuille). Objectifs inchangés 0,97 (moitié) puis 1,02, stop au prix d'achat après l'objectif 1. Poche moyen terme.",
+  "actions": [
+    {
+      "type": "update_exits",
+      "pair": "XRPUSDC",
+      "stop_loss": 0.76,
+      "take_profits": [
+        {"price": 0.97, "fraction": 0.5},
+        {"price": 1.02, "fraction": 0.5}
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
