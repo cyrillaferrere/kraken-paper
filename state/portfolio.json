@@ -134,55 +134,6 @@
       "tp_filled": 1
     },
     {
-      "id": "O0099",
-      "pair": "XRPUSDC",
-      "side": "sell",
-      "qty": 345.43905303,
-      "price": 0.97,
-      "stop_loss": 0.76,
-      "take_profit": null,
-      "created": "2026-12-04T12:05:00+01:00",
-      "active_from": 1796382300,
-      "parent": "2026-12-04-12h05",
-      "decision_id": null,
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 0.97,
-          "fraction": 0.5,
-          "qty": 172.71952651
-        },
-        {
-          "price": 1.02,
-          "fraction": 0.5,
-          "qty": 172.71952652
-        }
-      ],
-      "entry_price": 0.8669030013955686,
-      "breakeven_after_tp1": true,
-      "tp_filled": 0,
-      "pending_exits": {
-        "active_from": 1796390100,
-        "action": {
-          "take_profits": [
-            {
-              "price": 1.04,
-              "fraction": 0.5
-            },
-            {
-              "price": 1.1,
-              "fraction": 0.5
-            }
-          ]
-        },
-        "stop_loss": 0.76,
-        "breakeven_after_tp1": true,
-        "entry_price": 0.8669030013955686,
-        "parent": "2026-12-04-14h15",
-        "compartment": "medium"
-      }
-    },
-    {
       "id": "O0100",
       "pair": "SOLUSDC",
       "side": "buy",
@@ -208,6 +159,35 @@
         }
       ],
       "breakeven_after_tp1": true
+    },
+    {
+      "id": "O0101",
+      "pair": "XRPUSDC",
+      "side": "sell",
+      "qty": 345.43905303,
+      "price": 1.04,
+      "stop_loss": 0.76,
+      "take_profit": null,
+      "created": "2026-12-04T14:15:00+01:00",
+      "active_from": 1796390100,
+      "parent": "2026-12-04-14h15",
+      "decision_id": null,
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1.04,
+          "fraction": 0.5,
+          "qty": 172.71952651
+        },
+        {
+          "price": 1.1,
+          "fraction": 0.5,
+          "qty": 172.71952652
+        }
+      ],
+      "entry_price": 0.8669030013955686,
+      "breakeven_after_tp1": true,
+      "tp_filled": 0
     }
   ],
   "closed_trades": [
@@ -1480,17 +1460,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796385600,
-    "ETHUSDC": 1796385600,
-    "SOLUSDC": 1796385600,
-    "XRPUSDC": 1796385600,
+    "XBTUSDC": 1796389200,
+    "ETHUSDC": 1796389200,
+    "SOLUSDC": 1796389200,
+    "XRPUSDC": 1796389200,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 51787.4,
-    "ETHUSDC": 1574.59,
-    "SOLUSDC": 65.77,
-    "XRPUSDC": 0.82236,
+    "XBTUSDC": 52196.67,
+    "ETHUSDC": 1585.37,
+    "SOLUSDC": 65.85,
+    "XRPUSDC": 0.8283,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1502,11 +1482,11 @@
   "fees_total": 84.591021,
   "realized_pnl": -406.326302,
   "seq": {
-    "order": 100,
+    "order": 101,
     "trade": 49
   },
-  "last_cycle": "2026-12-04T14:15:47+01:00",
-  "last_cycle_ts": 1796390147,
+  "last_cycle": "2026-12-04T15:09:21+01:00",
+  "last_cycle_ts": 1796393361,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1514,33 +1494,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796389800,
-    "SOLUSDC": 1796389800,
-    "XBTUSDC": 1796389800,
-    "XRPUSDC": 1796389800,
+    "ETHUSDC": 1796392800,
+    "SOLUSDC": 1796392800,
+    "XBTUSDC": 1796392800,
+    "XRPUSDC": 1796392800,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
   "price_move_watch": {
     "ETHUSDC": {
-      "reference_price": 1574.59,
-      "reference_ts": 1796390147,
-      "last_session_id": "2026-12-04-14h15"
+      "reference_price": 1585.37,
+      "reference_ts": 1796393361,
+      "last_session_id": "2026-12-04-14h20"
     },
     "XRPUSDC": {
-      "reference_price": 0.82236,
-      "reference_ts": 1796390147,
-      "last_session_id": "2026-12-04-14h15"
+      "reference_price": 0.8283,
+      "reference_ts": 1796393361,
+      "last_session_id": "2026-12-04-14h20"
     },
     "XBTUSDC": {
-      "reference_price": 51787.4,
-      "reference_ts": 1796390147,
-      "last_session_id": "2026-12-04-14h15"
+      "reference_price": 52196.67,
+      "reference_ts": 1796393361,
+      "last_session_id": "2026-12-04-14h20"
     },
     "SOLUSDC": {
-      "reference_price": 65.77,
-      "reference_ts": 1796390147,
-      "last_session_id": "2026-12-04-14h15"
+      "reference_price": 65.85,
+      "reference_ts": 1796393361,
+      "last_session_id": "2026-12-04-14h20"
     }
   },
   "signaled_conflicts": []
