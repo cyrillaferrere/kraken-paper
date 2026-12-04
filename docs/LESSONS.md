@@ -58,3 +58,7 @@ Format d'une entrée : date (Paris), titre, source, constat, conclusion, suite.
 
 - **Constat** : des paliers SOL (60) et XRP (0,82) posés le 20/11 sont restés 8 jours sans réévaluation, loin du cours, dont un sous 1,5 de gain/risque net (XRP 0,82 vers 0,95 ≈ 1,20).
 - **Règle** : à chaque session, tout ordre de plus de 3 jours ou à plus de 10 % du cours est réévalué sur les supports et résistances du moment (recalé, gardé avec justification, ou annulé) ; tout ordre sous 1,5 de gain/risque est corrigé ou annulé dans la même session.
+## Leçon du 04/12 : krach de nuit et garde-fou des 8 %
+
+- **Constat** : entre 23h35 et 00h05, BTC est passé de 48 000 à 43 000 et ETH de 1 500 à 1 323. Le palier ETH 1 490 s'est exécuté et a hérité du stop 1 350, posé pratiquement sur le plus bas du jour (1 350,01) : la cassure suivante a emporté toute la position ETH moyen terme (0,83 ETH), plus SOL (stop 59), le court terme ETH (stop 1 468) et le filet BTC (stop 43 500).
+- **Règle** : un stop doit être nettement sous le plancher (pas pile dessus), et quand le marché enchaîne des vagues de baisse sans signal de rebond, ne pas laisser un palier proche grossir une position dont le stop est serré. Le garde-fou des 8 % sur 7 jours a été atteint : plus de nouveau trade avant le point avec Cyril.
