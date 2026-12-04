@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-04-20h15",
+  "timestamp": "2026-12-04T20:15:00+01:00",
+  "rationale": "Ce que je vois : le stop BTC à 49 000 (poche moyen terme) a été touché à 19h55, vendu à 48 949,52 : 0,01797 BTC, -72,14 USDC réalisés. Il ne reste aucune position BTC. BTC a cassé 50 000 sur le plus gros volume horaire de la journée, plus bas 48 844 (plus bas depuis août 2024), cote 49 470 ; RSI journalier 22, 4h 23,5 : très survendu mais tendance baissière forte. ETH 1 555 (tient bien, plancher 1 479), SOL 62,8 (plancher 62,0), XRP 0,781 (plancher 0,775). Actualité : peur post-quantique et IA toujours là, indice Fear and Greed CoinMarketCap à 4, plus bas historique (Decrypt, CNBC 04/12) ; supports cités vers 45 600. Ce que je fais : j'applique le plan prévu, achat BTC de crash 200 USDC à 47 500 (poche moyen terme), stop 43 500 sous le support de 45 600, objectifs 55 000 (moitié) puis 57 500, stop au prix d'achat après l'objectif 1. Aucune position BTC ouverte, donc pas de stop hérité : marge 8,4 %. Gain/risque net de frais et glissement environ 1,7 sur le premier objectif, 1,9 en moyenne. Revue globale : ETH position 0,594 à 1 554,5 stop 1 350, palier moyen terme 1 490 (stop hérité 1 350, marge 9,4 %) et achat court terme 1 532 stop 1 468 (poche distincte, pas de fusion) gardés, aucun stop au-dessus d'un achat en attente. SOL 2,846 à 63,14, stop 59,0 (6 % sous le cours), gardé : on ne resserre pas un stop en pleine baisse. XRP stop 0,76 (demande de Cyril) gardé. Pourquoi rien d'autre : marché en chute libre, on ne rajoute pas d'exposition corrélée ; le filet BTC est loin sous le cours et petit (perte max environ 18 USDC). Garde-fou 7 jours : -5,3 % depuis le plus haut (6 436), sous les 8 %. Ce que j'apprends : un stop posé juste sous un plancher récent saute à la cassure ; le filet de crash doit être loin et petit. Briefing ChatGPT du jour déjà exploité ce matin.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "quote_amount": 200,
+      "price": 47500,
+      "stop_loss": 43500,
+      "take_profits": [
+        {
+          "price": 55000,
+          "fraction": 0.5
+        },
+        {
+          "price": 57500,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
