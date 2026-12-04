@@ -89,7 +89,27 @@
       "entry_price": 1554.517349832485,
       "breakeven_after_tp1": false,
       "tp_filled": 1,
-      "tp_blocked_until": 1796363700
+      "tp_blocked_until": 1796363700,
+      "pending_exits": {
+        "active_from": 1796371800,
+        "action": {
+          "take_profits": [
+            {
+              "price": 1890.0,
+              "fraction": 0.5
+            },
+            {
+              "price": 1990.0,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 1350.0,
+        "breakeven_after_tp1": true,
+        "entry_price": 1554.517349832485,
+        "parent": "2026-12-04-09h10",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0090",
@@ -1385,13 +1405,14 @@
     "2026-12-03-20h15",
     "2026-12-03-23h10",
     "2026-12-04-00h15",
-    "2026-12-04-04h15"
+    "2026-12-04-04h15",
+    "2026-12-04-09h10"
   ],
   "last_decision": {
-    "id": "2026-12-04-04h15",
-    "timestamp": "2026-12-04T04:15:00+01:00",
-    "rationale": "Ce que je vois : l'achat BTC à 52 800 (poche moyen terme) s'est exécuté à 00h25 et a fusionné dans la position (0,01797 BTC, PRU 52 779, stop 49 000, marge 7,2 %). Cours vers 4h : BTC 52 270, ETH 1 592, SOL 68,47, XRP 0,855, rebond du soir en partie effacé mais plancher de 50 755 tenu. Actualité : la pression reste liée aux alertes sur la cryptographie post-quantique, aux sorties des ETF et aux rumeurs de hausse des taux de la Fed le 9/12 ; emploi américain à 14h30. Ce que je fais (poche moyen terme) : la revue de pertinence montre deux positions sous 1,5 de gain/risque net calculé sur l'objectif 1 depuis le PRU : BTC (57 500 donne environ 1,07 après la fusion) et XRP (0,95 donne environ 1,25). Je remonte l'objectif 1 de BTC à 59 300, juste sous la résistance 59 380-59 570 du 3/12 (gain/risque 1,50), objectif 2 gardé à 61 500, et l'objectif 1 de XRP à 0,97, sous la zone 0,96-0,98 de fin novembre (1,56), objectif 2 gardé à 1,02. Stops inchangés, sous les vrais planchers, sans resserrement en pleine baisse, et stop au prix d'achat automatique après l'objectif 1. Revue globale : SOL stop 65,60 au prix d'achat, objectif 73,90 ; ETH achats 1 560 et 1 490 avec stop 1 350 (marges 13,5 % et 9,4 %), aucun stop au-dessus d'un achat en attente, aucun ordre de plus de 3 jours. Exposition environ 32 % investis et 37 % avec l'achat ETH proche ; pas d'autre achat possible sans violer la marge de 6 % avec les stops hérités (BTC, SOL, XRP), le complément viendra du court terme en test après 14h30. Briefing ChatGPT du jour pas encore déposé (attendu vers 8h). Ce que j'apprends : la fusion d'un achat dans une position change le PRU, donc le gain/risque de l'objectif 1 doit être recalculé après chaque fusion.",
-    "applied": "2026-12-04T04:13:50+01:00"
+    "id": "2026-12-04-09h10",
+    "timestamp": "2026-12-04T09:10:00+01:00",
+    "rationale": "Ce que je vois : nouvelle vague de baisse ce matin, BTC a touché 50 150 (plus bas depuis plus de deux ans sur Kraken) et cote 50 280, ETH 1 538, SOL 66,6, XRP 0,826 (nouveau plus bas à 6 mois). RSI journalier BTC 24, indice de peur à 6/100. Actualité : la peur liée à la cryptographie post-quantique (appel de la NSA) continue, avec 715 M USD de sorties des ETF BTC le 3/12 et beaucoup de liquidations ; emploi américain à 14h30, donc aucun nouveau trade court terme avant. L'achat ETH à 1 560 (poche moyen terme) s'est exécuté à 6h et a fusionné : 0,594 ETH, PRU 1 554,5, stop 1 350. Revue de pertinence : avec ce nouveau PRU, l'objectif suivant d'ETH à 1 745 ne donne plus que 0,9 de gain/risque net de frais et glissement, sous le seuil de 1,5. Ce que je fais (poche moyen terme) : objectifs ETH recalés à 1 890 (moitié, zone de cassure de mi-novembre, gain/risque 1,54, et 1,77 si l'achat à 1 490 s'exécute) puis 1 990 ; stop 1 350 inchangé sous le vrai plancher, pas de resserrement en pleine baisse. Revue globale par crypto : BTC stop 49 000 (2,6 % sous le cours, gain/risque 1,53 vers 59 300), XRP stop 0,81 (gain/risque 1,58 vers 0,97), SOL stop au prix d'achat 65,6, achat ETH 1 490 gardé (3 % sous le cours, marge 9,4 % au stop hérité 1 350, posé hier). Aucun stop au-dessus d'un achat en attente. Filet BTC à 47 500 toujours en réserve : interdit tant que la position BTC avec stop 49 000 est ouverte. Exposition : environ 36 % investis, 42 % avec l'achat ETH proche, cible atteinte. Garde-fou : -4,8 % sur 7 jours, sous les 8 %. Ce que j'apprends : chaque achat fusionné fait baisser le PRU mais peut faire tomber le gain/risque d'un objectif déjà posé ; il faut le recalculer après chaque exécution.",
+    "applied": "2026-12-04T09:05:36+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1446,17 +1467,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796364000,
-    "ETHUSDC": 1796364000,
-    "SOLUSDC": 1796364000,
-    "XRPUSDC": 1796364000,
+    "XBTUSDC": 1796367600,
+    "ETHUSDC": 1796367600,
+    "SOLUSDC": 1796367600,
+    "XRPUSDC": 1796367600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 51073.49,
-    "ETHUSDC": 1547.16,
-    "SOLUSDC": 67.24,
-    "XRPUSDC": 0.83586,
+    "XBTUSDC": 50574.64,
+    "ETHUSDC": 1547.0,
+    "SOLUSDC": 66.6,
+    "XRPUSDC": 0.82605,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1471,8 +1492,8 @@
     "order": 97,
     "trade": 48
   },
-  "last_cycle": "2026-12-04T08:47:17+01:00",
-  "last_cycle_ts": 1796370437,
+  "last_cycle": "2026-12-04T09:05:36+01:00",
+  "last_cycle_ts": 1796371536,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1480,10 +1501,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796370000,
-    "SOLUSDC": 1796370000,
-    "XBTUSDC": 1796370000,
-    "XRPUSDC": 1796370000,
+    "ETHUSDC": 1796371200,
+    "SOLUSDC": 1796371200,
+    "XBTUSDC": 1796371200,
+    "XRPUSDC": 1796371200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
