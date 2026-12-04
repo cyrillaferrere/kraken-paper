@@ -89,7 +89,27 @@
       "entry_price": 52778.58620927633,
       "breakeven_after_tp1": false,
       "tp_filled": 0,
-      "tp_blocked_until": 1796340600
+      "tp_blocked_until": 1796340600,
+      "pending_exits": {
+        "active_from": 1796354100,
+        "action": {
+          "take_profits": [
+            {
+              "price": 59300.0,
+              "fraction": 0.5
+            },
+            {
+              "price": 61500.0,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 49000.0,
+        "breakeven_after_tp1": true,
+        "entry_price": 52778.58620927633,
+        "parent": "2026-12-04-04h15",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0089",
@@ -201,7 +221,27 @@
       ],
       "entry_price": 0.8669030013955686,
       "breakeven_after_tp1": false,
-      "tp_filled": 0
+      "tp_filled": 0,
+      "pending_exits": {
+        "active_from": 1796354100,
+        "action": {
+          "take_profits": [
+            {
+              "price": 0.97,
+              "fraction": 0.5
+            },
+            {
+              "price": 1.02,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 0.81,
+        "breakeven_after_tp1": true,
+        "entry_price": 0.8669030013955686,
+        "parent": "2026-12-04-04h15",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0095",
@@ -1369,13 +1409,14 @@
     "2026-12-03-18h15",
     "2026-12-03-20h15",
     "2026-12-03-23h10",
-    "2026-12-04-00h15"
+    "2026-12-04-00h15",
+    "2026-12-04-04h15"
   ],
   "last_decision": {
-    "id": "2026-12-04-00h15",
-    "timestamp": "2026-12-04T00:15:00+01:00",
-    "rationale": "Ce que je vois : l'objectif 1 de SOL (70,30, poche moyen terme) s'est exécuté à 23h20 : moitié de la position vendue, +7,67 USDC réalisés. Reste 1,532 SOL, PRU 65,14, stop encore à 61,50 et objectif 2 à 73,90. Cours vers minuit : SOL 69,43, BTC 53 508, ETH 1 628, XRP 0,861, le rebond du soir tient après le creux de midi (BTC 50 755). Actualité : la chute du 03/12 vient de l'alerte des agences américaines sur la cryptographie post-quantique (environ 2 milliards de liquidations) ; les agences précisent qu'il n'y a pas de menace immédiate, mais la peur peut revenir par vagues, et l'emploi américain tombe à 14h30. Ce que je fais (poche moyen terme) : j'applique la règle des sorties par paliers, stop SOL remonté au prix d'achat net de frais, 65,60 (5,5 % sous le cours), objectif 2 gardé à 73,90 sur tout le reste. Ce n'est pas un resserrement en pleine baisse : le marché rebondit et l'objectif 1 vient d'être touché. Aucun achat SOL en attente, donc pas de conflit stop/achat. Revue des autres ordres : achat BTC 52 800 (marge 7,2 % au-dessus du stop hérité 49 000), achats ETH 1 560 et 1 490 (stop 1 350), XRP stop 0,81 : tous cohérents, aucun ordre de plus de 3 jours, aucun couple vendre puis racheter. Pas de court terme avant l'emploi américain. Ce que j'apprends : après l'objectif 1, sécuriser le reste au prix d'achat transforme le trade en pari sans perte, ce qui compte quand la volatilité reste extrême.",
-    "applied": "2026-12-04T00:10:44+01:00"
+    "id": "2026-12-04-04h15",
+    "timestamp": "2026-12-04T04:15:00+01:00",
+    "rationale": "Ce que je vois : l'achat BTC à 52 800 (poche moyen terme) s'est exécuté à 00h25 et a fusionné dans la position (0,01797 BTC, PRU 52 779, stop 49 000, marge 7,2 %). Cours vers 4h : BTC 52 270, ETH 1 592, SOL 68,47, XRP 0,855, rebond du soir en partie effacé mais plancher de 50 755 tenu. Actualité : la pression reste liée aux alertes sur la cryptographie post-quantique, aux sorties des ETF et aux rumeurs de hausse des taux de la Fed le 9/12 ; emploi américain à 14h30. Ce que je fais (poche moyen terme) : la revue de pertinence montre deux positions sous 1,5 de gain/risque net calculé sur l'objectif 1 depuis le PRU : BTC (57 500 donne environ 1,07 après la fusion) et XRP (0,95 donne environ 1,25). Je remonte l'objectif 1 de BTC à 59 300, juste sous la résistance 59 380-59 570 du 3/12 (gain/risque 1,50), objectif 2 gardé à 61 500, et l'objectif 1 de XRP à 0,97, sous la zone 0,96-0,98 de fin novembre (1,56), objectif 2 gardé à 1,02. Stops inchangés, sous les vrais planchers, sans resserrement en pleine baisse, et stop au prix d'achat automatique après l'objectif 1. Revue globale : SOL stop 65,60 au prix d'achat, objectif 73,90 ; ETH achats 1 560 et 1 490 avec stop 1 350 (marges 13,5 % et 9,4 %), aucun stop au-dessus d'un achat en attente, aucun ordre de plus de 3 jours. Exposition environ 32 % investis et 37 % avec l'achat ETH proche ; pas d'autre achat possible sans violer la marge de 6 % avec les stops hérités (BTC, SOL, XRP), le complément viendra du court terme en test après 14h30. Briefing ChatGPT du jour pas encore déposé (attendu vers 8h). Ce que j'apprends : la fusion d'un achat dans une position change le PRU, donc le gain/risque de l'objectif 1 doit être recalculé après chaque fusion.",
+    "applied": "2026-12-04T04:13:50+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1437,9 +1478,9 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 52283.4,
-    "ETHUSDC": 1598.32,
-    "SOLUSDC": 68.66,
+    "XBTUSDC": 52240.49,
+    "ETHUSDC": 1594.58,
+    "SOLUSDC": 68.47,
     "XRPUSDC": 0.85492,
     "LINKUSDC": 9.09784
   },
@@ -1455,8 +1496,8 @@
     "order": 95,
     "trade": 47
   },
-  "last_cycle": "2026-12-04T04:09:21+01:00",
-  "last_cycle_ts": 1796353761,
+  "last_cycle": "2026-12-04T04:13:50+01:00",
+  "last_cycle_ts": 1796354030,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1464,10 +1505,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796353200,
-    "SOLUSDC": 1796353200,
-    "XBTUSDC": 1796353200,
-    "XRPUSDC": 1796353200,
+    "ETHUSDC": 1796353500,
+    "SOLUSDC": 1796353500,
+    "XBTUSDC": 1796353500,
+    "XRPUSDC": 1796353500,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
