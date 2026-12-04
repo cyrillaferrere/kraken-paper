@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-04-14h15",
+  "timestamp": "2026-12-04T14:15:00+01:00",
+  "rationale": "Ce que je vois : aucun ordre exécuté depuis 12h05, le stop XRP à 0,76 demandé par Cyril est bien actif. BTC 51 860 (plus bas 50 050 ce matin, plus bas depuis août 2024), ETH 1 574, SOL 65,7, XRP 0,822. Actualité : neuvième semaine de baisse en vue pour BTC, sorties ETF record (-716 M$ jeudi), vente sur les valeurs IA et peur post-quantique ; emploi américain publié à 14h30. Revue de pertinence : avec le stop à 0,76, l'objectif XRP à 0,97 ne donne plus que 0,9 de gain/risque net de frais et glissement depuis le PRU 0,867, sous le seuil de 1,5. Ce que je fais (poche moyen terme) : stop XRP 0,76 conservé tel que Cyril l'a demandé, objectifs recalés à 1,04 (moitié, juste sous la zone de résistance 1,05-1,08 de début novembre, gain/risque 1,53) puis 1,10 (sous 1,11-1,17), stop au prix d'achat après l'objectif 1. Revue globale par crypto : BTC stop 49 000 gain/risque 1,57 vers 59 300 ; ETH stop 1 350 gain/risque 1,55 vers 1 890, achat 1 490 gardé (5,3 % sous le cours, posé hier, marge 9,4 % au stop hérité) ; SOL stop au prix d'achat 65,6 après objectif 1. Aucun stop au-dessus d'un achat en attente. Exposition : environ 36 % investis, 41 % avec l'achat ETH, cible tenue. Pas de trade court terme : test du signal assoupli seulement après 14h30 et règle des 24 h avant une annonce macro majeure. Ce que j'apprends : élargir un stop fait chuter le gain/risque ; il faut repousser les objectifs dans la même décision.",
+  "actions": [
+    {
+      "type": "update_exits",
+      "pair": "XRPUSDC",
+      "stop_loss": 0.76,
+      "take_profits": [
+        {
+          "price": 1.04,
+          "fraction": 0.5
+        },
+        {
+          "price": 1.1,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
