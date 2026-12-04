@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-04-04h15",
+  "timestamp": "2026-12-04T04:15:00+01:00",
+  "rationale": "Ce que je vois : l'achat BTC à 52 800 (poche moyen terme) s'est exécuté à 00h25 et a fusionné dans la position (0,01797 BTC, PRU 52 779, stop 49 000, marge 7,2 %). Cours vers 4h : BTC 52 270, ETH 1 592, SOL 68,47, XRP 0,855, rebond du soir en partie effacé mais plancher de 50 755 tenu. Actualité : la pression reste liée aux alertes sur la cryptographie post-quantique, aux sorties des ETF et aux rumeurs de hausse des taux de la Fed le 9/12 ; emploi américain à 14h30. Ce que je fais (poche moyen terme) : la revue de pertinence montre deux positions sous 1,5 de gain/risque net calculé sur l'objectif 1 depuis le PRU : BTC (57 500 donne environ 1,07 après la fusion) et XRP (0,95 donne environ 1,25). Je remonte l'objectif 1 de BTC à 59 300, juste sous la résistance 59 380-59 570 du 3/12 (gain/risque 1,50), objectif 2 gardé à 61 500, et l'objectif 1 de XRP à 0,97, sous la zone 0,96-0,98 de fin novembre (1,56), objectif 2 gardé à 1,02. Stops inchangés, sous les vrais planchers, sans resserrement en pleine baisse, et stop au prix d'achat automatique après l'objectif 1. Revue globale : SOL stop 65,60 au prix d'achat, objectif 73,90 ; ETH achats 1 560 et 1 490 avec stop 1 350 (marges 13,5 % et 9,4 %), aucun stop au-dessus d'un achat en attente, aucun ordre de plus de 3 jours. Exposition environ 32 % investis et 37 % avec l'achat ETH proche ; pas d'autre achat possible sans violer la marge de 6 % avec les stops hérités (BTC, SOL, XRP), le complément viendra du court terme en test après 14h30. Briefing ChatGPT du jour pas encore déposé (attendu vers 8h). Ce que j'apprends : la fusion d'un achat dans une position change le PRU, donc le gain/risque de l'objectif 1 doit être recalculé après chaque fusion.",
+  "actions": [
+    {
+      "type": "update_exits",
+      "pair": "XBTUSDC",
+      "stop_loss": 49000,
+      "take_profits": [
+        {
+          "price": 59300,
+          "fraction": 0.5
+        },
+        {
+          "price": 61500,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    },
+    {
+      "type": "update_exits",
+      "pair": "XRPUSDC",
+      "stop_loss": 0.81,
+      "take_profits": [
+        {
+          "price": 0.97,
+          "fraction": 0.5
+        },
+        {
+          "price": 1.02,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
