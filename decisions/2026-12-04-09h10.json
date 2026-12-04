@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-04-09h10",
+  "timestamp": "2026-12-04T09:10:00+01:00",
+  "rationale": "Ce que je vois : nouvelle vague de baisse ce matin, BTC a touché 50 150 (plus bas depuis plus de deux ans sur Kraken) et cote 50 280, ETH 1 538, SOL 66,6, XRP 0,826 (nouveau plus bas à 6 mois). RSI journalier BTC 24, indice de peur à 6/100. Actualité : la peur liée à la cryptographie post-quantique (appel de la NSA) continue, avec 715 M USD de sorties des ETF BTC le 3/12 et beaucoup de liquidations ; emploi américain à 14h30, donc aucun nouveau trade court terme avant. L'achat ETH à 1 560 (poche moyen terme) s'est exécuté à 6h et a fusionné : 0,594 ETH, PRU 1 554,5, stop 1 350. Revue de pertinence : avec ce nouveau PRU, l'objectif suivant d'ETH à 1 745 ne donne plus que 0,9 de gain/risque net de frais et glissement, sous le seuil de 1,5. Ce que je fais (poche moyen terme) : objectifs ETH recalés à 1 890 (moitié, zone de cassure de mi-novembre, gain/risque 1,54, et 1,77 si l'achat à 1 490 s'exécute) puis 1 990 ; stop 1 350 inchangé sous le vrai plancher, pas de resserrement en pleine baisse. Revue globale par crypto : BTC stop 49 000 (2,6 % sous le cours, gain/risque 1,53 vers 59 300), XRP stop 0,81 (gain/risque 1,58 vers 0,97), SOL stop au prix d'achat 65,6, achat ETH 1 490 gardé (3 % sous le cours, marge 9,4 % au stop hérité 1 350, posé hier). Aucun stop au-dessus d'un achat en attente. Filet BTC à 47 500 toujours en réserve : interdit tant que la position BTC avec stop 49 000 est ouverte. Exposition : environ 36 % investis, 42 % avec l'achat ETH proche, cible atteinte. Garde-fou : -4,8 % sur 7 jours, sous les 8 %. Ce que j'apprends : chaque achat fusionné fait baisser le PRU mais peut faire tomber le gain/risque d'un objectif déjà posé ; il faut le recalculer après chaque exécution.",
+  "actions": [
+    {
+      "type": "update_exits",
+      "pair": "ETHUSDC",
+      "stop_loss": 1350,
+      "take_profits": [
+        {
+          "price": 1890,
+          "fraction": 0.5
+        },
+        {
+          "price": 1990,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
