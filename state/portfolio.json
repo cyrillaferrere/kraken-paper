@@ -204,6 +204,28 @@
       "breakeven_after_tp1": true,
       "tp_filled": 0,
       "tp_blocked_until": 1796407500
+    },
+    {
+      "id": "O0103",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.16253523,
+      "price": 1532.0,
+      "stop_loss": 1468.0,
+      "take_profit": null,
+      "created": "2026-12-04T19:11:57+01:00",
+      "active_from": 1796408100,
+      "parent": null,
+      "decision_id": "2026-12-04-19h15",
+      "compartment": "short",
+      "take_profits": [
+        {
+          "price": 1655.0,
+          "fraction": 1.0,
+          "qty": 0.16253523
+        }
+      ],
+      "breakeven_after_tp1": false
     }
   ],
   "closed_trades": [
@@ -1435,13 +1457,14 @@
     "2026-12-04-09h10",
     "2026-12-04-12h05",
     "2026-12-04-14h15",
-    "2026-12-04-14h20"
+    "2026-12-04-14h20",
+    "2026-12-04-19h15"
   ],
   "last_decision": {
-    "id": "2026-12-04-14h20",
-    "timestamp": "2026-12-04T14:20:00+01:00",
-    "rationale": "Ce que je vois : le stop SOL au prix d'achat (poche moyen terme, posé après l'objectif 1 à 70,30) a été touché à 14h05 à 65,48 : 1,532 SOL vendus, +0,14 USDC, la position SOL est fermée sans perte et le gain de l'objectif 1 (+7,67) est conservé. SOL cote 65,8, plancher 3 et 6 mois à 62,32 touché jeudi, où les acheteurs sont revenus avec un volume nettement supérieur à la moyenne (Coincentral, 04/12). Actualité : peur post-quantique toujours présente, sorties ETF, emploi américain à 14h30. Ce que je fais (poche moyen terme) : je repose un palier d'achat SOL à 63,0, juste au-dessus du plancher 62,32 où les acheteurs ont réagi, 180 USDC, stop 59,0 sous le vrai plancher (marge 6,3 %, aucune position SOL ouverte donc aucun stop hérité), objectifs 70,3 (moitié, résistance où l'objectif 1 s'est exécuté, gain/risque net environ 1,55) puis 73,9 (sous le plus haut de 7 jours 74,14), stop au prix d'achat après l'objectif 1. Revue globale : BTC stop 49 000, ETH stop 1 350 avec achat 1 490 (marge 9,4 %), XRP stop 0,76 avec objectifs 1,04 / 1,10 en cours d'application ; aucun stop au-dessus d'un achat en attente, aucun ordre qui vend puis rachète. Exposition : environ 35 % investis, 44 % si les achats ETH et SOL s'exécutent, risque crypto corrélé accepté car chaque stop est sous un vrai plancher. Pas de trade court terme avant l'emploi américain. Ce que j'apprends : le stop au prix d'achat a fait son travail, la sortie est neutre ; mieux vaut racheter plus bas au plancher que de rentrer au cours en pleine vague de baisse.",
-    "applied": "2026-12-04T14:15:47+01:00"
+    "id": "2026-12-04-19h15",
+    "timestamp": "2026-12-04T19:15:00+01:00",
+    "rationale": "Ce que je vois : le palier SOL à 63,0 (poche moyen terme) s'est exécuté à 19h00 : 2,846 SOL, PRU 63,14, stop 59,0 (marge 6,3 %), objectifs 70,3 / 73,9, gain/risque 1,56. Nouvelle vague de baisse en soirée : BTC a cassé 50 000 avec le plus gros volume horaire de la journée (plus bas 49 308, plus bas depuis plus de deux ans), cote 49 880 ; ETH 1 546, SOL 63,3 (plancher 62,32 tenu), XRP 0,781 (nouveau plus bas 6 mois 0,775). Actualité : peur IA et post-quantique toujours là, sorties ETF, Standard Chartered abaisse sa cible BTC à 60 000 ; l'emploi US (-6 000 postes) n'a donné qu'un rebond de quelques heures. Revue globale par crypto : BTC position 0,01797 à PRU 52 779, stop 49 000 (1,8 % sous le cours) gardé tel quel, on ne resserre ni n'élargit un stop en pleine baisse, il est sous le plancher d'août 2024 et l'élargir ferait passer le gain/risque sous 1,5 ; aucun achat BTC en attente, le filet 47 500 ne sera posé que si la position est stoppée (sinon il serait sous le stop hérité). ETH position 0,594 à 1 554,5, stop 1 350, objectifs 1 890 / 1 990, palier O0090 à 1 490 (créé il y a 26 h, 3,6 % sous le cours, stop hérité 1 350 soit 9,4 % de marge) gardé. XRP stop 0,76 à 2,7 % du cours, gardé (demande de Cyril, sous le plancher de novembre). Aucun stop au-dessus d'un achat en attente. Ce que je fais (poche court terme, premier trade du test du signal assoupli) : ETH est nettement plus fort que BTC sur 7 jours (-7 % contre -17 %). Plancher solide 1 479 (mèche de capitulation de jeudi sur volume record) et un marqueur de rebond (creux plus haut à 1 529 aujourd'hui malgré la cassure de BTC). Achat limite 250 USDC à 1 532, juste au-dessus du creux du jour, stop 1 468 sous le vrai plancher, objectif unique 1 655 sous la résistance de 1 662 ; gain/risque net de frais et glissement environ 1,5. Le stop 1 468 est sous le palier moyen terme 1 490, donc pas de vente puis rachat. Pourquoi : Cyril veut plus d'exposition et tester le signal assoupli ; la taille reste petite (perte max environ 19 USDC). Ce que j'apprends : en marché qui casse ses planchers, seule la crypto qui tient mieux que BTC mérite un test. Mini-bilan du jour : portefeuille 6 112 USDC, -7,5 % depuis le départ contre -27,4 % pour le BTC gardé (4 798), soit +1 315 USDC d'avance ; depuis hier 18h -1,9 % contre -7,5 % pour BTC. Frais du jour 2,31 USDC (85,0 au total), réalisé du jour +0,14 (stop SOL au prix d'achat), réalisé total poche moyen terme -406, latent environ -87. Part investie 37 %, 47 % en comptant les achats proches. Ce qui a marché : sorties par paliers et stop au prix d'achat sur SOL, positions moyennes plus basses grâce aux paliers rapprochés ; ce qui n'a pas marché : on rachète encore dans une baisse qui continue. Garde-fou 7 jours : -5,0 % depuis le plus haut, sous les 8 %. Briefing ChatGPT du jour déjà exploité ce matin.",
+    "applied": "2026-12-04T19:11:57+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1503,10 +1526,10 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 49841.66,
-    "ETHUSDC": 1544.57,
-    "SOLUSDC": 63.36,
-    "XRPUSDC": 0.78121,
+    "XBTUSDC": 49823.74,
+    "ETHUSDC": 1545.31,
+    "SOLUSDC": 63.33,
+    "XRPUSDC": 0.78133,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1518,11 +1541,11 @@
   "fees_total": 84.985443,
   "realized_pnl": -406.326302,
   "seq": {
-    "order": 102,
+    "order": 103,
     "trade": 50
   },
-  "last_cycle": "2026-12-04T19:09:21+01:00",
-  "last_cycle_ts": 1796407761,
+  "last_cycle": "2026-12-04T19:11:57+01:00",
+  "last_cycle_ts": 1796407917,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1530,10 +1553,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796407200,
-    "SOLUSDC": 1796407200,
-    "XBTUSDC": 1796407200,
-    "XRPUSDC": 1796407200,
+    "ETHUSDC": 1796407500,
+    "SOLUSDC": 1796407500,
+    "XBTUSDC": 1796407500,
+    "XRPUSDC": 1796407500,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.2",
