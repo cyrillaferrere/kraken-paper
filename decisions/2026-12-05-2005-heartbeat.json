@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261205-2005",
+  "type": "heartbeat",
+  "timestamp": "2026-12-05T20:05:00+01:00",
+  "note": "Session vérifiée, aucune modification : pause du garde-fou maintenue jusqu'au lundi 07/12 inclus, 100 % cash. Mini-bilan du soir : portefeuille 5 883,18 USDC, -10,9 % depuis le départ contre -35,1 % pour le BTC gardé (4 287,91), soit +1 595 USDC d'avance ; frais cumulés 97,54 USDC ; pertes réalisées depuis minuit -181,06 USDC (stops ETH -162,57 et BTC -18,49, poche moyen terme), cumul poche moyen terme -710,98, court terme -12,26 ; part investie 0 %. Ce qui a marché : les stops ont protégé le capital pendant un krach de -25 % sur la semaine. Ce qui n'a pas marché : paliers trop proches dans une tendance baissière, stops trop près des planchers. Marché : BTC rebondit vers 44 550 depuis un plus bas d'environ 40 800, OpenAI et Anthropic relativisant la menace sur le chiffrement (CoinDesk 05/12) ; Standard Chartered abaisse sa cible fin d'année à 60 000. Pas de reprise avant une confirmation journalière. Moteur OK.",
+  "actions": []
+}
