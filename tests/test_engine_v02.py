@@ -159,11 +159,16 @@ class EngineV02Tests(unittest.TestCase):
             (T0, 66000, 66500, 64900, 65000)]})
         with mock.patch.object(run, "RETENTION_5M", -1):
             events, fills, errors = run.replay_candles(st, m, T0 + H + 60)
-        self.assertEqual(st["last_m5"]["XBTUSDC"], T0 + 300)
-        self.assertEqual(st["last_candle"]["XBTUSDC"], T0 - H)
+        # 0.2.3 : jamais de repli 1 h ni de fill, mais la paire n'est plus
+        # bloquee : le reste de l'heure expiree est saute avec un evenement.
+        self.assertEqual(st["last_m5"]["XBTUSDC"], T0 + H - 300)
+        self.assertEqual(st["last_candle"]["XBTUSDC"], T0)
         self.assertFalse(fills)
         self.assertFalse(any(e["type"] == "execution_fallback" for e in events))
-        self.assertTrue(any("repli 1h interdit" in e for e in errors))
+        gaps = [e for e in events if e["type"] == "execution_gap"]
+        self.assertEqual(len(gaps), 1)
+        self.assertFalse(gaps[0]["fills_invented"])
+        self.assertFalse(gaps[0]["needs_review"])
 
     def test_missing_recent_m5_waits_and_preserves_cursor(self):
         st = run.new_state(T0 - 10)

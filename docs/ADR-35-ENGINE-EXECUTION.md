@@ -1,3 +1,19 @@
+## Addendum 08/12/2026 — moteur 0.2.3 : heure expirée et partiellement traitée
+Cas rencontré : ETH sans ordre depuis le 05/12, nouvel achat le 08/12 ; curseurs figés au milieu d'une
+heure aujourd'hui hors rétention (~60 h). Le moteur 0.2.2 rejouait la période vide, refusait le repli 1 h
+(heure partiellement traitée) et bloquait la paire à chaque cycle, donc aussi l'ordre neuf.
+- **Sans ordre actif, aucune exécution n'est possible** : le curseur saute directement à l'heure précédant
+  l'activation du premier ordre ouvert de la paire (`execution_gap_skipped`, `no_active_order`). Rien n'est
+  rejoué ni inventé ; un ordre ne peut jamais être exécuté sur une période antérieure à son `active_from`.
+- **Heure expirée, partiellement traitée, ordre actif** : les 5 min restantes n'existent plus et la bougie
+  1 h recouvre des barres déjà traitées (double exécution). Le moteur saute le reste de l'heure, n'invente
+  aucun fill et journalise `execution_gap` (`needs_review: true`, plage perdue, ordres concernés) avec un
+  avertissement. Un stop franchi pendant ce trou s'exécutera à la première bougie suivante (règle du gap
+  d'ouverture) ; un achat non rempli reste en attente. Cela remplace le blocage indéfini : l'intervention
+  humaine reste à décider via l'événement, sans immobiliser les autres ordres de la paire.
+- Heure partiellement traitée mais **non expirée** : inchangé, le moteur attend.
+- Le benchmark BTC n'est pas concerné par le saut sans ordre.
+
 ## Addendum revue Grok Bot — 18/11/2026 (bloquant)
 - Une erreur OHLC 5 min (limitation Kraken, indisponibilite du reseau, serveur)
   **interdit** le repli 1 h pour cette paire pendant le cycle. Le moteur

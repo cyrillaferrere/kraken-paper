@@ -37,7 +37,7 @@ API = "https://api.kraken.com/0/public/"
 QUOTE = "USDC"
 BENCH = "XBTUSDC"
 START_CAPITAL = 6606.42
-ENGINE_VERSION = "0.2.2"
+ENGINE_VERSION = "0.2.3"
 LIMIT_PENETRATION = 0.0005  # hypothese PAPER, pas une regle Kraken
 FEE_TIERS = ((0,.004,.008),(2500,.003,.006),(10000,.0022,.0038),(25000,.002,.0035),
              (50000,.0015,.003),(100000,.0012,.0025),(250000,.001,.0022),
@@ -1119,6 +1119,22 @@ def replay_candles(state, market, now):
         default_last = (min(starts) if starts else
                         hour_floor(state.get("last_cycle_ts") or now) - HOUR)
         last_hour = state["last_candle"].get(pair, default_last)
+        # 0.2.3 : sans ordre actif sur la paire, aucune execution n'est possible.
+        # Un curseur perime (paire laissee sans ordre pendant des jours) ne doit
+        # pas bloquer un nouvel ordre : on saute la periode ou rien ne pouvait
+        # etre execute, jamais une periode ou un ordre etait actif.
+        if pair != BENCH:
+            pair_orders = [o for o in state["open_orders"] if o["pair"] == pair]
+            floor_hour = (min(hour_floor(o["active_from"]) for o in pair_orders) - HOUR
+                          if pair_orders else hour_floor(now) - HOUR)
+            if last_hour < floor_hour:
+                events.append({"type": "execution_gap_skipped", "pair": pair,
+                               "reason": "no_active_order",
+                               "from_ts": last_hour + HOUR, "to_ts": floor_hour + HOUR,
+                               "from": iso(last_hour + HOUR), "to": iso(floor_hour + HOUR),
+                               "later_order_ids": [o["id"] for o in pair_orders]})
+                last_hour = floor_hour
+                state["last_candle"][pair] = last_hour
         try:
             hourly = {c[0]: c for c in market.ohlc(pair, last_hour, interval=60)}
         except APIError as exc:
@@ -1146,6 +1162,22 @@ def replay_candles(state, market, now):
                 # rejouee avec une bougie 1h agregée.
                 partially_processed = hour <= m5_cursors.get(pair, -1) < hour + HOUR
                 expired = hour + HOUR < now - RETENTION_5M
+                if expired and partially_processed:
+                    # 0.2.3 : les 5 min restantes n'existent plus chez Kraken et la
+                    # bougie 1 h recouvre des barres deja traitees : aucun repli
+                    # (anti-double-execution), aucun fill invente. On saute
+                    # le reste de l'heure avec un evenement explicite au lieu de
+                    # bloquer indefiniment la paire.
+                    cursor = m5_cursors[pair]
+                    live = [o["id"] for o in state["open_orders"]
+                            if o["pair"] == pair and o["active_from"] < hour + HOUR]
+                    timeline.append((hour, pair, None, "gap",
+                                     {"cursor": cursor, "orders": live}))
+                    if live:
+                        errors.append(f"OHLC 5m expire {pair} {iso(hour)} ; reste de l'heure "
+                                      f"saute sans fill (ordres actifs : {', '.join(live)}) ; "
+                                      "a verifier")
+                    continue
                 if not expired or partially_processed:
                     errors.append(f"OHLC 5m incomplet {pair} {iso(hour)} ; "
                                   "attente sans repli" if not partially_processed else
@@ -1168,6 +1200,20 @@ def replay_candles(state, market, now):
                 timeline.append((t, pair, fives[t], "m5", completed_hour))
         # Un cycle ne doit jamais aller rechercher un segment deja confirme.
     for t, pair, candle, source, completed_hour in sorted(timeline, key=lambda x: (x[0], x[1])):
+        if source == "gap":
+            cursor, live = completed_hour["cursor"], completed_hour["orders"]
+            last_bar = t + HOUR - MIN5
+            if cursor < last_bar:
+                events.append({"type": "execution_gap", "pair": pair,
+                               "reason": "m5_expired_partially_processed",
+                               "lost_from_ts": cursor + MIN5, "lost_to_ts": t + HOUR,
+                               "lost_from": iso(cursor + MIN5), "lost_to": iso(t + HOUR),
+                               "active_order_ids": live,
+                               "needs_review": bool(live),
+                               "fills_invented": False})
+            m5_cursors[pair] = max(cursor, last_bar)
+            state["last_candle"][pair] = t
+            continue
         if source == "m5" and t <= m5_cursors.get(pair, -1):
             continue
         if source == "hour":

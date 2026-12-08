@@ -1,5 +1,10 @@
 # Historique du moteur PAPER (independant du site)
 
+## 0.2.3 — heure 5 min expirée (08/12/2026)
+- Correctif de blocage : curseurs périmés d'une paire sans ordre (> ~60 h) ne bloquent plus un nouvel ordre. Période sans ordre actif sautée : `execution_gap_skipped`.
+- Heure expirée partiellement traitée avec ordre actif : reste sauté, ni repli 1 h ni fill inventé, `execution_gap` + avertissement `needs_review`.
+- Aucun changement des règles d'exécution (frais, limites, stops). Tests dans `tests/test_engine_v023_expired_hour.py`.
+
 ## 0.2.2 — compartiments medium / short (24/11/2026)
 - Agrégat de position par paire conservé ; `by_compartment` pour qty, PRU et frais de chaque poche. Migration : agrégat fait foi. Écart positif en medium (PRU recalculé). Écart négatif retiré de medium puis short. `compartment_resync` émis comme événement de cycle et relayé au webhook. Conflits disparus signalés.
 - Ordres, trades et webhooks portent `compartment`. Groupe de sorties unique par paire et compartiment. Achat short ne fusionne jamais dans medium. Vente medium ne vend pas la qty short. `update_exits` conserve le compartiment.
