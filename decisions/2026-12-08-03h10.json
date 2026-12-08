@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-08-03h10",
+  "timestamp": "2026-12-08T03:10:00+01:00",
+  "rationale": "Ce que je vois : fin de la pause du garde-fou (lundi 07/12 inclus), portefeuille 5 883,18 USDC, 100 % cash, aucun ordre. BTC 47 160 : plancher 40 778 le 05/12 avec longue mèche basse, puis creux plus hauts 42 905 (06/12) et 45 865 (07/12), clôture journalière du 07/12 à 47 375 au-dessus de la zone reprise de 46 400, clôture 4h au-dessus de la MA20 4h (45 550) ; RSI journalier 24, encore sous la MA20 journalière (56 160). ETH 1 439 : même structure (1 243, 1 329, 1 414), force relative égale à BTC (+15,8 % contre +15,7 % depuis les plus bas). SOL plus faible (-3 % sur 24 h), XRP neutre. Actualité : panique post-quantique qui se calme (BlackRock et Coinbase sur la menace quantique, BTC vers 47-48 000, Hotcoin/Edaily 08/12), mais Fear and Greed à 6, sorties ETF de 1,8 milliard sur la semaine et réunion de la Fed les 8-9/12 avec une hausse de taux de 25 points attendue (annonce mercredi 9/12 à 20h Paris) : risque de nouvelle vague. Ce que je fais (poche moyen terme uniquement) : achat limite BTC 800 USDC à 45 900, juste au-dessus du creux du 07/12, stop 42 300 sous le creux du 06/12, objectifs 52 400 (moitié, sous la résistance 52 700) puis 55 500, stop au prix d'achat après l'objectif 1 ; gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % environ 1,59. Achat limite ETH 400 USDC à 1 418, au-dessus du creux 1 414, stop 1 318 sous le creux 1 329, objectifs 1 600 (moitié) puis 1 740 ; gain/risque environ 1,58. Aucune position ouverte, donc aucun stop hérité : marges achat/stop 7,8 % (BTC) et 7,1 % (ETH), au-dessus des 6 %. Perte max totale environ 100 USDC (1,7 %). Pas de court terme avant le 10/12 (Fed). Pourquoi : la règle de reprise après la pause demande un plancher confirmé et de petits paliers ; la structure de creux plus hauts et la clôture au-dessus de 46 400 le donnent, et des achats sur repli plutôt qu'au marché laissent la Fed décider. 1 200 USDC engagés à moins de 3 % du cours, soit 20 % : sous la cible de 40 % par prudence avant la Fed, à relever si le plancher tient après mercredi. Ce que j'apprends : reprendre progressivement après un krach, sur creux plus hauts, avec des stops sous ces creux plutôt que sous le plus bas extrême, pour garder un gain/risque suffisant. Briefing ChatGPT du jour pas encore déposé (vers 8h).",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "quote_amount": 800,
+      "price": 45900,
+      "stop_loss": 42300,
+      "take_profits": [
+        {
+          "price": 52400,
+          "fraction": 0.5
+        },
+        {
+          "price": 55500,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    },
+    {
+      "type": "place_limit",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "quote_amount": 400,
+      "price": 1418,
+      "stop_loss": 1318,
+      "take_profits": [
+        {
+          "price": 1600,
+          "fraction": 0.5
+        },
+        {
+          "price": 1740,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
