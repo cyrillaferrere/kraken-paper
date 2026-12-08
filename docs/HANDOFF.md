@@ -1,3 +1,8 @@
+## Moteur 0.2.3 — heure 5 min expirée (08/12/2026)
+- Branche `fix/expired-m5-hour` depuis main. `ENGINE_VERSION=0.2.3`. Correctif seul : la règle de stop proposée n'est pas incluse.
+- Curseurs périmés d'une paire sans ordre : période sans ordre actif sautée (`execution_gap_skipped`). Heure expirée partiellement traitée avec ordre actif : reste sauté sans repli 1 h ni fill inventé (`execution_gap`, `needs_review`).
+- Tests : `tests/test_engine_v023_expired_hour.py`. Addendum dans ADR-35. Aucun fichier sous state/ ni decisions/. Pas de prod sans GO de Cyril.
+
 ## Moteur 0.2.2 — compartiments (24/11/2026)
 - Branche `feature/engine-022-compartments` depuis preprod. `ENGINE_VERSION=0.2.2`.
 - Positions : agrégat par paire conservé ; `by_compartment` pour PRU et frais medium/short. Migration : agrégat fait foi, écart négatif retiré de medium puis short, resync en événement.
