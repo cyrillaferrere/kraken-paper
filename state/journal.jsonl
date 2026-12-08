@@ -320,3 +320,4 @@
 {"time": "2026-12-08T08:09:20+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
 {"time": "2026-12-08T08:34:14+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
 {"time": "2026-12-08T09:09:18+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
+{"time": "2026-12-08T09:11:49+01:00", "engine_version": "0.2.3", "type": "execution_gap_skipped", "pair": "ETHUSDC", "reason": "no_active_order", "from_ts": 1796425200, "to_ts": 1796695200, "from": "2026-12-05T00:00:00+01:00", "to": "2026-12-08T03:00:00+01:00", "later_order_ids": ["O0108"]}
