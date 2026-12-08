@@ -1571,8 +1571,8 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 47630.44,
-    "ETHUSDC": 1449.94,
+    "XBTUSDC": 47514.77,
+    "ETHUSDC": 1447.07,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.78052,
     "LINKUSDC": 9.09784
@@ -1589,8 +1589,8 @@
     "order": 108,
     "trade": 59
   },
-  "last_cycle": "2026-12-08T08:05:01+01:00",
-  "last_cycle_ts": 1796713501,
+  "last_cycle": "2026-12-08T08:09:20+01:00",
+  "last_cycle_ts": 1796713760,
   "last_cycle_errors": [
     "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"
   ],
