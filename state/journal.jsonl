@@ -319,3 +319,4 @@
 {"time": "2026-12-08T08:05:01+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
 {"time": "2026-12-08T08:09:20+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
 {"time": "2026-12-08T08:34:14+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
+{"time": "2026-12-08T09:09:18+01:00", "engine_version": "0.2.2", "type": "warning", "text": "OHLC 5m partiellement traite ETHUSDC 2026-12-05T00:00:00+01:00 ; repli 1h interdit"}
