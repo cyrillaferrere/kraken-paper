@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261208-1310",
+  "type": "heartbeat",
+  "timestamp": "2026-12-08T13:10:00+01:00",
+  "note": "Session de 13h vérifiée, aucune modification : portefeuille 5 883,18 USDC (-10,95 % depuis le départ, BTC gardé 4 598), 100 % cash, achats moyen terme en attente BTC 45 900 (3,9 % sous le cours 47 770) et ETH 1 418 (2,5 % sous 1 454), posés il y a 10 h, gain/risque environ 1,6, toujours pertinents. Marché en range étroit avant la Fed (décision mercredi 20h Paris, hausse attendue), retour des entrées ETF BTC (+214 M USD lundi, CoinDesk et briefing ChatGPT du 08/12), Fear and Greed 7 : exposition gardée à 20 % engagés jusqu'après la Fed, pas de court terme avant le 10/12. Moteur 0.2.3 OK, blocage ETHUSDC résolu à 9h11 (aucun warning depuis).",
+  "actions": []
+}
