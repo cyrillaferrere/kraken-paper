@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261208-0810",
+  "type": "heartbeat",
+  "timestamp": "2026-12-08T08:10:00+01:00",
+  "note": "Session de 8h vérifiée, aucune modification d'ordre : portefeuille 5 883,18 USDC (-10,95 % depuis le départ), 100 % cash, achats en attente BTC 45 900 et ETH 1 418 (poche moyen terme, posés à 3h10, à 3,6 % et 2,2 % du cours, gain/risque environ 1,6, toujours pertinents). Marché calme : BTC 47 600, ETH 1 450, SOL 59,8, XRP 0,796 ; peur post-quantique qui s'apaise (Bloomberg, The Block 08/12) mais sorties ETF et Fed le 9/12, pas de court terme avant le 10/12. Problème moteur : le rejeu ETHUSDC est bloqué sur l'heure du 05/12 00:00 (last_m5 au milieu de l'heure, bougies 5 min expirées chez Kraken, repli 1h interdit) : l'achat ETH O0108 ne peut pas s'exécuter et SOL, XRP et LINK auraient le même blocage ; correctif moteur ou état nécessaire hors session. Briefing ChatGPT du jour pas encore déposé. Moteur OK (dernier cycle 7h09).",
+  "actions": []
+}
