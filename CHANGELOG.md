@@ -1,3 +1,9 @@
+## [Unreleased] — Moteur 0.2.3 : heure 5 min expirée (fix/expired-m5-hour, 08/12/2026)
+- Correctif : une paire laissée sans ordre pendant plus de ~60 h gardait des curseurs `last_candle` / `last_m5` périmés ; au premier nouvel ordre, le moteur tentait de rejouer la période vide, butait sur une heure 5 min expirée et partiellement traitée (« repli 1h interdit ») et ne traitait plus aucune bougie de la paire (ETH depuis le 08/12 03h12).
+- Sans ordre actif, rien ne peut s'exécuter : le moteur saute la période (événement `execution_gap_skipped`, `no_active_order`) et reprend à l'heure d'activation du premier ordre.
+- Heure expirée et partiellement traitée avec un ordre actif : reste de l'heure sauté, **sans repli 1 h et sans fill inventé** (ADR-35), événement `execution_gap` (`needs_review`) et avertissement ; la paire n'est plus bloquée.
+- Aucune règle de trading modifiée. `state/` et `decisions/` non touchés. VERSION du dash inchangée (0.4.0). Tests : `tests/test_engine_v023_expired_hour.py`.
+
 ## [Moteur 0.2.2] — compartiments medium / short (24/11/2026)
 - Positions : l'agrégat par paire (qty, avg_cost, fees_paid, base) est conservé ; ajout de `by_compartment` pour le PRU et les frais de chaque poche. Migration : agrégat fait foi. Écart positif en medium (PRU recalculé). Écart négatif retiré de medium puis short. `compartment_resync` émis comme événement de cycle et relayé au webhook.
 - Ordres et trades : champ `compartment` (medium par défaut). Groupe de sorties unique par paire et par compartiment. Un achat short ne fusionne jamais dans le groupe medium. Une vente medium ne touche pas la quantité short. `update_exits` mémorise et conserve le compartiment.
