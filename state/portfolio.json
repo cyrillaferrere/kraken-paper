@@ -94,6 +94,33 @@
       "breakeven_after_tp1": true,
       "tp_filled": 0,
       "tp_blocked_until": 1796892300
+    },
+    {
+      "id": "O0112",
+      "pair": "XRPUSDC",
+      "side": "buy",
+      "qty": 315.19491653,
+      "price": 0.79,
+      "stop_loss": 0.762,
+      "take_profit": null,
+      "created": "2026-12-10T15:09:21+01:00",
+      "active_from": 1796911800,
+      "parent": null,
+      "decision_id": "2026-12-10-15h15",
+      "compartment": "short",
+      "take_profits": [
+        {
+          "price": 0.846,
+          "fraction": 0.5,
+          "qty": 157.59745826
+        },
+        {
+          "price": 0.866,
+          "fraction": 0.5,
+          "qty": 157.59745827
+        }
+      ],
+      "breakeven_after_tp1": true
     }
   ],
   "closed_trades": [
@@ -1579,13 +1606,14 @@
     "2026-12-08-03h10",
     "2026-12-08-18h15",
     "2026-12-09-19h10",
-    "2026-12-10-00h15"
+    "2026-12-10-00h15",
+    "2026-12-10-15h15"
   ],
   "last_decision": {
-    "id": "2026-12-10-00h15",
-    "timestamp": "2026-12-10T00:15:00+01:00",
-    "rationale": "Ce que je vois : la Fed a monté ses taux de 0,25 point hier soir et laisse entendre d'autres hausses (CoinDesk du 09/12) ; BTC a reculé de 51 100 à 49 100 puis s'est repris vers 50 300 sans casser, ETH 1 508, SOL 62, XRP 0,81. Tous restent sous leur MA20 journalière (BTC 55 600, ETH 1 594) ; ETH, SOL et XRP ne sont pas plus forts que BTC sur la semaine (BTC -14,6 %, ETH -8,3 % mais un rebond du jour plus faible). Briefing ChatGPT du 09/12 absent (dernier : 08/12, 40 h). Inflation US cet après-midi 14h30 : pas de court terme dans les 24 h. Ce que je fais (poche moyen terme) : j'annule le filet BTC O0107 à 45 900 (8,7 % sous le cours, posé il y a 45 h) et je le remplace par un seul achat BTC plus proche, 1 700 USDC à 48 000 (4,5 % sous le cours, zone de cassure 47 800-48 500 et MA20 4h), stop 45 000 sous le creux plus haut du 07/12 (45 865) et la clôture du 04/12, marge 6,25 % ; objectifs 53 300 (moitié, juste sous la résistance 53 550 du 04/12) puis 56 500 (au-dessus de la MA20 journalière), stop au prix d'achat après TP1. Gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % : environ 1,51 au TP1, 2,0 en moyenne. Pourquoi annuler 45 900 : s'il restait, il hériterait du stop 45 000 de la future position (marge 2 %), interdit. ETH inchangé (PRU 1 421, stop 1 318, objectifs 1 600/1 740, gain/risque 1,51) : pas de renfort, un ajout sous 1 450 ferait tomber le gain/risque sous 1,5. Exposition : investi 7 %, engagé environ 36 % si l'achat BTC est compté (cible 40 %). Ce que j'apprends : après une Fed plus dure que prévu, le marché a seulement rendu la moitié du rebond ; j'achète un repli sur l'ancienne résistance plutôt que de courir après le prix.",
-    "applied": "2026-12-10T00:10:30+01:00"
+    "id": "2026-12-10-15h15",
+    "timestamp": "2026-12-10T15:15:00+01:00",
+    "rationale": "Ce que je vois : l'achat moyen terme BTC O0110 à 48 000 a été exécuté ce matin à 9h40 (0,0353 BTC, 1 693 USDC) ; BTC est à 48 230, plus bas du jour 47 496, toujours au-dessus du creux plus haut du 07/12 (45 865). L'inflation US de 14h30 est conforme (3,7 % sur un an, sous-jacente 2,9 %, CoinDesk et Yahoo du 10/12) mais reste haute pour la Fed qui a monté ses taux hier : BTC a fait un aller-retour 48 800 puis 47 900. ETH 1 470 (PRU 1 421), SOL 60, XRP 0,808. Sur 7 jours XRP est le plus fort (-4,9 % contre -8,6 % pour BTC, -8,8 % ETH, -12,2 % SOL). Ce que je fais : positions moyen terme BTC (stop 45 000, objectifs 53 300/56 500, gain/risque 1,51 au TP1) et ETH (stop 1 318, objectifs 1 600/1 740) inchangées. Poche court terme, signal assoupli en test (annonce macro passée) : XRP a un plancher 0,78-0,80 (plus bas des 08, 09 et 10/12) et un creux plus haut (0,796 aujourd'hui contre 0,780 hier). J'achète 250 USDC de XRP à 0,7900 (2,2 % sous le cours, juste au-dessus du plancher), stop 0,7620 sous le plancher et le creux du 07/12 (0,764), objectifs 0,8460 (moitié, sous la zone 0,85) puis 0,8660 (sous le plus haut de la semaine 0,869), stop au prix d'achat après TP1. Gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % : environ 1,54 au TP1, 1,8 en moyenne. Aucun autre ordre XRP, pas de conflit stop/achat. Exposition : investi 36 %, engagé environ 40 % avec cet achat. Ce que j'apprends : un chiffre macro conforme n'apporte pas de rebond quand la Fed reste dure ; je choisis la crypto la plus forte que BTC plutôt que d'empiler du BTC.",
+    "applied": "2026-12-10T15:09:21+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1640,17 +1668,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796904000,
-    "ETHUSDC": 1796904000,
+    "XBTUSDC": 1796907600,
+    "ETHUSDC": 1796907600,
     "SOLUSDC": 1796421600,
-    "XRPUSDC": 1796414400,
+    "XRPUSDC": 1796907600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 48355.49,
-    "ETHUSDC": 1477.82,
+    "XBTUSDC": 48305.21,
+    "ETHUSDC": 1469.8,
     "SOLUSDC": 56.33,
-    "XRPUSDC": 0.78052,
+    "XRPUSDC": 0.80755,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1662,11 +1690,11 @@
   "fees_total": 101.805682,
   "realized_pnl": -723.235794,
   "seq": {
-    "order": 111,
+    "order": 112,
     "trade": 61
   },
-  "last_cycle": "2026-12-10T14:09:23+01:00",
-  "last_cycle_ts": 1796908163,
+  "last_cycle": "2026-12-10T15:09:21+01:00",
+  "last_cycle_ts": 1796911761,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1674,10 +1702,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796907600,
+    "ETHUSDC": 1796911200,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1796907600,
-    "XRPUSDC": 1796418000,
+    "XBTUSDC": 1796911200,
+    "XRPUSDC": 1796911200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.3",
@@ -1690,6 +1718,11 @@
     "XBTUSDC": {
       "reference_price": 47747.5,
       "reference_ts": 1796894704,
+      "last_session_id": "heartbeat-20261210-1015"
+    },
+    "XRPUSDC": {
+      "reference_price": 0.80755,
+      "reference_ts": 1796911761,
       "last_session_id": "heartbeat-20261210-1015"
     }
   },
