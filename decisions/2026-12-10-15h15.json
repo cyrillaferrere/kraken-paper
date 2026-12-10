@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-10-15h15",
+  "timestamp": "2026-12-10T15:15:00+01:00",
+  "rationale": "Ce que je vois : l'achat moyen terme BTC O0110 à 48 000 a été exécuté ce matin à 9h40 (0,0353 BTC, 1 693 USDC) ; BTC est à 48 230, plus bas du jour 47 496, toujours au-dessus du creux plus haut du 07/12 (45 865). L'inflation US de 14h30 est conforme (3,7 % sur un an, sous-jacente 2,9 %, CoinDesk et Yahoo du 10/12) mais reste haute pour la Fed qui a monté ses taux hier : BTC a fait un aller-retour 48 800 puis 47 900. ETH 1 470 (PRU 1 421), SOL 60, XRP 0,808. Sur 7 jours XRP est le plus fort (-4,9 % contre -8,6 % pour BTC, -8,8 % ETH, -12,2 % SOL). Ce que je fais : positions moyen terme BTC (stop 45 000, objectifs 53 300/56 500, gain/risque 1,51 au TP1) et ETH (stop 1 318, objectifs 1 600/1 740) inchangées. Poche court terme, signal assoupli en test (annonce macro passée) : XRP a un plancher 0,78-0,80 (plus bas des 08, 09 et 10/12) et un creux plus haut (0,796 aujourd'hui contre 0,780 hier). J'achète 250 USDC de XRP à 0,7900 (2,2 % sous le cours, juste au-dessus du plancher), stop 0,7620 sous le plancher et le creux du 07/12 (0,764), objectifs 0,8460 (moitié, sous la zone 0,85) puis 0,8660 (sous le plus haut de la semaine 0,869), stop au prix d'achat après TP1. Gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % : environ 1,54 au TP1, 1,8 en moyenne. Aucun autre ordre XRP, pas de conflit stop/achat. Exposition : investi 36 %, engagé environ 40 % avec cet achat. Ce que j'apprends : un chiffre macro conforme n'apporte pas de rebond quand la Fed reste dure ; je choisis la crypto la plus forte que BTC plutôt que d'empiler du BTC.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XRPUSDC",
+      "side": "buy",
+      "quote_amount": 250,
+      "price": 0.79,
+      "stop_loss": 0.762,
+      "take_profits": [
+        {
+          "price": 0.846,
+          "fraction": 0.5
+        },
+        {
+          "price": 0.866,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "short"
+    }
+  ]
+}
