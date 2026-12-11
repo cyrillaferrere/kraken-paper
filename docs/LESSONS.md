@@ -65,3 +65,4 @@ Format d'une entrée : date (Paris), titre, source, constat, conclusion, suite.
 
 ## 05/12/2026 00h15 – Pause après garde-fou
 Cyril a délégué le choix : pause, aucun nouvel ordre jusqu'au lundi 07/12 inclus. Ensuite, reprise seulement s'il y a un vrai plancher et une confirmation (clôture journalière au-dessus d'un niveau repris), avec de petits paliers loin sous le cours et des stops nettement sous les planchers.
+\n## 11/12/2026 – Fin du test du signal court terme assoupli\nUne semaine de test (depuis le 04/12) : deux trades exécutés (ETH 04/12, XRP 10/12), deux stops touchés, -22,9 USDC. En marché baissier, un plancher avec un seul marqueur de rebond se fait traverser. Retour au signal complet : plancher + deux marqueurs de rebond + confirmation (clôture au-dessus de la MA20 ou pic de volume), 250 USDC par trade maximum tant que la tendance reste baissière.\n
