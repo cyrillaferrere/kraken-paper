@@ -1644,13 +1644,14 @@
     "2026-12-09-19h10",
     "2026-12-10-00h15",
     "2026-12-10-15h15",
-    "2026-12-10-20h10"
+    "2026-12-10-20h10",
+    "2026-12-11-01h10"
   ],
   "last_decision": {
-    "id": "2026-12-10-20h10",
-    "timestamp": "2026-12-10T20:10:00+01:00",
-    "rationale": "Ce que je vois : BTC 47 415 (-6,7 % sur 24 h, sous sa MA20 horaire 48 200), ETH 1 462, SOL 59, XRP 0,796. L'inflation US conforme mais haute après la hausse de taux de la Fed a fait repasser BTC sous 48 000 (CoinDesk, Cointelegraph, Decrypt du 10/12) ; pas de nouveau choc. Briefing ChatGPT du 10/12 déjà exploité. Sur 7 jours XRP reste le plus fort (-6,3 %) devant ETH (-9,3 %), BTC (-10,1 %) et SOL (-14,1 %). Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 sous le creux du 07/12, objectifs 53 300/56 500, gain/risque environ 1,5) gardé, aucun achat BTC en attente ; ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600 à 9,4 % du cours puis 1 740, gain/risque environ 1,7, posé le 08/12) gardé ; achat court terme XRP O0112 à 0,7900 (0,7 % sous le cours, plus bas du jour 0,7936, stop 0,762, gain/risque environ 1,54) gardé, seul ordre XRP. Aucune incohérence stop/achat. Ce que je fais : rien, pas de nouveau trade sur un marché qui baisse sans marqueur de rebond. Exposition : investi 36 %, engagé environ 40 % avec l'achat XRP, cible atteinte. Garde-fou 7 jours : -5,3 % (6 210 le 03/12 à 19h), sous le seuil de 8 %. Bilan du jour : portefeuille 5 879 USDC, -11,0 % depuis le départ (6 606), BTC gardé 4 580 soit environ +28 % d'avance ; sur 24 h -0,5 % contre -6,7 % pour BTC ; frais payés au total 101,81 USDC ; réalisé moyen terme -710,98, court terme -12,26 ; latent BTC -24, ETH +12. Ce qui a marché : l'achat ETH à 1 418 reste en gain. Ce qui n'a pas marché : l'achat BTC à 48 000 a été exécuté sur le haut d'un aller-retour et est déjà légèrement en perte. Ce que j'apprends : après un chiffre macro qui déçoit, attendre un vrai creux plus haut avant de renforcer ; le bilan du test du signal assoupli court terme sera fait demain soir (une semaine).",
-    "applied": "2026-12-10T20:07:53+01:00"
+    "id": "2026-12-11-01h10",
+    "timestamp": "2026-12-11T01:10:00+01:00",
+    "rationale": "Ce que je vois : l'achat court terme XRP O0112 à 0,7900 a été exécuté hier à 21h50 (315 XRP, 249 USDC), sorties O0113 actives : stop 0,762, objectifs 0,846 puis 0,866, gain/risque environ 1,7 depuis le PRU 0,7916. Depuis, le marché a continué de glisser : BTC 46 830 (plus bas 24 h 46 673), ETH 1 445, XRP 0,7797, SOL 58,0, sans creux plus haut ni mèche de rebond. Actualité : la hausse de taux de la Fed et une inflation US collante ont fait reculer Wall Street de près de 3 % et BTC est revenu sous 48 000 (CoinDesk, Cointelegraph, Decrypt du 10/12) ; Glassnode compte 431 jours de marché baissier. Briefing ChatGPT du 11/12 pas encore déposé (celui du 10/12 déjà exploité). Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 à 3,9 % du cours, objectifs 53 300/56 500) gardé, aucun achat BTC en attente ; ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600 à 10,7 % du cours puis 1 740, posé le 08/12) gardé, l'objectif reste sous la résistance de 1 600 et le gain/risque depuis l'entrée vaut environ 1,7 ; XRP court terme O0113 gardé, stop sous le plancher du 04-07/12. Aucun achat en attente, donc aucune incohérence stop/achat. Ce que je fais : rien ; je ne resserre pas de stop en pleine baisse et je n'ouvre pas de nouveau trade sans marqueur de rebond. Exposition : 39,5 % investis (2 313 sur 5 851 USDC), cible de 40 % atteinte. Garde-fou 7 jours : -6,4 % depuis le plus haut de 6 250 du 04/12 à 2h, sous le seuil de 8 % mais à surveiller. Portefeuille 5 851 USDC, -11,4 % depuis le départ, environ +29 % d'avance sur BTC gardé (4 529). Latent : BTC -45, ETH +7, XRP -4. Ce que j'apprends : l'achat XRP a été rempli sur une baisse générale, comme celui de BTC hier ; un plancher seul sans rebond confirmé tend à se faire traverser dans un marché baissier, à intégrer dans le bilan du test demain soir.",
+    "applied": "2026-12-11T01:09:09+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1705,17 +1706,17 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1796940000,
-    "ETHUSDC": 1796940000,
+    "XBTUSDC": 1796943600,
+    "ETHUSDC": 1796943600,
     "SOLUSDC": 1796421600,
-    "XRPUSDC": 1796940000,
+    "XRPUSDC": 1796943600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 47049.71,
-    "ETHUSDC": 1447.74,
+    "XBTUSDC": 46829.05,
+    "ETHUSDC": 1445.47,
     "SOLUSDC": 56.33,
-    "XRPUSDC": 0.78153,
+    "XRPUSDC": 0.77973,
     "LINKUSDC": 9.09784
   },
   "benchmark": {
@@ -1730,8 +1731,8 @@
     "order": 113,
     "trade": 62
   },
-  "last_cycle": "2026-12-11T00:09:26+01:00",
-  "last_cycle_ts": 1796944166,
+  "last_cycle": "2026-12-11T01:09:09+01:00",
+  "last_cycle_ts": 1796947749,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1739,10 +1740,10 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1796943600,
+    "ETHUSDC": 1796947200,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1796943600,
-    "XRPUSDC": 1796943600,
+    "XBTUSDC": 1796947200,
+    "XRPUSDC": 1796947200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.3",
