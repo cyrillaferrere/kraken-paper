@@ -94,6 +94,33 @@
       "breakeven_after_tp1": true,
       "tp_filled": 0,
       "tp_blocked_until": 1796892300
+    },
+    {
+      "id": "O0114",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.17747967,
+      "price": 1403.0,
+      "stop_loss": 1318.0,
+      "take_profit": null,
+      "created": "2026-12-11T16:12:28+01:00",
+      "active_from": 1797002100,
+      "parent": null,
+      "decision_id": "2026-12-11-16h15",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1600.0,
+          "fraction": 0.5,
+          "qty": 0.08873983
+        },
+        {
+          "price": 1740.0,
+          "fraction": 0.5,
+          "qty": 0.08873984
+        }
+      ],
+      "breakeven_after_tp1": true
     }
   ],
   "closed_trades": [
@@ -1623,13 +1650,14 @@
     "2026-12-10-00h15",
     "2026-12-10-15h15",
     "2026-12-10-20h10",
-    "2026-12-11-01h10"
+    "2026-12-11-01h10",
+    "2026-12-11-16h15"
   ],
   "last_decision": {
-    "id": "2026-12-11-01h10",
-    "timestamp": "2026-12-11T01:10:00+01:00",
-    "rationale": "Ce que je vois : l'achat court terme XRP O0112 à 0,7900 a été exécuté hier à 21h50 (315 XRP, 249 USDC), sorties O0113 actives : stop 0,762, objectifs 0,846 puis 0,866, gain/risque environ 1,7 depuis le PRU 0,7916. Depuis, le marché a continué de glisser : BTC 46 830 (plus bas 24 h 46 673), ETH 1 445, XRP 0,7797, SOL 58,0, sans creux plus haut ni mèche de rebond. Actualité : la hausse de taux de la Fed et une inflation US collante ont fait reculer Wall Street de près de 3 % et BTC est revenu sous 48 000 (CoinDesk, Cointelegraph, Decrypt du 10/12) ; Glassnode compte 431 jours de marché baissier. Briefing ChatGPT du 11/12 pas encore déposé (celui du 10/12 déjà exploité). Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 à 3,9 % du cours, objectifs 53 300/56 500) gardé, aucun achat BTC en attente ; ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600 à 10,7 % du cours puis 1 740, posé le 08/12) gardé, l'objectif reste sous la résistance de 1 600 et le gain/risque depuis l'entrée vaut environ 1,7 ; XRP court terme O0113 gardé, stop sous le plancher du 04-07/12. Aucun achat en attente, donc aucune incohérence stop/achat. Ce que je fais : rien ; je ne resserre pas de stop en pleine baisse et je n'ouvre pas de nouveau trade sans marqueur de rebond. Exposition : 39,5 % investis (2 313 sur 5 851 USDC), cible de 40 % atteinte. Garde-fou 7 jours : -6,4 % depuis le plus haut de 6 250 du 04/12 à 2h, sous le seuil de 8 % mais à surveiller. Portefeuille 5 851 USDC, -11,4 % depuis le départ, environ +29 % d'avance sur BTC gardé (4 529). Latent : BTC -45, ETH +7, XRP -4. Ce que j'apprends : l'achat XRP a été rempli sur une baisse générale, comme celui de BTC hier ; un plancher seul sans rebond confirmé tend à se faire traverser dans un marché baissier, à intégrer dans le bilan du test demain soir.",
-    "applied": "2026-12-11T01:09:09+01:00"
+    "id": "2026-12-11-16h15",
+    "timestamp": "2026-12-11T16:15:00+01:00",
+    "rationale": "Ce que je vois : le stop court terme XRP O0113 a été touché à 15h50 (vente à 0,7604, perte de 10,7 USDC frais compris) ; fin du trade XRP ouvert hier. Le marché continue de glisser sans marqueur de rebond : BTC 45 900 (plus bas 24 h 45 635), ETH 1 419 (plus bas 1 411), SOL 56,3, XRP 0,764. Actualité : BTC a perdu près de 5 % en Asie sur des craintes autour de l'IA qui ont fait chuter les valeurs tech, plus des sorties d'ETF (CoinDesk 11/12) ; briefing ChatGPT du 11/12 déjà exploité. Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 à 2 % du cours, objectifs 53 300/56 500) gardé, je ne resserre ni ne remonte rien en pleine baisse ; aucun achat BTC possible car tout achat hériterait du stop 45 000 et devrait être au moins vers 47 700 pour garder 6 % de marge. ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600/1 740, posé le 08/12) gardé : objectif sous la résistance, gain/risque environ 1,7. Force relative sur 3 jours : ETH -0,6 % contre BTC -2,9 %, SOL -5,7 %, XRP -3,1 %. Ce que je fais : un palier d'achat moyen terme ETH de 250 USDC à 1 403, juste au-dessus du plancher des 6 derniers jours (1 401-1 414), à 1,1 % du cours. Il fusionnera dans la position ETH et héritera du stop 1 318 : marge 6,4 %, au-dessus du minimum de 6 %. PRU ETH après exécution vers 1 413, gain/risque vers TP1 1 600 environ 1,8 net de frais et glissement. Pas de nouveau trade court terme : marché en baisse active sans creux plus haut ni mèche de rebond. Exposition : 35 % investis (2 017 sur 5 793 USDC), environ 39 % avec ce palier engagé. Garde-fou 7 jours : -5,8 % depuis le plus haut de 6 152 du 04/12 à 16h, sous 8 %. Portefeuille 5 793 USDC, -12,3 % depuis le départ, environ +31 % d'avance sur BTC gardé (4 417). Ce que j'apprends : le test du signal court terme assoupli (plancher + un seul marqueur) donne deux pertes sur les entrées remplies en marché baissier ; dans une tendance qui descend, un plancher sans vrai rebond se fait traverser : bilan complet du test ce soir.",
+    "applied": "2026-12-11T16:12:28+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1691,8 +1719,8 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 45882.35,
-    "ETHUSDC": 1417.63,
+    "XBTUSDC": 45884.86,
+    "ETHUSDC": 1418.85,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
     "LINKUSDC": 9.09784
@@ -1706,11 +1734,11 @@
   "fees_total": 103.142539,
   "realized_pnl": -733.905572,
   "seq": {
-    "order": 113,
+    "order": 114,
     "trade": 63
   },
-  "last_cycle": "2026-12-11T16:09:19+01:00",
-  "last_cycle_ts": 1797001759,
+  "last_cycle": "2026-12-11T16:12:28+01:00",
+  "last_cycle_ts": 1797001948,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1718,9 +1746,9 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797001200,
+    "ETHUSDC": 1797001500,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797001200,
+    "XBTUSDC": 1797001500,
     "XRPUSDC": 1797001200,
     "LINKUSDC": 1796151600
   },
