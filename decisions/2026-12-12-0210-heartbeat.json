@@ -1,0 +1,7 @@
+{
+ "id": "heartbeat-20261212-0210",
+ "type": "heartbeat",
+ "timestamp": "2026-12-12T02:10:00+01:00",
+ "note": "Session vérifiée à 2h10 : rebond nocturne (BTC 47 400, ETH 1 456, au-dessus de la MA20 horaire), mais aucun trade court terme ne passe le gain/risque de 1,5 sous les résistances ; ordres BTC O0111, ETH O0109 et achat ETH O0114 (à 3,6 % du cours, marge 6,1 % sur le stop) gardés ; portefeuille environ 5 858 USDC ; briefing du 12/12 pas encore publié.",
+ "actions": []
+}
