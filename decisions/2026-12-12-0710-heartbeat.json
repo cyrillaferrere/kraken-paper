@@ -1,0 +1,7 @@
+{
+ "id": "heartbeat-20261212-0710",
+ "type": "heartbeat",
+ "timestamp": "2026-12-12T07:10:00+01:00",
+ "note": "Session vérifiée à 7h10 : nuit calme (BTC 47 470, ETH 1 458, SOL 57,9, XRP 0,779, petit rebond au-dessus de la MA20 horaire sans pic de volume ni signal complet) ; ordres BTC O0111 (stop 45 000 à 5,2 % du cours), ETH O0109 et achat ETH O0114 à 1 403 (3,8 % sous le cours, marge 6,1 % sur le stop hérité) gardés ; pas de trade court terme ETH possible sans stop au-dessus de l'achat O0114 ; portefeuille environ 5 860 USDC ; briefing ChatGPT du 12/12 pas encore publié (attendu vers 8h).",
+ "actions": []
+}
