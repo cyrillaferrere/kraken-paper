@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-13-08h15",
+  "timestamp": "2026-12-13T08:15:00+01:00",
+  "rationale": "Ce que je vois : dimanche matin, BTC 48 400 (+2 % sur 24 h, +4,3 % sur 7 jours), ETH 1 488 (+3,8 % sur 7 jours), SOL 58 (-5,2 %), XRP 0,790 (+2,6 %). BTC fait des creux de plus en plus hauts sur 4h (47 376, 47 409, 47 587, 47 886) au-dessus d'un plancher 47 380-47 410 touché trois fois en 24 h, et clôture au-dessus de sa MA20 horaire (47 957). Actualité : BTC repasse 48 000 malgré une migration de portefeuilles contre le risque quantique (Investing.com 13/12) ; les ETF bitcoin ont fini la semaine avec 571 M$ d'entrées, première semaine positive après six semaines de sorties (The Block 12/12) ; pas d'annonce macro majeure identifiée dans les 24 h. Briefing ChatGPT du 13/12 pas encore déposé à 8h07 (celui du 12/12 déjà exploité). Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000, objectifs 53 300/56 500, gain/risque environ 1,5, posé le 10/12) réévalué et gardé : stop sous le vrai plancher 45 635, objectif au-delà de la résistance 51 100 imposé par le seuil de 1,5. ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600/1 740, gain/risque environ 1,6) gardé. Achat ETH moyen terme O0114 à 1 403 (5,7 % sous le cours, marge 6,1 % sur le stop hérité 1 318, posé le 11/12) gardé sur le plancher 1 401-1 411. Court terme : ETH a un pic de volume 4h, mais un stop court terme doit rester sous l'achat moyen terme 1 403, ce qui rend le gain/risque impossible sous la résistance 1 541 ; SOL et XRP plus faibles que BTC sur 7 jours. BTC est le plus fort des quatre. Ce que je fais (poche court terme, signal assoupli en test : plancher 47 380-47 410 + creux plus hauts) : achat limite BTC 250 USDC à 48 000 (0,8 % sous le cours), stop 47 100 sous le plancher, objectifs 50 100 (moitié) puis 51 000 sous le haut de 7 jours 51 107, stop au prix d'achat après TP1. Gain/risque net de frais (0,20/0,35 %) et de 0,2 % de glissement : environ 1,5. Aucun achat BTC moyen terme en attente, donc pas de conflit de stop ; la poche court terme est séparée, pas de fusion avec O0111. Part investie 36 % aujourd'hui, environ 40 % si l'achat s'exécute (avec l'achat ETH engagé, environ 44 %). Garde-fou 7 jours : portefeuille 5 904 USDC, au-dessus du plus haut de 5 915 à -0,2 %. Ce que j'apprends : tester le signal assoupli sur la crypto la plus forte, avec un stop serré sous un plancher touché plusieurs fois, plutôt que sur une crypto faible comme XRP le 10/12.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "quote_amount": 250,
+      "price": 48000,
+      "stop_loss": 47100,
+      "take_profits": [
+        {
+          "price": 50100,
+          "fraction": 0.5
+        },
+        {
+          "price": 51000,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "short"
+    }
+  ]
+}
