@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261213-2310",
+  "type": "heartbeat",
+  "timestamp": "2026-12-13T23:10:00+01:00",
+  "note": "Session 23h10 vérifiée : moteur à jour (cycle 23h09 réussi), aucun fill depuis 18h15 ; BTC 47 800 au-dessus du plancher 47 410 et du stop court terme 47 100, ETH 1 472, SOL 57,5, XRP 0,787 ; ordres BTC O0111/O0116, ETH O0109 et achat ETH O0114 (1 403, marge 6,1 % sur le stop hérité) gardés et cohérents ; actualité calme (BTC repasse sous 48 000 avant la clôture hebdo), macro chargée à partir de mardi ; aucune modification ; portefeuille 5 875 USDC, 40 % investi.",
+  "actions": []
+}
