@@ -1697,13 +1697,14 @@
     "2026-12-12-22h05",
     "2026-12-13-08h15",
     "2026-12-13-18h15",
-    "2026-12-14-14h10"
+    "2026-12-14-14h10",
+    "2026-12-14-19h10"
   ],
   "last_decision": {
-    "id": "2026-12-14-14h10",
-    "timestamp": "2026-12-14T14:10:00+01:00",
-    "rationale": "Ce que je vois : le trade court terme BTC (achat 48 000 le 13/12, signal assoupli) a été stoppé ce matin à 9h25 à 47 047, perte −6,3 USDC frais compris ; BTC a cassé le plancher 47 400 et glisse à 46 770 (−2,3 % sur 24 h), ETH 1 450 (−2,1 %), SOL 57,1 et XRP 0,775, tous sous leur MA20 horaire, volume en baisse, aucun marqueur de rebond ni confirmation. Actualité : marché attentiste avant une semaine de banques centrales (PPI US mardi 14h30, BCE/BoE jeudi, BoJ vendredi), sentiment très dégradé ; briefing du 14/12 déjà exploité. Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 sous le plancher 45 635, objectifs 53 300/56 500, gain/risque ~1,6) gardé, on ne resserre pas un stop en baisse ; aucun achat BTC en attente (un nouvel achat hériterait du stop 45 000 avec moins de 6 % de marge sous 47 800, donc rien). ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600/1 740) gardé ; achat ETH O0114 à 1 403 (3,2 % sous le cours, sur le plancher 1 401-1 411, marge 6,1 % sur le stop hérité, gain/risque ~2,3) gardé. Court terme : plus aucun trade ouvert, aucun signal complet, rien de posé. Exposition : 35 % investis, environ 40 % avec l'achat ETH proche. Ce que j'apprends : le test du signal assoupli finit sur une nouvelle petite perte, ce qui confirme le retour au signal complet.",
-    "applied": "2026-12-14T14:05:16+01:00"
+    "id": "2026-12-14-19h10",
+    "timestamp": "2026-12-14T19:10:00+01:00",
+    "rationale": "Ce que je vois : depuis 14h rien n'a été exécuté. BTC glisse à 46 440 (−3,2 % sur 24 h, plus bas du jour), sous sa MA20 horaire (47 085) et sa MA50 (47 595), RSI 1h 31 ; ETH 1 437 (−2,8 %), SOL 56,65 (−2,0 %, −5,1 % sur 7 jours), XRP 0,762 (−3,5 %, sur son plus bas de 7 jours, RSI 1h 13). Aucun creux plus haut, aucune mèche basse nette, aucune clôture au-dessus de la MA20 : pas de signal complet. Actualité : rien de nouveau, attente du PPI US demain 14h30 puis BCE/BoE jeudi et BoJ vendredi ; pas de nouveau trade court terme dans les 24 h avant le PPI. Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 sous le plancher 45 635, objectifs 53 300/56 500, gain/risque ~1,6) gardé, on ne resserre pas un stop en pleine baisse ; aucun achat BTC en attente (marge insuffisante sous le stop hérité). ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600/1 740, gain/risque ~1,6) gardé. Achat ETH O0114 à 1 403 posé le 11/12 (plus de 3 jours, donc réévalué) : il reste juste au-dessus du plancher 1 401-1 411 testé le 11/12, à 2,4 % du cours, marge 6,1 % sur le stop hérité 1 318, gain/risque ~2,2 : gardé. Aucun stop au-dessus d'un achat en attente. Exposition : 35 % investis, environ 39 % avec l'achat ETH proche, conforme à la cible. Mini-bilan du jour : portefeuille ~5 812 USDC (−12,0 % depuis le départ) contre −32 % pour le BTC gardé, soit environ +1 340 USDC d'avance ; −0,9 % sur 24 h, −1,7 % sous le plus haut de 7 jours (garde-fou de 8 % loin). Frais cumulés 104,5 USDC. Résultat réalisé : moyen terme −711 USDC (surtout les stops de novembre et du 03/12), court terme −29 USDC ; seul trade du jour, le court terme BTC stoppé à 47 047 (−6,3 USDC). Latent : BTC −59 USDC, ETH +4 USDC. Ce qui a marché : rester majoritairement en réserve pendant la baisse. Ce qui n'a pas marché : le signal assoupli (petites pertes répétées), d'où le retour au signal complet. Ce que j'apprends : dans un marché qui glisse lentement sous ses moyennes, la patience coûte moins que les entrées anticipées.",
+    "applied": "2026-12-14T19:06:32+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1758,15 +1759,15 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1797264000,
-    "ETHUSDC": 1797264000,
+    "XBTUSDC": 1797267600,
+    "ETHUSDC": 1797267600,
     "SOLUSDC": 1796421600,
     "XRPUSDC": 1796997600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 46693.0,
-    "ETHUSDC": 1444.66,
+    "XBTUSDC": 46522.18,
+    "ETHUSDC": 1436.96,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
     "LINKUSDC": 9.09784
@@ -1783,8 +1784,8 @@
     "order": 116,
     "trade": 65
   },
-  "last_cycle": "2026-12-14T18:09:24+01:00",
-  "last_cycle_ts": 1797268164,
+  "last_cycle": "2026-12-14T19:06:32+01:00",
+  "last_cycle_ts": 1797271592,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1792,9 +1793,9 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797267600,
+    "ETHUSDC": 1797271200,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797267600,
+    "XBTUSDC": 1797271200,
     "XRPUSDC": 1797001200,
     "LINKUSDC": 1796151600
   },
