@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261214-0405",
+  "type": "heartbeat",
+  "timestamp": "2026-12-14T04:05:00+01:00",
+  "note": "Session 04h05 vérifiée : moteur à jour (cycle 03h09 réussi), aucun fill depuis 18h15 ; BTC 47 520, creux à 47 121 vers 02h (Paris) juste au-dessus du stop court terme 47 100 puis rebond, on ne resserre pas ; ETH 1 476, SOL 57,6, XRP 0,790 ; ordres BTC O0111/O0116, ETH O0109 et achat ETH O0114 (1 403, posé le 11/12, 4,9 % sous le cours, marge 6,1 % sur le stop hérité) gardés et cohérents ; actualité calme (BTC a fini sa série de neuf semaines de baisse), briefing du 14/12 pas encore publié, macro chargée à partir de mardi ; sauvegarde du jour faite ; aucune modification ; portefeuille environ 5 850 USDC, 40 % investi.",
+  "actions": []
+}
