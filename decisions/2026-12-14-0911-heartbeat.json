@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261214-0911",
+  "type": "heartbeat",
+  "timestamp": "2026-12-14T09:11:00+01:00",
+  "note": "Session 09h11 vérifiée : moteur à jour (cycle 09h09 réussi), aucun fill depuis le 13/12 ; BTC 47 300 sous sa MA20 horaire (47 650), creux 47 121 cette nuit juste au-dessus du stop court terme 47 100, on ne resserre pas un stop en baisse ; ETH 1 486 (au-dessus de sa MA20, pic de volume à 8h) mais un trade court terme exigerait un stop sous l'achat 1 403 et un objectif sous 1 541, gain/risque sous 1,5 ; SOL 57,8 et XRP 0,783 plus faibles que BTC sur 7 jours ; ordres BTC O0111/O0116, ETH O0109 et achat ETH O0114 (1 403, posé le 11/12, 5,6 % sous le cours, marge 6,1 % sur le stop hérité 1 318) gardés et cohérents ; actualité : sentiment très dégradé (Fear & Greed 12), dollar au plus haut de 21 mois avant BCE/BoE/BoJ, PPI US demain 14h30, 10x Research juge la vague de ventes forcées terminée ; briefing du 14/12 lu ; aucune modification ; portefeuille 5 862 USDC, 40 % investi.",
+  "actions": []
+}
