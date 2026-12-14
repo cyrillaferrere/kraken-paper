@@ -1696,13 +1696,14 @@
     "2026-12-11-21h10",
     "2026-12-12-22h05",
     "2026-12-13-08h15",
-    "2026-12-13-18h15"
+    "2026-12-13-18h15",
+    "2026-12-14-14h10"
   ],
   "last_decision": {
-    "id": "2026-12-13-18h15",
-    "timestamp": "2026-12-13T18:15:00+01:00",
-    "rationale": "Ce que je vois : dimanche soir calme, BTC 47 640 (-0,5 % sur 24 h, +2,7 % sur 7 jours), sous sa MA20 horaire (47 950), de retour sur le plancher 47 410 touché encore à 17h-18h ; ETH 1 470 (+2,6 % sur 7 jours), SOL 57,5 (-6,1 %), XRP 0,784 (+1,7 %). Volume 4h très faible (week-end). Actualité : semaine calme, les ETF bitcoin ont fini la semaine en entrées nettes (+571 M$) mais avec des sorties jeudi et vendredi ; agenda macro chargé à partir de mardi 15/12 (prix à la production US mardi 14h30, ventes au détail mercredi, BoE et BCE jeudi 17/12, BoJ vendredi 18/12), rien dans les 24 h. Revue globale par crypto : BTC court terme O0116 (achat 48 000 exécuté à 11h05, stop 47 100 sous le plancher 47 380-47 410, objectifs 50 100/51 000, gain/risque net environ 1,5) gardé : le plancher tient, on ne resserre pas un stop en baisse. BTC moyen terme O0111 (PRU 48 096, stop 45 000 sous le vrai plancher 45 635, objectifs 53 300/56 500, gain/risque environ 1,5) gardé. Pas d'achat BTC en attente, donc aucun conflit de stop. ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600/1 740) gardé ; achat ETH moyen terme O0114 à 1 403 (posé le 11/12, 4,6 % sous le cours, sur le plancher 1 401-1 411, marge 6,1 % sur le stop hérité 1 318) gardé. Court terme : un seul trade ouvert ; ETH impossible à trader avec un stop sous 1 403 et un objectif sous la résistance 1 541 (gain/risque sous 1,5), SOL et XRP plus faibles que BTC sur 7 jours et sans marqueur de rebond. Ce que je fais : aucune modification d'ordre. MINI-BILAN DU JOUR : portefeuille 5 866 USDC (-0,2 % sur 24 h contre -0,6 % pour BTC), -11,2 % depuis le départ (6 606) contre 4 583 USDC pour le BTC simplement gardé, soit environ +28 % d'avance. Frais du jour 0,5 USDC, 103,6 USDC au total. Réalisé : moyen terme -711 USDC, court terme -22,9 USDC ; latent : BTC environ -18 USDC, ETH environ +14 USDC. Part investie 40 % (2 339 USDC), environ 44 % avec l'achat ETH engagé : cible atteinte. Garde-fou 7 jours : -0,8 % depuis le plus haut de 5 915. Ce qui a marché : l'achat court terme BTC sur le plancher s'est rempli au prix visé. Ce qui n'a pas marché : pas de rebond derrière, BTC revient sur le plancher, le trade est légèrement négatif. Ce que j'apprends : un signal assoupli posé un dimanche à faible volume met du temps à se confirmer ; le stop sous un plancher touché plusieurs fois laisse la respiration nécessaire.",
-    "applied": "2026-12-13T18:13:31+01:00"
+    "id": "2026-12-14-14h10",
+    "timestamp": "2026-12-14T14:10:00+01:00",
+    "rationale": "Ce que je vois : le trade court terme BTC (achat 48 000 le 13/12, signal assoupli) a été stoppé ce matin à 9h25 à 47 047, perte −6,3 USDC frais compris ; BTC a cassé le plancher 47 400 et glisse à 46 770 (−2,3 % sur 24 h), ETH 1 450 (−2,1 %), SOL 57,1 et XRP 0,775, tous sous leur MA20 horaire, volume en baisse, aucun marqueur de rebond ni confirmation. Actualité : marché attentiste avant une semaine de banques centrales (PPI US mardi 14h30, BCE/BoE jeudi, BoJ vendredi), sentiment très dégradé ; briefing du 14/12 déjà exploité. Revue globale par crypto : BTC moyen terme O0111 (PRU 48 096, stop 45 000 sous le plancher 45 635, objectifs 53 300/56 500, gain/risque ~1,6) gardé, on ne resserre pas un stop en baisse ; aucun achat BTC en attente (un nouvel achat hériterait du stop 45 000 avec moins de 6 % de marge sous 47 800, donc rien). ETH moyen terme O0109 (PRU 1 421, stop 1 318, objectifs 1 600/1 740) gardé ; achat ETH O0114 à 1 403 (3,2 % sous le cours, sur le plancher 1 401-1 411, marge 6,1 % sur le stop hérité, gain/risque ~2,3) gardé. Court terme : plus aucun trade ouvert, aucun signal complet, rien de posé. Exposition : 35 % investis, environ 40 % avec l'achat ETH proche. Ce que j'apprends : le test du signal assoupli finit sur une nouvelle petite perte, ce qui confirme le retour au signal complet.",
+    "applied": "2026-12-14T14:05:16+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1757,15 +1758,15 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1797246000,
-    "ETHUSDC": 1797246000,
+    "XBTUSDC": 1797249600,
+    "ETHUSDC": 1797249600,
     "SOLUSDC": 1796421600,
     "XRPUSDC": 1796997600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 46785.94,
-    "ETHUSDC": 1448.63,
+    "XBTUSDC": 46765.77,
+    "ETHUSDC": 1449.75,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
     "LINKUSDC": 9.09784
@@ -1782,8 +1783,8 @@
     "order": 116,
     "trade": 65
   },
-  "last_cycle": "2026-12-14T13:09:19+01:00",
-  "last_cycle_ts": 1797250159,
+  "last_cycle": "2026-12-14T14:05:16+01:00",
+  "last_cycle_ts": 1797253516,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1791,9 +1792,9 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797249600,
+    "ETHUSDC": 1797253200,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797249600,
+    "XBTUSDC": 1797253200,
     "XRPUSDC": 1797001200,
     "LINKUSDC": 1796151600
   },
