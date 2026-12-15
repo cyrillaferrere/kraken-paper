@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-15-05h15",
+  "timestamp": "2026-12-15T05:15:00+01:00",
+  "rationale": "Ce que je vois : la vague de baisse a continué, BTC 44 710 (−5 % sur 24 h), ETH 1 377, SOL 55,1, XRP 0,741, tous sous leur MA20 horaire, sans marqueur de rebond. Actualité : BTC pèse sous les inquiétudes IA et taux (Investing.com), PPI US aujourd'hui à 14h30 : aucun trade court terme avant. Ce qui s'est passé : le stop de la position BTC moyen terme O0111 (PRU 48 096, stop 45 000) a vendu toute la position à 5h05 à 44 949, perte de 117 USDC frais compris. Revue globale : il reste ETH moyen terme (0,4584 ETH, PRU 1 415, stop 1 318, objectifs 1 600/1 740, gain/risque ~1,65 net) gardé tel quel, on ne touche pas un stop en pleine baisse ; aucun achat ETH possible car il devrait être au moins 6 % au-dessus de 1 318, donc au-dessus du cours. Ce que je fais : plus de position BTC, donc je pose le filet BTC moyen terme prévu, recalé sur les vrais planchers : achat limite 800 USDC à 43 100 (juste au-dessus du creux du 06/12 à 42 906, à 3,6 % du cours), stop 40 300 sous le plancher à 6 mois de 40 778 (05/12), objectifs 48 400 (moitié, sous la zone de résistance 48 000-48 500) puis 52 000, gain/risque ~1,6 net de frais et glissement, perte max ~58 USDC (1 % du portefeuille). Pas d'autre ordre BTC, donc aucun conflit stop/achat. Exposition investie ou engagée à moins de 5 % du cours : ~25 %, en dessous de la cible de 40 %, mais on n'achète pas une chute sans confirmation ; on renforcera sur un vrai signal. Garde-fou 7 jours : −3,1 % depuis le plus haut, OK. Briefing ChatGPT du jour pas encore déposé (attendu vers 8h). Ce que j'apprends : un stop à moins de 1 % du cours dans une tendance baissière finit presque toujours touché ; la prochaine fois, au moment de l'achat, placer le stop sous le vrai plancher du mois plutôt que sous un plancher intermédiaire, quitte à réduire la taille.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "quote_amount": 800,
+      "price": 43100,
+      "stop_loss": 40300,
+      "take_profits": [
+        {
+          "price": 48400,
+          "fraction": 0.5
+        },
+        {
+          "price": 52000,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    }
+  ]
+}
