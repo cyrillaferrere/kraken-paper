@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-16-17h15",
+ "timestamp": "2026-12-16T17:15:00+01:00",
+ "rationale": "Ce que je vois : nouvelle jambe de baisse entre 15h et 17h sur gros volume (3,7 fois la moyenne horaire), BTC 42 770 (−3,3 % sur 24 h, −15 % sur 7 jours, plus bas 42 639), ETH 1 314 (−4,6 %, plus bas 1 309), SOL 53,5, XRP 0,720, RSI horaires vers 20, aucun creux plus haut. Exécutions : l'achat BTC moyen terme O0119 s'est exécuté à 43 100 (0,0277 BTC, 1 200 USDC) avec ses sorties O0120 (stop 40 300, objectifs 48 400 / 52 000), et la position ETH moyen terme (0,7426 ETH, PRU 1 411) a été stoppée à 1 316,26 (−74,4 USDC). Actualité : sorties des ETF bitcoin pour le quatrième jour, dollar fort et paris sur une nouvelle hausse de la Fed en janvier (Morningstar, Bitcoin Magazine, 16/12) ; briefing ChatGPT du 16/12 absent. Revue globale : BTC moyen terme gardé tel quel, stop 40 300 sous le plancher à 6 mois (40 778), on ne resserre pas un stop en pleine baisse, perte max ≈ 87 USDC ; aucun autre ordre BTC. Ce que je fais (poche moyen terme) : un palier ETH de 300 USDC à 1 255, juste au-dessus du plancher à 3 et 6 mois (1 243), stop 1 170 nettement sous ce plancher (marge achat/stop 6,8 %, aucune position ETH ouverte donc pas d'héritage de stop), objectifs 1 400 (½) et 1 500 (½). Gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % : risque 94,6 par ETH, gain moyen 189 = 2,0 ; perte max ≈ 23 USDC. Pourquoi : reprendre ETH seulement plus bas que la vente, sur le vrai plancher, petit montant car BTC et ETH sont un seul risque corrélé (pire cas combiné ≈ 110 USDC, 1,9 % du portefeuille). Poche court terme : aucun trade, pas de signal complet. Garde-fou 7 jours : −4,2 % (5 913 → 5 663), pas atteint. Ce que j'apprends : le stop ETH 1 318 était posé trop près du plus bas précédent (1 353 puis 1 367) en tendance baissière ; un stop doit être sous le vrai plancher, pas sous le dernier creux. Portefeuille 5 663 USDC (−14,3 % depuis le départ) contre 4 116 USDC pour le BTC gardé (+1 547 USDC d'avance).",
+ "actions": [
+  {
+   "type": "place_limit",
+   "pair": "ETHUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 1255,
+   "stop_loss": 1170,
+   "take_profits": [
+    {
+     "price": 1400,
+     "fraction": 0.5
+    },
+    {
+     "price": 1500,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": true,
+   "compartment": "medium"
+  }
+ ]
+}
