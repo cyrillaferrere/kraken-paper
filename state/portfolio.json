@@ -51,6 +51,33 @@
       "breakeven_after_tp1": true,
       "tp_filled": 0,
       "tp_blocked_until": 1797434700
+    },
+    {
+      "id": "O0121",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.23809145,
+      "price": 1255.0,
+      "stop_loss": 1170.0,
+      "take_profit": null,
+      "created": "2026-12-16T17:11:16+01:00",
+      "active_from": 1797437700,
+      "parent": null,
+      "decision_id": "2026-12-16-17h15",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1400.0,
+          "fraction": 0.5,
+          "qty": 0.11904572
+        },
+        {
+          "price": 1500.0,
+          "fraction": 0.5,
+          "qty": 0.11904573
+        }
+      ],
+      "breakeven_after_tp1": true
     }
   ],
   "closed_trades": [
@@ -1778,13 +1805,14 @@
     "2026-12-15-00h15",
     "2026-12-15-05h15",
     "2026-12-15-20h15",
-    "2026-12-16-11h10"
+    "2026-12-16-11h10",
+    "2026-12-16-17h15"
   ],
   "last_decision": {
-    "id": "2026-12-16-11h10",
-    "timestamp": "2026-12-16T11:10:00+01:00",
-    "rationale": "Ce que je vois : nouvelle vague de baisse ce matin, BTC 43 780 (−3,4 % sur 24 h, −13 % sur 7 jours, plus bas 43 333), sous ses MA20 horaire (44 720) et journalière (50 640), RSI journalier 26 ; ETH 1 366, SOL 55,1, XRP 0,737 font tous un plus bas plus bas sur 7 jours. Actualité : quatrième jour de sorties des ETF bitcoin au comptant (−289 M$) et inquiétude sur les taux de la Fed (Bitcoin Live, Morningstar, 16/12) ; Bloomberg note un recul de 50 % sur l'année. Briefing ChatGPT du 16/12 pas encore déposé (celui du 15/12 déjà exploité). Revue globale par crypto : ETH moyen terme 0,7426 ETH, PRU 1 411, stop 1 318, objectifs 1 600/1 740, gardée (on ne resserre pas un stop en pleine baisse ; aucun achat ETH en attente). BTC : aucune position, achat moyen terme O0117 à 43 100 (posé il y a 1 jour, 1,6 % sous le cours, stop 40 300 sous le plancher à 6 mois de 40 778, marge achat/stop 6,5 %). Ce que je fais (poche moyen terme) : j'annule O0117 (797 USDC) et je le repose aux mêmes niveaux avec 1 200 USDC. Gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % : gain 5 099 / perte 3 128 par BTC = 1,63 ; perte max ≈ 87 USDC (1,5 % du portefeuille). Pourquoi : la cible est ~40 % investi ou engagé près du cours ; on passe de 32 % à environ 39 %, sur le palier déjà prévu le plus proche du cours, sans acheter au marché. Un second palier BTC plus bas est impossible (il hériterait du stop 40 300 avec moins de 6 % de marge). Poche court terme : aucun trade, pas de plancher solide ni de confirmation (signal complet absent sur BTC, ETH, SOL, XRP). Aucun conflit stop/achat. Ce que j'apprends : quand la marge des 6 % interdit d'étager les paliers, on ajuste la taille du palier existant plutôt que d'en multiplier. Portefeuille 5 722 USDC (−13,4 % depuis le départ) contre 4 250 USDC pour le BTC gardé (+1 472 USDC d'avance).",
-    "applied": "2026-12-16T11:08:24+01:00"
+    "id": "2026-12-16-17h15",
+    "timestamp": "2026-12-16T17:15:00+01:00",
+    "rationale": "Ce que je vois : nouvelle jambe de baisse entre 15h et 17h sur gros volume (3,7 fois la moyenne horaire), BTC 42 770 (−3,3 % sur 24 h, −15 % sur 7 jours, plus bas 42 639), ETH 1 314 (−4,6 %, plus bas 1 309), SOL 53,5, XRP 0,720, RSI horaires vers 20, aucun creux plus haut. Exécutions : l'achat BTC moyen terme O0119 s'est exécuté à 43 100 (0,0277 BTC, 1 200 USDC) avec ses sorties O0120 (stop 40 300, objectifs 48 400 / 52 000), et la position ETH moyen terme (0,7426 ETH, PRU 1 411) a été stoppée à 1 316,26 (−74,4 USDC). Actualité : sorties des ETF bitcoin pour le quatrième jour, dollar fort et paris sur une nouvelle hausse de la Fed en janvier (Morningstar, Bitcoin Magazine, 16/12) ; briefing ChatGPT du 16/12 absent. Revue globale : BTC moyen terme gardé tel quel, stop 40 300 sous le plancher à 6 mois (40 778), on ne resserre pas un stop en pleine baisse, perte max ≈ 87 USDC ; aucun autre ordre BTC. Ce que je fais (poche moyen terme) : un palier ETH de 300 USDC à 1 255, juste au-dessus du plancher à 3 et 6 mois (1 243), stop 1 170 nettement sous ce plancher (marge achat/stop 6,8 %, aucune position ETH ouverte donc pas d'héritage de stop), objectifs 1 400 (½) et 1 500 (½). Gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % : risque 94,6 par ETH, gain moyen 189 = 2,0 ; perte max ≈ 23 USDC. Pourquoi : reprendre ETH seulement plus bas que la vente, sur le vrai plancher, petit montant car BTC et ETH sont un seul risque corrélé (pire cas combiné ≈ 110 USDC, 1,9 % du portefeuille). Poche court terme : aucun trade, pas de signal complet. Garde-fou 7 jours : −4,2 % (5 913 → 5 663), pas atteint. Ce que j'apprends : le stop ETH 1 318 était posé trop près du plus bas précédent (1 353 puis 1 367) en tendance baissière ; un stop doit être sous le vrai plancher, pas sous le dernier creux. Portefeuille 5 663 USDC (−14,3 % depuis le départ) contre 4 116 USDC pour le BTC gardé (+1 547 USDC d'avance).",
+    "applied": "2026-12-16T17:11:16+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1846,8 +1874,8 @@
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 42762.85,
-    "ETHUSDC": 1315.01,
+    "XBTUSDC": 42732.44,
+    "ETHUSDC": 1313.17,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
     "LINKUSDC": 9.09784
@@ -1861,11 +1889,11 @@
   "fees_total": 118.288182,
   "realized_pnl": -931.608885,
   "seq": {
-    "order": 120,
+    "order": 121,
     "trade": 70
   },
-  "last_cycle": "2026-12-16T17:09:23+01:00",
-  "last_cycle_ts": 1797437363,
+  "last_cycle": "2026-12-16T17:11:16+01:00",
+  "last_cycle_ts": 1797437476,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1873,9 +1901,9 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797436800,
+    "ETHUSDC": 1797437100,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797436800,
+    "XBTUSDC": 1797437100,
     "XRPUSDC": 1797001200,
     "LINKUSDC": 1796151600
   },
@@ -1884,6 +1912,11 @@
     "XBTUSDC": {
       "reference_price": 42762.85,
       "reference_ts": 1797437363,
+      "last_session_id": "heartbeat-20261216-1610"
+    },
+    "ETHUSDC": {
+      "reference_price": 1313.17,
+      "reference_ts": 1797437476,
       "last_session_id": "heartbeat-20261216-1610"
     }
   },
