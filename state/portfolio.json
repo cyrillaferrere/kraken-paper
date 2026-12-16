@@ -1824,15 +1824,15 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1797375600,
-    "ETHUSDC": 1797375600,
+    "XBTUSDC": 1797379200,
+    "ETHUSDC": 1797379200,
     "SOLUSDC": 1796421600,
     "XRPUSDC": 1796997600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 44167.41,
-    "ETHUSDC": 1375.19,
+    "XBTUSDC": 44368.45,
+    "ETHUSDC": 1386.69,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
     "LINKUSDC": 9.09784
@@ -1849,8 +1849,8 @@
     "order": 118,
     "trade": 68
   },
-  "last_cycle": "2026-12-16T01:09:22+01:00",
-  "last_cycle_ts": 1797379762,
+  "last_cycle": "2026-12-16T02:01:20+01:00",
+  "last_cycle_ts": 1797382880,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -1858,23 +1858,23 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797379200,
+    "ETHUSDC": 1797382500,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797379200,
+    "XBTUSDC": 1797382500,
     "XRPUSDC": 1797001200,
     "LINKUSDC": 1796151600
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "ETHUSDC": {
-      "reference_price": 1406.19,
-      "reference_ts": 1797365368,
-      "last_session_id": "2026-12-15-20h15"
+      "reference_price": 1386.69,
+      "reference_ts": 1797382880,
+      "last_session_id": "heartbeat-20261216-0110"
     },
     "XBTUSDC": {
-      "reference_price": 45378.47,
-      "reference_ts": 1797365368,
-      "last_session_id": "2026-12-15-20h15"
+      "reference_price": 44368.45,
+      "reference_ts": 1797382880,
+      "last_session_id": "heartbeat-20261216-0110"
     }
   },
   "signaled_conflicts": []
