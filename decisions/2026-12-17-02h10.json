@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-17-02h10",
+ "timestamp": "2026-12-17T02:10:00+01:00",
+ "rationale": "Ce que je vois : petit rebond nocturne, BTC 44 630 (creux 42 481 hier 17h, creux plus haut que le plancher à 6 mois 40 778), clôtures horaires au-dessus de la MA20 horaire (43 780) mais toujours très sous la MA20 journalière (49 890) : tendance de fond baissière. ETH 1 377, SOL 54,7, XRP 0,738, tous autour de −5 % sur 7 jours, aucun nettement plus fort que BTC. Actualité : dollar au plus haut de l'année, quatrième jour de sorties des ETF bitcoin, et décisions BCE, Banque d'Angleterre et Banque du Japon plus chômage US attendues dans les 48 h : pas de nouveau trade court terme avant ces annonces. Briefing ChatGPT du 16/12 toujours absent (dernier : 15/12 à 8h39). Revue globale : position BTC moyen terme 0,0277 BTC, PRU 43 195, stop 40 300, objectifs 48 400 / 52 000, gain/risque ≈ 1,6, gardée. Achat BTC 43 000 (posé hier 21h15, à 3,6 % du cours, marge 6,3 % avec le stop hérité 40 300) gardé. Achat ETH 1 255 : en recalculant avec le glissement du stop (0,2 %) et les frais 0,22/0,38 %, son gain/risque tombe à 1,47, sous le seuil de 1,5. Ce que je fais (poche moyen terme) : je l'annule et le repose à 1 250, toujours au-dessus du plancher 3/6 mois (1 243), même stop 1 170 et mêmes objectifs 1 400 / 1 500 : gain/risque ≈ 1,6. Part investie 22 %, environ 30 % engagée avec l'achat BTC proche ; je n'ajoute pas plus avant les annonces des banques centrales. Garde-fou 7 jours non atteint. Ce que j'apprends : toujours inclure le glissement du stop dans le calcul du gain/risque dès la pose, un ordre juste au seuil passe dessous.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0121"
+  },
+  {
+   "type": "place_limit",
+   "pair": "ETHUSDC",
+   "side": "buy",
+   "quote_amount": 300,
+   "price": 1250,
+   "stop_loss": 1170,
+   "take_profits": [
+    {
+     "price": 1400,
+     "fraction": 0.5
+    },
+    {
+     "price": 1500,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": true,
+   "compartment": "medium"
+  }
+ ]
+}
