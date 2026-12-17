@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-17-17h15",
+ "timestamp": "2026-12-17T17:15:00+01:00",
+ "rationale": "Ce que je vois : BTC 45 500 (+6,3 % sur 24 h, −2,9 % sur 7 jours), repassé au-dessus de la MA20 horaire (45 008) mais toujours sous la MA20 journalière (49 930) : tendance de fond baissière, rebond depuis le creux plus haut de 42 481. ETH 1 468 (+12 % sur 24 h, +1,4 % sur 7 jours) est nettement plus fort que BTC, avec un pic de volume à 16h et un plus haut à 1 493, juste sous sa MA20 journalière (1 493) et la zone de résistance 1 490–1 540. SOL 57,1 et XRP 0,768 suivent BTC sans le dépasser. Actualité : rebond aidé par un dollar qui faiblit et le rebond de la tech, mais les ETF bitcoin perdent encore environ 778 millions et la Banque du Japon décide dans la nuit (hausse de taux possible) : aucun nouveau trade court terme avant cette annonce. Revue globale : position BTC moyen terme 0,0277 BTC, PRU 43 195, stop 40 300 sous le plancher à 6 mois (40 778), objectifs 48 400 / 52 000, gardée. Achat BTC 43 000 (posé le 16/12, 5,5 % sous le cours, marge 6,3 % avec le stop hérité 40 300) gardé. Achat ETH 1 310 non exécuté (plus bas 1 310,5) et désormais à 10,8 % du cours : revue de pertinence, il devient décoratif. Ce que je fais (poche moyen terme) : je l'annule et le recale à 1 400, sur l'ancienne zone de consolidation 1 400–1 410 (planchers du 8 au 11/12, cassée à la hausse aujourd'hui), 500 USDC pour être plus gourmand puisque ETH mène, stop 1 280 sous le creux plus haut d'hier (1 304), objectifs 1 610 (sous la résistance 1 612–1 624 d'avant la chute du 03/12) puis 1 680 : gain/risque ≈ 1,56 net de frais 0,22/0,38 % et 0,2 % de glissement. Pas de position ETH ouverte, donc pas de stop hérité. Avec cet achat à 4,6 % du cours, environ 31 % du portefeuille est investi ou engagé près du cours (22 % investi). Garde-fou 7 jours non atteint. Ce que j'apprends : quand une crypto mène le rebond, le recaler sur la zone qu'elle vient de casser (retest) a plus de chances d'être servi qu'un palier au dernier creux.",
+ "actions": [
+  {
+   "type": "cancel",
+   "order_id": "O0124"
+  },
+  {
+   "type": "place_limit",
+   "pair": "ETHUSDC",
+   "side": "buy",
+   "quote_amount": 500,
+   "price": 1400,
+   "stop_loss": 1280,
+   "take_profits": [
+    {
+     "price": 1610,
+     "fraction": 0.5
+    },
+    {
+     "price": 1680,
+     "fraction": 0.5
+    }
+   ],
+   "breakeven_after_tp1": true,
+   "compartment": "medium"
+  }
+ ]
+}
