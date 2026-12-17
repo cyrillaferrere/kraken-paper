@@ -53,33 +53,6 @@
       "tp_blocked_until": 1797434700
     },
     {
-      "id": "O0121",
-      "pair": "ETHUSDC",
-      "side": "buy",
-      "qty": 0.23809145,
-      "price": 1255.0,
-      "stop_loss": 1170.0,
-      "take_profit": null,
-      "created": "2026-12-16T17:11:16+01:00",
-      "active_from": 1797437700,
-      "parent": null,
-      "decision_id": "2026-12-16-17h15",
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 1400.0,
-          "fraction": 0.5,
-          "qty": 0.11904572
-        },
-        {
-          "price": 1500.0,
-          "fraction": 0.5,
-          "qty": 0.11904573
-        }
-      ],
-      "breakeven_after_tp1": true
-    },
-    {
       "id": "O0122",
       "pair": "XBTUSDC",
       "side": "buy",
@@ -102,6 +75,33 @@
           "price": 52000.0,
           "fraction": 0.5,
           "qty": 0.00579079
+        }
+      ],
+      "breakeven_after_tp1": true
+    },
+    {
+      "id": "O0123",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.23904382,
+      "price": 1250.0,
+      "stop_loss": 1170.0,
+      "take_profit": null,
+      "created": "2026-12-17T02:06:49+01:00",
+      "active_from": 1797469800,
+      "parent": null,
+      "decision_id": "2026-12-17-02h10",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1400.0,
+          "fraction": 0.5,
+          "qty": 0.11952191
+        },
+        {
+          "price": 1500.0,
+          "fraction": 0.5,
+          "qty": 0.11952191
         }
       ],
       "breakeven_after_tp1": true
@@ -1834,13 +1834,14 @@
     "2026-12-15-20h15",
     "2026-12-16-11h10",
     "2026-12-16-17h15",
-    "2026-12-16-21h15"
+    "2026-12-16-21h15",
+    "2026-12-17-02h10"
   ],
   "last_decision": {
-    "id": "2026-12-16-21h15",
-    "timestamp": "2026-12-16T21:15:00+01:00",
-    "rationale": "Ce que je vois : léger rebond depuis le creux de 42 481 de 17h, BTC 43 760 (−1,1 % sur 24 h, −13,3 % sur 7 jours), encore juste sous sa MA20 horaire (43 937) ; ETH 1 351 (−10,5 % sur 7 jours, un peu plus fort que BTC), SOL 53,9, XRP 0,732. Actualité : BTC bloqué sous 44 000 $, sorties continues des ETF bitcoin (environ 780 M$) et pertes 2026 au-delà de 50 % (The Block, Cointelegraph, 16/12) : peur de fond qui revient par vagues, prudence. Briefing ChatGPT du 16/12 toujours absent (dernier : 15/12 à 8h39, plus de 36 h). Revue globale : BTC moyen terme 0,0277 BTC, PRU 43 195, stop 40 300 sous le plancher à 6 mois (40 778), objectifs 48 400 / 52 000, gardé ; ETH achat 1 255 (posé à 17h15, juste au-dessus du plancher 3/6 mois 1 243, stop 1 170) gardé car toujours sur le vrai plancher, à 7 % du cours. Ce que je fais (poche moyen terme) : deuxième palier BTC de 500 USDC à 43 000, près du creux du jour, pour remonter la part investie (21 % seulement, cible environ 40 %). Il fusionnera avec la position et héritera de son stop 40 300 : marge achat/stop 6,3 %, au-dessus du minimum de 6 %. Nouveau PRU attendu ≈ 43 140 ; gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % ≈ 2,2. Pire cas combiné BTC + ETH ≈ 150 USDC (2,6 % du portefeuille). Poche court terme : aucun trade, pas de signal complet (pas de clôture au-dessus de la MA20, pas de creux plus haut net). Garde-fou 7 jours non atteint. Mini-bilan du jour : portefeuille 5 690 USDC (−13,9 % depuis le départ) contre 4 211 USDC pour le BTC gardé (−36,3 %), soit +1 479 USDC d'avance ; frais payés depuis le départ 118 USDC ; résultat réalisé moyen terme −902 USDC, court terme −29 USDC ; part investie 21 % avant ce palier, environ 30 % engagée après. Ce qui a marché : la réserve en USDC protège très bien face à la chute du BTC. Ce qui n'a pas marché : le stop ETH trop près du dernier creux (−74 USDC aujourd'hui). Ce que j'apprends : en tendance baissière forte, renforcer par petits paliers en respectant la marge de 6 % avec le stop hérité, plutôt qu'un gros achat.",
-    "applied": "2026-12-16T21:12:13+01:00"
+    "id": "2026-12-17-02h10",
+    "timestamp": "2026-12-17T02:10:00+01:00",
+    "rationale": "Ce que je vois : petit rebond nocturne, BTC 44 630 (creux 42 481 hier 17h, creux plus haut que le plancher à 6 mois 40 778), clôtures horaires au-dessus de la MA20 horaire (43 780) mais toujours très sous la MA20 journalière (49 890) : tendance de fond baissière. ETH 1 377, SOL 54,7, XRP 0,738, tous autour de −5 % sur 7 jours, aucun nettement plus fort que BTC. Actualité : dollar au plus haut de l'année, quatrième jour de sorties des ETF bitcoin, et décisions BCE, Banque d'Angleterre et Banque du Japon plus chômage US attendues dans les 48 h : pas de nouveau trade court terme avant ces annonces. Briefing ChatGPT du 16/12 toujours absent (dernier : 15/12 à 8h39). Revue globale : position BTC moyen terme 0,0277 BTC, PRU 43 195, stop 40 300, objectifs 48 400 / 52 000, gain/risque ≈ 1,6, gardée. Achat BTC 43 000 (posé hier 21h15, à 3,6 % du cours, marge 6,3 % avec le stop hérité 40 300) gardé. Achat ETH 1 255 : en recalculant avec le glissement du stop (0,2 %) et les frais 0,22/0,38 %, son gain/risque tombe à 1,47, sous le seuil de 1,5. Ce que je fais (poche moyen terme) : je l'annule et le repose à 1 250, toujours au-dessus du plancher 3/6 mois (1 243), même stop 1 170 et mêmes objectifs 1 400 / 1 500 : gain/risque ≈ 1,6. Part investie 22 %, environ 30 % engagée avec l'achat BTC proche ; je n'ajoute pas plus avant les annonces des banques centrales. Garde-fou 7 jours non atteint. Ce que j'apprends : toujours inclure le glissement du stop dans le calcul du gain/risque dès la pose, un ordre juste au seuil passe dessous.",
+    "applied": "2026-12-17T02:06:49+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1895,15 +1896,15 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1797462000,
-    "ETHUSDC": 1797462000,
+    "XBTUSDC": 1797465600,
+    "ETHUSDC": 1797465600,
     "SOLUSDC": 1796421600,
     "XRPUSDC": 1796997600,
     "LINKUSDC": 1796148000
   },
   "last_prices": {
-    "XBTUSDC": 43921.0,
-    "ETHUSDC": 1357.12,
+    "XBTUSDC": 44741.01,
+    "ETHUSDC": 1380.11,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
     "LINKUSDC": 9.09784
@@ -1917,11 +1918,11 @@
   "fees_total": 118.288182,
   "realized_pnl": -931.608885,
   "seq": {
-    "order": 122,
+    "order": 123,
     "trade": 70
   },
-  "last_cycle": "2026-12-17T01:09:22+01:00",
-  "last_cycle_ts": 1797466162,
+  "last_cycle": "2026-12-17T02:06:49+01:00",
+  "last_cycle_ts": 1797469609,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1929,9 +1930,9 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797465600,
+    "ETHUSDC": 1797469200,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797465600,
+    "XBTUSDC": 1797469200,
     "XRPUSDC": 1797001200,
     "LINKUSDC": 1796151600
   },
