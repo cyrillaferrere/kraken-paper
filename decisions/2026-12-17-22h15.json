@@ -1,0 +1,11 @@
+{
+ "id": "2026-12-17-22h15",
+ "timestamp": "2026-12-17T22:15:00+01:00",
+ "rationale": "Session 22h15, aucune modification. Ce que je vois : marché calme depuis 17h, BTC 45 970 (+4,6 % sur 24 h, −1,9 % sur 7 jours), au-dessus de sa MA20 horaire (45 480) mais très sous la MA20 journalière (49 950) : tendance de fond baissière. ETH 1 494 (+10,6 % sur 24 h, +3,1 % sur 7 jours) reste le plus fort et bute exactement sur sa MA20 journalière (1 494) et la résistance 1 490–1 540. SOL 58,0 et XRP 0,785 suivent BTC. Actualité : rebond porté par plus de 500 millions de liquidations de vendeurs (The Block), mais la Banque du Japon décide cette nuit (hausse de taux attendue) : pas de nouveau trade court terme avant. Revue globale par crypto : BTC moyen terme 0,0277 BTC, PRU 43 195, stop 40 300 (sous le plancher à 6 mois 40 778), objectifs 48 400 / 52 000, gain/risque ≈ 1,53, gardée. Achat BTC 43 000 (6,5 % sous le cours, posé hier, marge 6,3 % avec le stop hérité) gardé ; le remonter vers 43 750 ferait tomber le gain/risque de la position fusionnée vers 1,4, donc non. Achat ETH 1 400 (posé à 17h15, 6,3 % sous le cours, retest de la zone cassée) gardé. Aucune incohérence stop/achat. Mini-bilan du jour : portefeuille 5 755 USDC, −12,9 % depuis le départ contre −32,8 % pour le BTC gardé (4 436 USDC), soit +1 319 USDC d'avance ; frais payés 118,3 USDC au total (16,0 USDC sur 7 jours) ; résultat réalisé moyen terme −673,9 USDC, court terme −29,2 USDC (sur 7 jours : −191,4 et −17,0) ; aucun ordre exécuté aujourd'hui ; 22 % investi, 31 % en comptant les deux achats à environ 6 % du cours ; garde-fou 7 jours à −1,9 %, loin des −8 %. Ce qui a marché : le stop large BTC sous le vrai plancher a tenu pendant le creux de 42 481. Ce qui n'a pas marché : on rate le rebond d'ETH faute d'achat servi. Ce que j'apprends : après un rebond de +10 % sans repli, ne pas courir après le prix ; laisser les achats sur les zones de retest et accepter de rester sous les 40 % plutôt que casser la règle du gain/risque.",
+ "actions": [
+  {
+   "type": "note",
+   "text": "Mini-bilan 17/12 : 5 755 USDC, −12,9 % vs −32,8 % BTC gardé ; frais 118,3 USDC ; aucun changement d'ordre, BoJ cette nuit."
+  }
+ ]
+}
