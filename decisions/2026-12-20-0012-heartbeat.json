@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261220-0012",
+  "type": "heartbeat",
+  "timestamp": "2026-12-20T00:12:00+01:00",
+  "note": "Session 00h12 vérifiée, aucune modification. Portefeuille à 5 785,0 USDC (−12,4 % vs départ, +18,9 pts vs BTC gardé, 22,6 % investi, 35,5 % avec ordres proches, 44,1 % engagé, −1,6 % sur 7 j). Rebond maintenu (BTC 47 100 sous MA20 1j 48 570 ; ETH 1 562 et LINK 7,90 au-dessus de leur MA20 1j ; SOL 60,22 et XRP 0,793 encore sous leur MA20 1j sans volume). Revue pertinence (> 3 j) : O0122 (BTC 43 000, −8,7 %, marge 6,3 % vs stop hérité 40 300, R/R net 1,73) gardé sur le support 42 500–43 200 (à annuler si TP1 48 400 passe). O0120, O0126 (ETH 1 485, R/R 1,60) et O0127 (LINK 7,65, R/R 1,58) cohérents et pertinents. Briefing Drive toujours absent (dernier 17/12, déjà signalé à Cyril). Sauvegarde quotidienne et hebdomadaire effectuée.",
+  "actions": []
+}
