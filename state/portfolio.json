@@ -1868,13 +1868,14 @@
     "2026-12-17-22h15",
     "2026-12-18-18h10",
     "2026-12-19-04h15",
-    "2026-12-19-19h10"
+    "2026-12-19-19h10",
+    "2026-12-20-20h10"
   ],
   "last_decision": {
-    "id": "2026-12-19-19h10",
-    "timestamp": "2026-12-19T19:10:00+01:00",
-    "rationale": "Session 19h10, aucune modification d'ordre (bilan quotidien). Ce que je vois : après le rebond nocturne qui a porté BTC jusqu'à 47 441 et ETH à 1 588, le marché consolide doucement (BTC 46 740, +2,3 % sur 24 h, +6,2 % sur 3 j ; ETH 1 540 ; SOL 59,54 ; XRP 0,785 ; LINK 7,88). BTC reste sous sa MA20 journalière (49 214) : tendance de fond toujours baissière. ETH (+5,6 % sur 7 j) et LINK (+10,8 % sur 7 j) restent les plus forts au-dessus de leur MA20 journalière ; SOL et XRP restent sous la leur sans pic de volume (pas de signal court terme complet). Actualité : le rebond de 5 à 6 % sur BTC a liquidé 313 M$ de positions vendeuses BTC/ETH avec des entrées nettes sur les ETF spot, mettant fin à 14 jours de peur extrême (CoinDesk, Bitcoin.com, 19/12), mais des prises de bénéfices pré-Noël restent possibles ; aucune annonce macro majeure dans les 24 h (week-end). Briefing ChatGPT Drive absent pour le 2e jour consécutif (dernier du 17/12) : signalé à Cyril. Revue globale par crypto et pertinence : BTC moyen terme 0,02773 BTC (PRU 43 195, +8,2 %, stop 40 300 sous le plancher 40 778, objectifs 48 400 / 52 000, gain/risque net 1,57) gardée ; achat BTC O0122 à 43 000 (498 USDC, −8,0 % du cours, marge 6,3 % vs stop hérité 40 300, gain/risque net 1,73) réévalué à l'approche de ses 3 jours (21h12) et gardé car il cale le support récent 42 500–43 200 (à annuler immédiatement si TP1 48 400 passe et remonte le stop au prix d'achat). ETH moyen terme : achat O0126 à 1 485 (−3,6 %, retest MA20 1j, stop 1 290, objectifs 1 820 / 1 950, gain/risque net 1,60) gardé. LINK court terme (seul altcoin ouvert) : achat O0127 à 7,65 (−2,9 %, retest MA20 1j, stop 6,65, objectifs 9,35 / 9,68, gain/risque net 1,58) gardé. Aucune incohérence stop/achat. Mini-bilan du jour : portefeuille 5 773,1 USDC, −12,6 % depuis le départ contre −31,9 % pour le BTC gardé (4 499,1 USDC), soit +19,3 points (+1 274,1 USDC) d'avance ; frais payés 118,3 USDC au total (0 aujourd'hui) ; résultat réalisé moyen terme −902,4 USDC (+95,7 latent sur BTC), court terme −29,2 USDC ; part investie 22,5 % (35,4 % avec les deux achats proches à moins de 5 %, 44,0 % avec BTC 43 000) ; garde-fou 7 jours à −1,0 % (loin des −8 %). Ce qui a marché : la position BTC moyen terme profite pleinement du rebond (+8,2 %, à 3,6 % de TP1 48 400) et les recalages nocturnes ETH (1 485) et LINK (7,65) sont déjà venus frôler le cours (creux du jour 1 489,8 et 7,679). Ce qui n'a pas marché : aucun ordre limite n'a encore été touché aujourd'hui, ce qui maintient la part réellement investie à 22,5 %. Ce que j'apprends : placer les achats limites sur le retest de la MA20 journalière après une bougie verte évite de surpayer tout en restant à portée immédiate du marché.",
-    "applied": "2026-12-19T19:08:16+01:00"
+    "id": "2026-12-20-20h10",
+    "timestamp": "2026-12-20T20:10:00+01:00",
+    "rationale": "Session 20h10, aucune modification d'ordre (bilan quotidien). Ce que je vois : consolidation dominicale calme et à faible volume après le rebond d'hier (BTC 46 823, ETH 1 552, SOL 60,39, XRP 0,789, LINK 7,95). BTC reste sous sa MA20 journalière (47 931) : tendance de fond toujours baissière. ETH (+7,1 pts vs BTC sur 7 j) et LINK (+11,9 pts vs BTC sur 7 j) restent les plus forts au-dessus de leur MA20 journalière. SOL est juste au-dessus de sa MA20 1j (59,86) mais en surachat 4h (RSI 81) sans pic de volume et en retard sur BTC sur 14 j (−2,1 pts) ; XRP reste sous sa MA20 1j (0,790) sans volume. Actualité : séance calme sous 47 000 $ (peu de liquidations, 12 M$ longs / 16 M$ shorts) en attendant lundi 21/12 (entrée en vigueur du taux BoJ à 1,5 % et réouverture des ETF spot US, déjà notés dans le briefing Drive du 20/12 08h17) : aucun nouveau trade court terme dans les 24 h avant cet événement macro. Revue globale par crypto et pertinence : BTC moyen terme 0,02773 BTC (PRU 43 195, +8,4 %, +100,6 USDC latent, stop 40 300 sous le plancher 40 778, objectifs 48 400 / 52 000, gain/risque net 1,63) gardée ; achat BTC O0122 à 43 000 (498 USDC, −8,2 % du cours, posé le 16/12 > 3 j, marge 6,28 % vs stop hérité 40 300, gain/risque net 1,72) réévalué et gardé sur le support 42 500–43 200 (à annuler immédiatement si TP1 48 400 passe et remonte le stop au PRU). ETH moyen terme : achat O0126 à 1 485 (−4,3 %, retest MA20 1j, stop 1 290, objectifs 1 820 / 1 950, gain/risque net 1,59) gardé. LINK court terme (seul altcoin) : achat O0127 à 7,65 (−3,8 %, retest MA20 1j, stop 6,65, objectifs 9,35 / 9,68, gain/risque net 1,58) gardé. Aucune incohérence stop/achat. Mini-bilan du jour : portefeuille 5 775,4 USDC, −12,6 % depuis le départ contre −31,8 % pour le BTC gardé (4 507,1 USDC), soit +19,2 points (+1 268,3 USDC) d'avance ; frais payés 118,3 USDC au total (0 aujourd'hui) ; résultat réalisé moyen terme −902,4 USDC (+100,6 latent sur BTC), court terme −29,2 USDC ; part investie 22,5 % (35,4 % avec les achats proches ETH et LINK à moins de 5 %, 44,0 % engagé au total) ; garde-fou 7 jours à −1,8 % (loin des −8 %). Ce qui a marché : la position BTC moyen terme (+8,4 %) continue de porter le portefeuille à 3,4 % de son premier objectif (48 400) et les ordres limites ETH/LINK restent calés juste sous le cours sans courir après un dimanche peu liquide. Ce qui n'a pas marché : aucun ordre limite n'a été servi sur la journée, ce qui maintient la part réellement investie à 22,5 %. Ce que j'apprends : rester patient sur des limites placées sur support/MA20 évite d'acheter le haut d'un range dominical juste avant la réouverture macro du lundi. Sauvegarde quotidienne et hebdomadaire Drive du 20/12 déjà en place.",
+    "applied": "2026-12-20T20:10:57+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -1936,7 +1937,7 @@
     "LINKUSDC": 1797789600
   },
   "last_prices": {
-    "XBTUSDC": 46823.21,
+    "XBTUSDC": 46826.86,
     "ETHUSDC": 1552.25,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
@@ -1954,8 +1955,8 @@
     "order": 127,
     "trade": 70
   },
-  "last_cycle": "2026-12-20T20:09:40+01:00",
-  "last_cycle_ts": 1797793780,
+  "last_cycle": "2026-12-20T20:10:57+01:00",
+  "last_cycle_ts": 1797793857,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.002,
@@ -1963,28 +1964,28 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797793200,
+    "ETHUSDC": 1797793500,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797793200,
+    "XBTUSDC": 1797793500,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1797793200
+    "LINKUSDC": 1797793500
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "XBTUSDC": {
-      "reference_price": 46432.56,
-      "reference_ts": 1797775840,
-      "last_session_id": "heartbeat-20261220-1510"
+      "reference_price": 46826.86,
+      "reference_ts": 1797793857,
+      "last_session_id": "2026-12-20-20h10"
     },
     "ETHUSDC": {
-      "reference_price": 1537.34,
-      "reference_ts": 1797775840,
-      "last_session_id": "heartbeat-20261220-1510"
+      "reference_price": 1552.25,
+      "reference_ts": 1797793857,
+      "last_session_id": "2026-12-20-20h10"
     },
     "LINKUSDC": {
-      "reference_price": 7.9141,
-      "reference_ts": 1797775840,
-      "last_session_id": "heartbeat-20261220-1510"
+      "reference_price": 7.95484,
+      "reference_ts": 1797793857,
+      "last_session_id": "2026-12-20-20h10"
     }
   },
   "signaled_conflicts": []
