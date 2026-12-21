@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261221-1620",
+  "type": "heartbeat",
+  "timestamp": "2026-12-21T16:20:00+01:00",
+  "note": "Session 16h20 vérifiée, aucune modification d'ordre après l'exécution des deux achats limites ETH MT (O0126 à 1 485, 0,3354 ETH, stop 1 290, TP 1 820/1 950, G/R 1,59) et LINK CT (O0127 à 7,65, 32,55 LINK, stop 6,65, TP 9,35/9,68, G/R 1,58). Portefeuille 5 723,4 USDC (-13,4 % vs -34,4 % BTC gardé, +1 387,9 USDC d'avance, 34,9 % investi / 43,6 % engagé à moins de 5 %). BTC MT (PRU 43 195, stop 40 300, TP 48 400/52 000, G/R 1,63) et limite BTC O0122 (43 000, -4,8 %, > 3 j réévalué et gardé, marge 6,28 %, G/R 1,72) cohérents ; pas de signal complet sur SOL/XRP dans le repli du jour (BTC ~45 160, sorties ETF BTC -902 M$ sur la semaine, rebond actions IA sans entraîner la crypto). Briefing Drive du 21/12 déjà exploité à 11h05.",
+  "actions": []
+}
