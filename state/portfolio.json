@@ -54,7 +54,7 @@
       "side": "sell",
       "qty": 0.01386565,
       "price": 52000.0,
-      "stop_loss": 40300.0,
+      "stop_loss": 43445.35,
       "take_profit": null,
       "created": "2026-12-16T16:20:00+01:00",
       "active_from": 1797434700,
@@ -71,41 +71,7 @@
       "entry_price": 43194.82000483209,
       "breakeven_after_tp1": true,
       "tp_filled": 1,
-      "tp_blocked_until": 1797434700,
-      "breakeven_deferred": {
-        "since": 1797977400,
-        "pru": 43194.82000483209,
-        "order_ids": [
-          "O0122"
-        ]
-      }
-    },
-    {
-      "id": "O0122",
-      "pair": "XBTUSDC",
-      "side": "buy",
-      "qty": 0.01158158,
-      "price": 43000.0,
-      "stop_loss": 40300.0,
-      "take_profit": null,
-      "created": "2026-12-16T21:12:13+01:00",
-      "active_from": 1797452100,
-      "parent": null,
-      "decision_id": "2026-12-16-21h15",
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 48400.0,
-          "fraction": 0.5,
-          "qty": 0.00579079
-        },
-        {
-          "price": 52000.0,
-          "fraction": 0.5,
-          "qty": 0.00579079
-        }
-      ],
-      "breakeven_after_tp1": true
+      "tp_blocked_until": 1797434700
     },
     {
       "id": "O0128",
@@ -1975,13 +1941,14 @@
     "2026-12-19-19h10",
     "2026-12-20-20h10",
     "2026-12-21-21h15",
-    "2026-12-22-22h15"
+    "2026-12-22-22h15",
+    "2026-12-23-00h15"
   ],
   "last_decision": {
-    "id": "2026-12-22-22h15",
-    "timestamp": "2026-12-22T22:15:00+01:00",
-    "rationale": "Session 22h15, aucune modification d'ordre (bilan quotidien). Ce que je vois : fort rebond en soirée sur le marché crypto (BTC 47 280, +5,2 % sur 24 h dont +4 % entre 21 h et 22 h ; ETH 1 530, +3,1 % ; SOL 60,01, +3,5 % ; XRP 0,773, +2,8 % ; LINK 7,84, +1,7 %). BTC repasse au-dessus de sa MA20 journalière (46 600) pour la première fois depuis le décrochage de début décembre, mais reste loin sous sa MA50 (58 360) ; ETH (+10,9 % sur 7 j) et LINK (+13,1 % sur 7 j) conservent la meilleure force relative face à BTC (+7,0 %). Actualité : après un début de journée sous pression autour de 45 000–45 500 $ (Bloomberg souligne un T4 historique à −46 %, pire trimestre depuis 2022, avec levier encore présent), le marché rebondit ce soir dans le sillage des annonces d'achats de Strategy (1 500 BTC) et de la hausse des valeurs crypto US, à la veille de l'inflation PCE américaine demain mercredi (sources Bloomberg, Decrypt, CoinMarketCap, Stox News du 22/12). Briefing Drive ChatGPT du 22/12 non déposé (dernier : 21/12 à 08h24, soit 37,8 h > 36 h, noté sans alerter Cyril avant 48 h). Aucun nouveau trade court terme à moins de 24 h du PCE US. Revue globale par crypto et pertinence : BTC moyen terme 0,02773 BTC (PRU 43 195, +9,5 %, +113,3 USDC latent, stop 40 300 sous le plancher 40 778, TP 48 400 / 52 000, G/R net 1,63) approche à 2,4 % de TP1 ; limite BTC O0122 (43 000, 498 USDC, −9,1 %, posé le 16/12 > 3 j réévalué et gardé sur le support 42 481–43 200, marge 6,28 % vs stop hérité 40 300, G/R net 1,72) reste cohérent ce soir (point de vigilance : si TP1 48 400 s'exécute et remonte le stop au PRU 43 195, annuler immédiatement O0122 à la session suivante) ; ETH moyen terme 0,3354 ETH (PRU 1 488,3, +2,8 %, +14,0 USDC latent, stop 1 290, TP 1 820 / 1 950, G/R net 1,59) cohérent ; LINK court terme 32,55 LINK (PRU 7,667, +2,2 %, +5,5 USDC latent, stop 6,65 sous le plancher 6,70, TP 9,35 / 9,68, G/R net 1,58) cohérent. Aucun stop au-dessus d'un achat. Mini-bilan du jour : portefeuille 5 807,5 USDC (−12,1 % depuis le départ) contre 4 550,3 USDC pour le BTC gardé (−31,1 %), soit +19,0 points (+1 257,2 USDC) d'avance ; frais payés 119,9 USDC au total (0,00 aujourd'hui, palier 0,22/0,38 %) ; résultat réalisé moyen terme −902,4 USDC (+127,3 latent : +113,3 BTC, +14,0 ETH), court terme −29,2 USDC (+5,5 latent LINK) ; part investie 35,8 % (44,4 % engagé au total avec O0122) ; garde-fou 7 jours à 0,0 % (plus haut de la semaine atteint ce soir). Ce qui a marché : les trois positions (BTC, ETH, LINK) passent toutes dans le vert (+132,8 USDC latent au total) grâce aux entrées patientes sur retest MA20 hier et au rebond de ce soir (+94,0 USDC sur la journée). Ce qui n'a pas marché : aucun accroc aujourd'hui ; l'absence d'exécution sur O0122 laisse la part investie juste sous 40 % (35,8 %), ce qui reste prudent avant le PCE. Ce que j'apprends : entrer sur repli vers la MA20 sur les actifs les plus forts (ETH, LINK) plutôt que de courir après une bougie verte met les positions en gain dès le premier rebond.",
-    "applied": "2026-12-22T22:12:27+01:00"
+    "id": "2026-12-23-00h15",
+    "timestamp": "2026-12-23T00:15:00+01:00",
+    "rationale": "Réveil sur exécution T0073 (TP1 BTC moyen terme O0120 vendu à 48 400 USDC à 23h10, +70,70 USDC net). Ce que je vois : fort rebond du marché crypto en fin de soirée (BTC 48 553, +8,0 % sur 24 h avec pic à 49 526 ; ETH 1 562, +5,1 % ; SOL 61,55, +6,2 % ; XRP 0,784, +4,1 % ; LINK 7,97, +3,6 %). Actualité : la hausse s'est déclenchée après la publication par Anthropic de notes rédigées par Claude sur la défense post-quantique de Bitcoin, provoquant des liquidations de shorts en chaîne, dans le sillage d'achats annoncés par Strategy (1 500 BTC) ; l'inflation PCE américaine tombe aujourd'hui mercredi 23/12 (< 24 h) et le briefing Drive du 22/12 n'est pas encore déposé (> 36 h, dernier du 21/12). Conséquence mécanique sur O0120 : le moteur 0.2.3 a différé la remontée du stop au prix d'achat (breakeven_deferred) car l'ordre d'achat BTC O0122 (43 000, posé le 16/12, désormais à −11,4 % du cours) est toujours ouvert sous le PRU (43 195). Ce que je fais : j'annule l'ordre limite BTC moyen terme O0122 (43 000, ~498 USDC). Cela débloque immédiatement le réarmement automatique du stop d'O0120 au point mort net (~43 445 USDC) sur la moitié restante (0,01387 BTC, objectif TP2 52 000). Je ne touche ni à ETH moyen terme (O0128, PRU 1 488,3, +5,0 %, stop 1 290, TP 1 820 / 1 950, G/R 1,59) ni à LINK court terme (O0129, PRU 7,667, +3,9 %, stop 6,65, TP 9,35 / 9,68, G/R 1,58), et je n'ouvre aucun nouvel ordre (PCE US < 24 h, refus de courir après une bougie verticale de +8 %, BTC encore sous sa MA50 à 58 384). Pourquoi : protéger le gain acquis sur BTC et éviter toute incohérence entre un achat à 43 000 et un stop remonté au point mort, tout en gardant 75,1 % de réserve USDC avant le PCE. Ce que j'apprends : la règle de breakeven différé protège contre un rachat sous le stop, mais impose de nettoyer sans attendre les paliers devenus obsolètes après TP1 pour verrouiller la position restante. Poches : BTC moyen terme (O0120, moitié restante) ; ETH moyen terme (O0128) ; LINK court terme (O0129) ; réserve 75,1 % USDC.",
+    "applied": "2026-12-23T00:12:55+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -2043,11 +2010,11 @@
     "LINKUSDC": 1797976800
   },
   "last_prices": {
-    "XBTUSDC": 48552.56,
-    "ETHUSDC": 1563.95,
+    "XBTUSDC": 48326.19,
+    "ETHUSDC": 1555.72,
     "SOLUSDC": 56.33,
     "XRPUSDC": 0.76211,
-    "LINKUSDC": 7.97298
+    "LINKUSDC": 7.9503
   },
   "benchmark": {
     "pair": "XBTUSDC",
@@ -2061,8 +2028,8 @@
     "order": 129,
     "trade": 73
   },
-  "last_cycle": "2026-12-23T00:09:42+01:00",
-  "last_cycle_ts": 1797980982,
+  "last_cycle": "2026-12-23T00:12:55+01:00",
+  "last_cycle_ts": 1797981175,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2070,11 +2037,11 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1797980400,
+    "ETHUSDC": 1797980700,
     "SOLUSDC": 1796425200,
-    "XBTUSDC": 1797980400,
+    "XBTUSDC": 1797980700,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1797980400
+    "LINKUSDC": 1797980700
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
