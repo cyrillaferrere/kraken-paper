@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261222-0210",
+  "type": "heartbeat",
+  "timestamp": "2026-12-22T02:10:00+01:00",
+  "note": "Session 02h10 vérifiée, aucune modification d'ordre. Portefeuille 5 717,0 USDC (−13,5 % vs −34,7 % BTC gardé, +1 404,5 USDC d'avance ; 34,8 % investi, 43,5 % engagé à moins de 5 % ; DD 7 j −1,14 %). BTC MT (PRU 43 195, stop 40 300, TP 48 400/52 000, G/R 1,63), limite BTC O0122 (43 000, −4,0 %, > 3 j réévalué et gardé sur support 42 500–43 200, marge 6,28 %, G/R 1,72), ETH MT (PRU 1 488,3, stop 1 290, TP 1 820/1 950, G/R 1,59) et LINK CT (PRU 7,667, stop 6,65, TP 9,35/9,68, G/R 1,58) cohérents. Marché calme en début de nuit après le repli de lundi (BTC ~44 801 sous MA20 47 180, ETH ~1 479 > MA20, LINK ~7,69 > MA20) ; aucun signal complet sur SOL/XRP, PCE US mercredi. Briefing Drive du 21/12 déjà exploité (prochain attendu vers 8h). Sauvegarde du 22/12 effectuée.",
+  "actions": []
+}
