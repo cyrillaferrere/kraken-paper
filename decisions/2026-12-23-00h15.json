@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-23-00h15",
+  "timestamp": "2026-12-23T00:15:00+01:00",
+  "rationale": "Réveil sur exécution T0073 (TP1 BTC moyen terme O0120 vendu à 48 400 USDC à 23h10, +70,70 USDC net). Ce que je vois : fort rebond du marché crypto en fin de soirée (BTC 48 553, +8,0 % sur 24 h avec pic à 49 526 ; ETH 1 562, +5,1 % ; SOL 61,55, +6,2 % ; XRP 0,784, +4,1 % ; LINK 7,97, +3,6 %). Actualité : la hausse s'est déclenchée après la publication par Anthropic de notes rédigées par Claude sur la défense post-quantique de Bitcoin, provoquant des liquidations de shorts en chaîne, dans le sillage d'achats annoncés par Strategy (1 500 BTC) ; l'inflation PCE américaine tombe aujourd'hui mercredi 23/12 (< 24 h) et le briefing Drive du 22/12 n'est pas encore déposé (> 36 h, dernier du 21/12). Conséquence mécanique sur O0120 : le moteur 0.2.3 a différé la remontée du stop au prix d'achat (breakeven_deferred) car l'ordre d'achat BTC O0122 (43 000, posé le 16/12, désormais à −11,4 % du cours) est toujours ouvert sous le PRU (43 195). Ce que je fais : j'annule l'ordre limite BTC moyen terme O0122 (43 000, ~498 USDC). Cela débloque immédiatement le réarmement automatique du stop d'O0120 au point mort net (~43 445 USDC) sur la moitié restante (0,01387 BTC, objectif TP2 52 000). Je ne touche ni à ETH moyen terme (O0128, PRU 1 488,3, +5,0 %, stop 1 290, TP 1 820 / 1 950, G/R 1,59) ni à LINK court terme (O0129, PRU 7,667, +3,9 %, stop 6,65, TP 9,35 / 9,68, G/R 1,58), et je n'ouvre aucun nouvel ordre (PCE US < 24 h, refus de courir après une bougie verticale de +8 %, BTC encore sous sa MA50 à 58 384). Pourquoi : protéger le gain acquis sur BTC et éviter toute incohérence entre un achat à 43 000 et un stop remonté au point mort, tout en gardant 75,1 % de réserve USDC avant le PCE. Ce que j'apprends : la règle de breakeven différé protège contre un rachat sous le stop, mais impose de nettoyer sans attendre les paliers devenus obsolètes après TP1 pour verrouiller la position restante. Poches : BTC moyen terme (O0120, moitié restante) ; ETH moyen terme (O0128) ; LINK court terme (O0129) ; réserve 75,1 % USDC.",
+  "actions": [
+    {
+      "type": "cancel",
+      "order_id": "O0122"
+    },
+    {
+      "type": "note",
+      "text": "Réveil 23/12 00h09 : TP1 BTC O0120 exécuté à 48 400 (+70,70 USDC net). Annulation d'O0122 (achat 43 000, −11,4 %, > 6 j) pour débloquer la remontée du stop d'O0120 au point mort net (~43 445). Aucun nouvel ordre avant le PCE US d'aujourd'hui."
+    }
+  ]
+}
