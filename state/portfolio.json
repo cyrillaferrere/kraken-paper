@@ -2028,8 +2028,8 @@
     "order": 129,
     "trade": 73
   },
-  "last_cycle": "2026-12-23T03:08:28+01:00",
-  "last_cycle_ts": 1797991708,
+  "last_cycle": "2026-12-23T03:09:26+01:00",
+  "last_cycle_ts": 1797991766,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
