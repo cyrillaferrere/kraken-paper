@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-23-18h15",
+  "timestamp": "2026-12-23T18:15:00+01:00",
+  "rationale": "Session 18h15 (avec bilan quotidien). Ce que je vois : après le short squeeze de mardi soir jusqu'à 49 526 $ (déclenché par les notes d'Anthropic sur la défense post-quantique) et le TP1 BTC exécuté à 48 400 (+70,70 USDC net), le marché digère l'inflation PCE US publiée à 14h30 CET (PCE core au plus haut de 3 ans), qui a ramené BTC sous 47 000 $ (46 823 $, −2,5 % sur le jour, au-dessus de la MA20 1j à 46 337 $). ETH (1 505 $, +10,8 % sur 7 j, +4,4 pts vs BTC) et SOL (58,64 $, +8,3 % sur 7 j, +1,9 pt vs BTC) tiennent tous deux au-dessus de leur MA20 journalière (1 455 $ et 58,08 $), alors que XRP reste plus faible (+4,1 % sur 7 j, sous sa MA20). L'échéance macro du PCE est passée et il n'y a pas d'annonce macro majeure demain 24/12 (veille de Noël). Briefing Drive ChatGPT du 23/12 déjà exploité à la session de 13h10. Revue globale par crypto et pertinence : BTC moyen terme O0120 (0,01387 BTC, PRU 43 195, stop remonté au point mort net 43 445, TP2 52 000) est sans risque et cohérent — je n'y ajoute pas d'achat limite car il fusionnerait dans O0120 avec un stop à 43 445 (marge trop juste et remise en risque inutile d'une position sécurisée) ; ETH moyen terme O0128 (0,3354 ETH, PRU 1 488,3, stop 1 290, TP 1 820 / 1 950, G/R net 1,59) est cohérent ; LINK court terme O0129 (32,55 LINK, PRU 7,667, stop 6,65, TP 9,35 / 9,68, G/R net 1,58) est cohérent (seul altcoin ouvert). Ce que je fais : avec seulement 24.2 % investi après la prise de profit BTC, je remonte l'exposition vers la cible des 40 % en ajoutant deux achats limites proches (< 5 %) sur les actifs les plus forts face au BTC : 1) poche moyen terme ETH, achat limite de 600 USDC à 1 455 (−3,3 %, sur la MA20 journalière et le support du 21-22/12), stop 1 290 (identique au stop hérité d'O0128, marge 11,3 % > 6 %), objectifs 1 820 / 1 950, gain/risque net 2,04 (1,80 sur la position fusionnée) ; 2) poche court terme SOL, achat limite de 250 USDC (plafond tendance de fond baissière) à 58,00 (−1,1 %, retest MA20 1j 58,08 au-dessus du plus bas du jour 57,90), stop 51,80 sous le plancher 52,01, objectifs 69,00 / 73,50, gain/risque net 1,62 — signal complet validé (plancher 52,01–52,93, creux plus hauts successifs + rebond RSI + avalement haussier le 22/12, clôture 1j au-dessus de la MA20 à 60,37 avec pic de volume à 43,5k). Exposition portée à 38.8 % (24.2 % investi + 14,7 % en achats proches). Garde-fou 7 j à −1,0 %. Mini-bilan du 23/12 : portefeuille 5800.6 USDC (-12.2 % depuis le départ) vs 4507.0 USDC pour le BTC gardé (-31.8 %), soit +19.6 points (+1293.6 USDC) d'avance ; frais payés 121.41 USDC (+0.00 aujourd'hui, palier 0,22/0,38 %) ; résultat réalisé moyen terme -831.7 USDC (+55.8 latent), court terme -29.2 USDC (-0.7 latent) ; part investie 24.2 % (38.8 % engagé). Ce qui a marché : la prise de profit TP1 sur BTC à 48 400 (+70,70 USDC net) et le réarmement du stop au point mort ont sécurisé la hausse d'hier soir avant le repli post-PCE. Ce qui n'a pas marché : l'attente du PCE nous a laissés sous-investis (24 %) toute la journée. Ce que j'apprends : après un TP1 qui sécurise une position au point mort, renforcer plutôt sur les leaders relatifs (ETH, SOL) avec une large marge sur stop évite de remettre en danger la position déjà verrouillée.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "quote_amount": 600,
+      "price": 1455,
+      "stop_loss": 1290,
+      "take_profits": [
+        {
+          "price": 1820,
+          "fraction": 0.5
+        },
+        {
+          "price": 1950,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    },
+    {
+      "type": "place_limit",
+      "pair": "SOLUSDC",
+      "side": "buy",
+      "quote_amount": 250,
+      "price": 58,
+      "stop_loss": 51.8,
+      "take_profits": [
+        {
+          "price": 69,
+          "fraction": 0.5
+        },
+        {
+          "price": 73.5,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "short"
+    },
+    {
+      "type": "note",
+      "text": "Mini-bilan 23/12 : 5800.6 USDC (-12.2 % vs -31.8 % BTC gardé, +1293.6 USDC d'avance) ; frais 121.41 USDC (+0.00 aujourd'hui) ; résultat réalisé -831.7 MT (+55.8 latent) / -29.2 CT (-0.7 latent) ; 24.2 % investi (38.8 % engagé avec nouveaux achats limites ETH 1 455 et SOL 58,00)."
+    }
+  ]
+}
