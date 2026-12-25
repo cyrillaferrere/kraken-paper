@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261225-1510",
+  "type": "heartbeat",
+  "timestamp": "2026-12-25T15:10:00+01:00",
+  "note": "Session 15h10 CET vérifiée : aucune modification d'ordre en après-midi de Noël (faible liquidité spot, volumes à 15-47 % de la moyenne 20j ; pic bref BTC au-dessus de 50 000 $ avec ~375 M$ de liquidations puis retour vers 49 827 $, échéance options passée ; pas de nouveau briefing Drive depuis celui du 25/12 déjà lu). Revue globale cohérente (3 positions BTC/ETH/LINK dans le vert, 2 limites ETH 1 455 et SOL 58,00 < 2j et < 10 %, G/R net >= 1,5, marges stop > 10 %, 7j à +3,2 %), portefeuille 5 879,24 USDC (-11,0 % vs -27,4 % BTC gardé, +16,4 pts, 25,2 % investi / 39,6 % engagé).",
+  "actions": []
+}
