@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261225-1010",
+  "type": "heartbeat",
+  "timestamp": "2026-12-25T10:10:00+01:00",
+  "note": "Session 10h10 CET vérifiée : aucune modification d'ordre en journée de Noël (faible liquidité spot, tenue autour de 49 960 $ après l'échéance d'options 09h CET ; briefing Drive du 25/12 lu : flux ETF du 24/12 à +281,7 M$ BTC et +36,4 M$ ETH). Revue globale cohérente (3 positions BTC/ETH/LINK dans le vert, 2 limites ETH 1455 et SOL 58,00 < 3j et < 10 %, G/R >= 1,5, marges stop > 10 %), portefeuille 5885,33 USDC (+16,3 pts vs BTC gardé, 25,3 % investi / 39,7 % engagé).",
+  "actions": []
+}
