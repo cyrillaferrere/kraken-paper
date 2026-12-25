@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261225-0515",
+  "type": "heartbeat",
+  "timestamp": "2026-12-25T05:15:00+01:00",
+  "note": "Session 05h15 CET vérifiée : aucune modification d'ordre en matinée de Noël (faible liquidité, échéance options BTC du 25/12, cours quasi stables depuis 00h15), revue globale cohérente (3 positions BTC/ETH/LINK dans le vert, 2 limites ETH 1455 et SOL 58,00 < 3j et < 10 %, G/R >= 1,5, marges stop > 10 %), portefeuille 5866,54 USDC (+16,9 pts vs BTC gardé, 25,0 % investi / 39,5 % engagé).",
+  "actions": []
+}
