@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261226-1606",
+  "type": "heartbeat",
+  "timestamp": "2026-12-26T16:06:00+01:00",
+  "note": "Session 16h06 CET vérifiée : aucune modification d'ordre. Marché calme en faible liquidité de week-end post-Noël (volumes Kraken 32-71 % de la moyenne 20j, Fear & Greed 15, suites du bug dépôts Coinbase ~80-86 M$ corrigé sans impact fonds clients ; briefing Drive du 26/12 déjà lu à 11h05). Cours Kraken : BTC 49 281 $, ETH 1 576 $, SOL 60,02 $, XRP 0,804 $, LINK 7,84 $. Revue globale cohérente (3 positions BTC/ETH/LINK dans le vert, 2 limites ETH 1 455 et SOL 58,00 à 69,9h < 3j et < 10 %, G/R net >= 1,5, marges stop > 10 %, garde-fou 7j à +1,5 %), portefeuille 5 864,81 USDC (-11,2 % vs -28,2 % BTC gardé, +17,0 pts, 25,0 % investi / 39,5 % engagé).",
+  "actions": []
+}
