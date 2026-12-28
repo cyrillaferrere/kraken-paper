@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-28-13h15",
+  "timestamp": "2026-12-28T13:15:00+01:00",
+  "rationale": "Session 13h15. Ce que je vois : la baisse s'accentue (BTC 48 160 $, −3,2 % sur 24 h, plus bas 47 670 ; ETH 1 532, −3,8 % ; SOL 58,55, −3,1 % avec un plus bas à 58,02 ; LINK 7,48, −5,3 % ; XRP 0,766, −4,9 %), tous sous leur MA20 horaire, en volume faible. Actualité : Bloomberg rapporte que BTC repasse sous 50 000 $ après une frappe américaine sur Cuba, en plus des restrictions américaines sur les puces vers la Chine ; Fear & Greed à 13 ; le briefing Drive du 28/12 note que la reprise de volume accompagne une baisse et que l'hypothèse d'accumulation perd du crédit ; minutes de la Fed mercredi 30/12 (> 24 h). Revue globale par crypto : BTC moyen terme O0120 (PRU 43 195, stop point mort 43 445, TP2 52 000) sans risque, aucun achat BTC en attente ; ETH moyen terme O0128 (PRU 1 488, stop 1 290, TP 1 820 / 1 950) et achat O0130 à 1 455 (posé le 23/12, −5,0 % du cours, au-dessus du plancher 7 j 1 445,85, hérite du stop 1 290 soit 11,3 % de marge) : conservé, toujours pertinent sur le plancher de la semaine ; LINK court terme O0129 (PRU 7,667, 7,48, stop 6,65 sous le plancher) : inchangé, on ne resserre pas un stop en pleine baisse. SOL court terme O0131 à 58,00 (posé le 23/12, > 3 jours) : le signal du 23/12 (retest de la MA20 journalière) est périmé, le cours casse sous cette MA20 et frôle la limite dans un marché qui chute sur une actualité géopolitique. Ce que je fais : j'annule O0131 et je le recale à 56,60, juste au-dessus du plancher 7 j (56,45), même taille 250 USDC, même stop 51,80 (sous le plancher 30 j 52,01, marge 8,5 % > 6 %), mêmes objectifs 69,00 / 73,50 ; gain/risque net de frais et glissement passe d'environ 1,6 à 2,3. Pourquoi : ne pas acheter un couteau qui tombe au milieu du vide, mais seulement sur le test d'un vrai plancher. Ce que j'apprends : un signal court terme validé se périme en quelques jours ; quand le marché repart à la baisse sur une peur nouvelle, recaler la limite sur le plancher suivant améliore à la fois la sécurité et le gain/risque. Exposition : 24,5 % investi, environ 39 % engagé avec les achats à moins de 5 %. Poches : BTC moyen terme (O0120), ETH moyen terme (O0128, O0130), LINK et SOL court terme (O0129, nouvel achat SOL), réserve USDC.",
+  "actions": [
+    {
+      "type": "cancel",
+      "order_id": "O0131"
+    },
+    {
+      "type": "place_limit",
+      "pair": "SOLUSDC",
+      "side": "buy",
+      "quote_amount": 250,
+      "price": 56.6,
+      "stop_loss": 51.8,
+      "take_profits": [
+        {
+          "price": 69,
+          "fraction": 0.5
+        },
+        {
+          "price": 73.5,
+          "fraction": 0.5
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "short"
+    },
+    {
+      "type": "note",
+      "text": "Session 28/12 13h15 : achat SOL court terme recalé de 58,00 à 56,60 (plancher 7 j 56,45, stop 51,80, TP 69,00 / 73,50, G/R ~2,3) dans un marché en repli sur la frappe US sur Cuba ; ETH 1 455, BTC, ETH et LINK inchangés."
+    }
+  ]
+}
