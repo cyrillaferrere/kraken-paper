@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-28-18h05",
+  "timestamp": "2026-12-28T18:05:00+01:00",
+  "rationale": "Session 18h05 (bilan quotidien). Ce que je vois : le marché se stabilise depuis 13h sans rebond confirmé (BTC 48 560 $, -3,2 % sur 24 h, plus bas 47 670 ; ETH 1 545 ; SOL 59,13 ; XRP 0,761 ; LINK 7,47, au plus bas sur 7 jours), cours collés à la MA20 horaire, volume faible. Actualité inchangée : BTC sous 50 000 $ après la frappe américaine sur Cuba et les restrictions sur les puces vers la Chine (Bloomberg) ; minutes de la Fed mercredi 30/12. Revue globale par crypto : BTC moyen terme O0120 (PRU 43 195, stop au point mort 43 445, TP2 52 000) sans risque et aucun achat BTC en attente ; ETH moyen terme O0128 (stop 1 290, TP 1 820 / 1 950) et achat O0130 à 1 455 (posé le 23/12, -5,8 % du cours, juste au-dessus du plancher 7 j 1 445,85, hérite du stop 1 290 soit 11,3 % de marge, G/R ~2) : conservé, c'est toujours le plancher de la semaine ; SOL court terme O0132 à 56,60 (posé à 13h, plancher 7 j 56,45, stop 51,80, G/R ~2,3) : conservé ; LINK court terme O0129 (PRU 7,667, stop 6,65 sous le plancher 30 j, TP 9,35 / 9,68, G/R ~1,6) : inchangé, on ne resserre pas un stop en pleine baisse. Ce que je fais : rien. Pourquoi : j'ai étudié un palier BTC moyen terme vers 46 700 (zone de soutien du 23/12) pour me rapprocher de 40 % engagés, mais il hériterait de la sortie de la position (TP 52 000, stop 43 445) et le gain/risque net de frais et glissement tomberait vers 1,4, sous le seuil de 1,5 ; plus bas, la marge avec le stop hérité passe sous 6 %. Ce que j'apprends : le stop au point mort de la position BTC bloque tout renfort BTC proche ; un moteur où chaque achat garde son propre stop lèverait ce verrou.",
+  "actions": [
+    {
+      "type": "note",
+      "text": "Mini-bilan 28/12 : 5828.2 USDC (-11.8 % vs -29.4 % BTC gardé, +1166.1 USDC d'avance) ; frais 121.41 USDC (+0.00 aujourd'hui) ; résultat réalisé -831.7 MT (+93.3 latent) / -29.2 CT (-6.3 latent) ; 24.5 % investi (28.8 % engagé à moins de 5 %, 39 % avec l'achat ETH 1 455). Aucune modification ; achats ETH 1 455 et SOL 56,60 conservés."
+    }
+  ]
+}
