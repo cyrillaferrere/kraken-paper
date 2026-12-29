@@ -186,6 +186,28 @@
         }
       ],
       "breakeven_after_tp1": true
+    },
+    {
+      "id": "O0133",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "qty": 0.01290733,
+      "price": 46300.0,
+      "stop_loss": 43445.0,
+      "take_profit": null,
+      "created": "2026-12-29T09:08:13+01:00",
+      "active_from": 1798531800,
+      "parent": null,
+      "decision_id": "2026-12-29-09h10",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 52000.0,
+          "fraction": 1.0,
+          "qty": 0.01290733
+        }
+      ],
+      "breakeven_after_tp1": true
     }
   ],
   "closed_trades": [
@@ -2003,13 +2025,14 @@
     "2026-12-26-21h05",
     "2026-12-27-22h05",
     "2026-12-28-13h15",
-    "2026-12-28-18h05"
+    "2026-12-28-18h05",
+    "2026-12-29-09h10"
   ],
   "last_decision": {
-    "id": "2026-12-28-18h05",
-    "timestamp": "2026-12-28T18:05:00+01:00",
-    "rationale": "Session 18h05 (bilan quotidien). Ce que je vois : le marché se stabilise depuis 13h sans rebond confirmé (BTC 48 560 $, -3,2 % sur 24 h, plus bas 47 670 ; ETH 1 545 ; SOL 59,13 ; XRP 0,761 ; LINK 7,47, au plus bas sur 7 jours), cours collés à la MA20 horaire, volume faible. Actualité inchangée : BTC sous 50 000 $ après la frappe américaine sur Cuba et les restrictions sur les puces vers la Chine (Bloomberg) ; minutes de la Fed mercredi 30/12. Revue globale par crypto : BTC moyen terme O0120 (PRU 43 195, stop au point mort 43 445, TP2 52 000) sans risque et aucun achat BTC en attente ; ETH moyen terme O0128 (stop 1 290, TP 1 820 / 1 950) et achat O0130 à 1 455 (posé le 23/12, -5,8 % du cours, juste au-dessus du plancher 7 j 1 445,85, hérite du stop 1 290 soit 11,3 % de marge, G/R ~2) : conservé, c'est toujours le plancher de la semaine ; SOL court terme O0132 à 56,60 (posé à 13h, plancher 7 j 56,45, stop 51,80, G/R ~2,3) : conservé ; LINK court terme O0129 (PRU 7,667, stop 6,65 sous le plancher 30 j, TP 9,35 / 9,68, G/R ~1,6) : inchangé, on ne resserre pas un stop en pleine baisse. Ce que je fais : rien. Pourquoi : j'ai étudié un palier BTC moyen terme vers 46 700 (zone de soutien du 23/12) pour me rapprocher de 40 % engagés, mais il hériterait de la sortie de la position (TP 52 000, stop 43 445) et le gain/risque net de frais et glissement tomberait vers 1,4, sous le seuil de 1,5 ; plus bas, la marge avec le stop hérité passe sous 6 %. Ce que j'apprends : le stop au point mort de la position BTC bloque tout renfort BTC proche ; un moteur où chaque achat garde son propre stop lèverait ce verrou.",
-    "applied": "2026-12-28T18:08:04+01:00"
+    "id": "2026-12-29-09h10",
+    "timestamp": "2026-12-29T09:10:00+01:00",
+    "rationale": "Session 09h10. Ce que je vois : marché calme et légèrement repris (BTC 48 425 $, +0,5 % sur 24 h, au-dessus de sa MA20 journalière 47 200, creux plus haut 47 670 le 28/12 contre 46 090 sur 7 jours ; ETH 1 552, +1,2 % ; SOL 59,55 ; XRP 0,759 en retrait ; LINK 7,58), volumes de fin d'année faibles. Actualité : toujours la frappe américaine sur Cuba en toile de fond (CoinStats 29/12), minutes de la Fed mercredi 30/12 ; briefing ChatGPT du jour pas encore déposé (dernier 28/12, déjà exploité). Revue globale par crypto : BTC moyen terme O0120 (PRU 43 195, stop au point mort 43 445, TP2 52 000) ; ETH moyen terme O0128 (stop 1 290, TP 1 820 / 1 950, G/R ~1,7) et achat O0130 à 1 455 (posé le 23/12, -6,2 % du cours, sous le plancher 7 j 1 483, hérite du stop 1 290 soit 11 % de marge, G/R ~2,2) : conservé, zone de soutien de la semaine ; SOL court terme O0132 à 56,60 (stop 51,80, G/R ~2,3, -5 % du cours) : conservé ; LINK court terme O0129 (stop 6,65, TP 9,35 / 9,68, G/R ~1,6) : inchangé. Ce que je fais : un palier BTC moyen terme de 600 USDC à 46 300, juste au-dessus du plancher 7 j 46 090 (-4,4 % du cours). Il fusionnera avec la position BTC et héritera de son stop 43 445 : marge 6,2 %, au-dessus du minimum de 6 % ; gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % vers 52 000 : environ 1,7. La session de 18h05 avait testé 46 700 (G/R 1,4) ; un peu plus bas, la fenêtre 46 220-46 400 respecte les deux règles. Pourquoi : on était à 25 % investis et 29 % engagés près du cours, loin de la cible de 40 % ; ce palier porte l'engagement proche vers 39 %. Ce que j'apprends : le verrou du stop hérité laisse une fenêtre étroite mais exploitable juste au-dessus du plancher hebdomadaire ; si l'ordre se remplit, la position BTC perd sa protection au point mort (PRU fusionné ~44 800, stop 43 445), risque assumé et chiffré.",
+    "applied": "2026-12-29T09:08:13+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -2064,18 +2087,18 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1798524000,
-    "ETHUSDC": 1798524000,
-    "SOLUSDC": 1798524000,
+    "XBTUSDC": 1798527600,
+    "ETHUSDC": 1798527600,
+    "SOLUSDC": 1798527600,
     "XRPUSDC": 1796997600,
-    "LINKUSDC": 1798524000
+    "LINKUSDC": 1798527600
   },
   "last_prices": {
-    "XBTUSDC": 48829.14,
-    "ETHUSDC": 1568.52,
-    "SOLUSDC": 59.93,
+    "XBTUSDC": 48300.26,
+    "ETHUSDC": 1545.92,
+    "SOLUSDC": 59.38,
     "XRPUSDC": 0.76211,
-    "LINKUSDC": 7.65979
+    "LINKUSDC": 7.55159
   },
   "benchmark": {
     "pair": "XBTUSDC",
@@ -2086,11 +2109,11 @@
   "fees_total": 121.408023,
   "realized_pnl": -860.912095,
   "seq": {
-    "order": 132,
+    "order": 133,
     "trade": 73
   },
-  "last_cycle": "2026-12-29T08:14:58+01:00",
-  "last_cycle_ts": 1798528498,
+  "last_cycle": "2026-12-29T09:08:13+01:00",
+  "last_cycle_ts": 1798531693,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2098,11 +2121,11 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1798527900,
-    "SOLUSDC": 1798527900,
-    "XBTUSDC": 1798527900,
+    "ETHUSDC": 1798531200,
+    "SOLUSDC": 1798531200,
+    "XBTUSDC": 1798531200,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1798527900
+    "LINKUSDC": 1798531200
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
