@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-29-09h10",
+  "timestamp": "2026-12-29T09:10:00+01:00",
+  "rationale": "Session 09h10. Ce que je vois : marché calme et légèrement repris (BTC 48 425 $, +0,5 % sur 24 h, au-dessus de sa MA20 journalière 47 200, creux plus haut 47 670 le 28/12 contre 46 090 sur 7 jours ; ETH 1 552, +1,2 % ; SOL 59,55 ; XRP 0,759 en retrait ; LINK 7,58), volumes de fin d'année faibles. Actualité : toujours la frappe américaine sur Cuba en toile de fond (CoinStats 29/12), minutes de la Fed mercredi 30/12 ; briefing ChatGPT du jour pas encore déposé (dernier 28/12, déjà exploité). Revue globale par crypto : BTC moyen terme O0120 (PRU 43 195, stop au point mort 43 445, TP2 52 000) ; ETH moyen terme O0128 (stop 1 290, TP 1 820 / 1 950, G/R ~1,7) et achat O0130 à 1 455 (posé le 23/12, -6,2 % du cours, sous le plancher 7 j 1 483, hérite du stop 1 290 soit 11 % de marge, G/R ~2,2) : conservé, zone de soutien de la semaine ; SOL court terme O0132 à 56,60 (stop 51,80, G/R ~2,3, -5 % du cours) : conservé ; LINK court terme O0129 (stop 6,65, TP 9,35 / 9,68, G/R ~1,6) : inchangé. Ce que je fais : un palier BTC moyen terme de 600 USDC à 46 300, juste au-dessus du plancher 7 j 46 090 (-4,4 % du cours). Il fusionnera avec la position BTC et héritera de son stop 43 445 : marge 6,2 %, au-dessus du minimum de 6 % ; gain/risque net de frais (0,22/0,38 %) et glissement 0,2 % vers 52 000 : environ 1,7. La session de 18h05 avait testé 46 700 (G/R 1,4) ; un peu plus bas, la fenêtre 46 220-46 400 respecte les deux règles. Pourquoi : on était à 25 % investis et 29 % engagés près du cours, loin de la cible de 40 % ; ce palier porte l'engagement proche vers 39 %. Ce que j'apprends : le verrou du stop hérité laisse une fenêtre étroite mais exploitable juste au-dessus du plancher hebdomadaire ; si l'ordre se remplit, la position BTC perd sa protection au point mort (PRU fusionné ~44 800, stop 43 445), risque assumé et chiffré.",
+  "actions": [
+    {
+      "type": "place_limit",
+      "pair": "XBTUSDC",
+      "side": "buy",
+      "quote_amount": 600,
+      "price": 46300,
+      "stop_loss": 43445,
+      "take_profits": [
+        {
+          "price": 52000,
+          "fraction": 1
+        }
+      ],
+      "breakeven_after_tp1": true,
+      "compartment": "medium"
+    },
+    {
+      "type": "note",
+      "text": "Session 29/12 09h10 : palier BTC moyen terme 600 USDC à 46 300 (plancher 7 j 46 090, hérite du stop 43 445 soit 6,2 % de marge, objectif 52 000, G/R ~1,7) pour viser ~39 % engagés ; ETH 1 455, SOL 56,60, positions BTC/ETH/LINK inchangées."
+    }
+  ]
+}
