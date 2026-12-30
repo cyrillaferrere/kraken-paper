@@ -2028,13 +2028,14 @@
     "2026-12-28-18h05",
     "2026-12-29-09h10",
     "2026-12-29-19h15",
-    "2026-12-30-05h10"
+    "2026-12-30-05h10",
+    "2026-12-30-20h05"
   ],
   "last_decision": {
-    "id": "2026-12-30-05h10",
-    "timestamp": "2026-12-30T05:08:43+01:00",
-    "rationale": "Session 05h10. Ce que je vois : repli modéré sur 24 h, sans rebond confirmé. BTC 47 706 (-3,0 % sur 24 h, +1,1 % sur 7 j), encore au-dessus de sa MA20 journalière 47 119 mais sous ses moyennes 1 h et 4 h ; support 46 872-46 090, plancher 3 et 6 mois 40 778, résistance 48 400 puis 50 673. ETH 1 534 : support 1 520 puis 1 483 et 1 446 ; SOL 58,88 : support 58,02 puis 56,45 ; XRP 0,746 et LINK 7,41 (cours acheteur ~7,33) plus faibles, sous leur MA20 journalière. Sur 7 j, aucune alt ne fait mieux que BTC. Tous les cours sont sous leur MA50 journalière ; volumes faibles. Actualité : transferts de BTC par des portefeuilles liés à Mt. Gox et pause des achats de Strategy (CoinMarketCap 29/12), malgré des entrées continues dans les ETF ; minutes de la Fed aujourd'hui à 20h, donc aucun nouveau trade court terme. Briefing ChatGPT : dernier disponible celui du 28/12 (plus de 36 h, déjà exploité), celui du 29/12 manque, celui du 30/12 est attendu vers 8h. Revue globale par crypto, toutes poches : BTC moyen terme O0120, reste après TP1, stop 43 445 au point mort, objectif 52 000 ; achat moyen terme O0133 à 46 300 (-2,9 %), entre les supports 46 872 et 46 090, stop hérité 43 445 soit 6,2 % de marge, G/R net ~1,7 : conservé. ETH moyen terme O0128 (PRU 1 488), stop 1 290 sous le plus bas du 17/12 (1 354), objectifs 1 820 / 1 950, G/R net ~1,54 : conservé. Achat ETH moyen terme O0130 à 1 455, posé le 23/12 (plus de 3 jours), à -5,2 % : réévalué et conservé, il est dans la zone 1 446-1 483 des 21-23/12, stop hérité 1 290 soit 11,3 % de marge, G/R net ~2,0 ; le remonter ajouterait un risque corrélé pendant un repli et avant la Fed. SOL court terme O0132 à 56,60 (-3,9 %), sur le support des 21-22/12, stop 51,80 sous le plancher 30 j 52,01 (8,5 % de marge), objectifs 69 / 73,50, G/R net ~2,3 : ordre existant conservé. LINK court terme O0129, stop 6,65 sous le plancher 30 j 6,70, objectif 9,35 / 9,68 à plus de 10 % du cours : conservé sans resserrer le stop en baisse, G/R depuis le PRU ~1,52, tout juste au-dessus de 1,5, à surveiller. Aucun stop au-dessus d'un achat en attente, aucun couple vente puis rachat. Garde-fou 7 jours : portefeuille +0,1 % sur 7 j, -1,4 % depuis le plus haut de la semaine. Le filet BTC prévu après un stop ne s'applique pas, la position BTC est toujours ouverte. Ce que je fais : aucune modification des ordres ; 24,4 % investi, 38,9 % engagé avec les achats à moins de 5 % (49,2 % avec ETH 1 455). Pourquoi : l'engagement proche est déjà aligné sur la cible de 40 % et le marché recule sans confirmation. Ce que j'apprends : avant une annonce, conserver des limites posées sur les supports évite de courir après le prix ; les positions ETH et LINK sont très proches du minimum de gain/risque et restent à contrôler.",
-    "applied": "2026-12-30T05:09:11+01:00"
+    "id": "2026-12-30-20h05",
+    "timestamp": "2026-12-30T20:05:00+01:00",
+    "rationale": "Session 20h05 (bilan quotidien). Ce que je vois : marché stable et calme de fin d'année, en attente des minutes de la Fed publiées à 20h. BTC 48 258 (+0,9 % sur 24 h, +2,7 % sur 7 j), au-dessus de sa MA20 journalière 47 078 ; support 46 872 puis 46 090, résistance 49 200 puis 50 673. ETH 1 562 (+2,1 % sur 24 h, +2,5 % sur 7 j, MA20 1 499, support 1 520). SOL 58,61 (-1,0 % sur 7 j, au niveau de sa MA20 58,36, plancher 7 j 58,02). XRP 0,742 (-4,3 % sur 7 j, sous sa MA20, au plus bas de la semaine) et LINK 7,37 (-4,4 % sur 7 j, plus bas de la semaine). Force relative 7 j : BTC +2,7 %, ETH +2,5 %, SOL -1,0 %, XRP -4,3 %, LINK -4,4 % : aucune alt plus forte que BTC, aucun signal court terme complet. Actualité : peur extrême (indice 10), léger rebond de BTC avant les minutes de la Fed ; pas de nouveau trade court terme autour de cette publication. Briefings ChatGPT des 29 et 30/12 toujours absents (dernier 28/12, déjà exploité, déjà signalé). Revue globale par crypto, toutes poches : BTC moyen terme O0120 (PRU 43 195, stop au point mort 43 445, reste vers 52 000) et achat O0133 à 46 300 (-4,1 % du cours, posé le 29/12, hérite du stop 43 445 soit 6,2 % de marge, G/R ~1,7) : conservés. ETH moyen terme O0128 (PRU 1 488, stop 1 290, TP 1 820 / 1 950, G/R ~1,6) ; achat O0130 à 1 455 posé le 23/12 (plus de 3 jours, -6,8 % du cours) réévalué et conservé : il vise la zone 1 446-1 483 des 21-23/12 ; le remonter vers 1 525 ferait tomber le gain/risque vers 1,3 avec le stop hérité 1 290, sous le seuil de 1,5. SOL court terme O0132 à 56,60 (-3,4 %, posé le 28/12, support des 21-22/12, stop 51,80 sous le plancher 30 j 52,01, marge 8,5 %, TP 69 / 73,50, G/R ~2,3) : conservé. LINK court terme O0129 (PRU 7,667, stop 6,65 sous le plancher 30 j 6,70, TP 9,35 / 9,68, G/R depuis le PRU ~1,52) : conservé sans resserrer le stop en baisse, LINK reste plus faible que BTC. Aucun stop au-dessus d'un achat en attente, aucun couple vente puis rachat. Garde-fou 7 jours : -1,2 % depuis le plus haut de la semaine (5 898). Le filet BTC prévu après un stop ne s'applique pas. Ce que je fais : aucune modification. Pourquoi : la cible d'environ 40 % engagé est atteinte (24,6 % investi, 39 % avec les achats BTC et SOL à moins de 5 %) et aucun signal nouveau ne justifie d'ajouter du risque corrélé avant la Fed. Ce que j'apprends : en marché sans direction et peu liquide, garder des achats sur les supports plutôt que courir après le prix évite des frais inutiles.",
+    "applied": "2026-12-30T20:06:53+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -2089,18 +2090,18 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1798650000,
-    "ETHUSDC": 1798650000,
-    "SOLUSDC": 1798650000,
+    "XBTUSDC": 1798653600,
+    "ETHUSDC": 1798653600,
+    "SOLUSDC": 1798653600,
     "XRPUSDC": 1796997600,
-    "LINKUSDC": 1798650000
+    "LINKUSDC": 1798653600
   },
   "last_prices": {
-    "XBTUSDC": 48182.8,
-    "ETHUSDC": 1549.96,
-    "SOLUSDC": 58.47,
+    "XBTUSDC": 48279.67,
+    "ETHUSDC": 1558.04,
+    "SOLUSDC": 58.64,
     "XRPUSDC": 0.76211,
-    "LINKUSDC": 7.3454
+    "LINKUSDC": 7.36753
   },
   "benchmark": {
     "pair": "XBTUSDC",
@@ -2114,8 +2115,8 @@
     "order": 133,
     "trade": 73
   },
-  "last_cycle": "2026-12-30T19:15:32+01:00",
-  "last_cycle_ts": 1798654532,
+  "last_cycle": "2026-12-30T20:06:53+01:00",
+  "last_cycle_ts": 1798657613,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2123,33 +2124,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1798654200,
-    "SOLUSDC": 1798654200,
-    "XBTUSDC": 1798654200,
+    "ETHUSDC": 1798657200,
+    "SOLUSDC": 1798657200,
+    "XBTUSDC": 1798657200,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1798654200
+    "LINKUSDC": 1798657200
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "XBTUSDC": {
-      "reference_price": 48770.38,
-      "reference_ts": 1798639567,
-      "last_session_id": "heartbeat-20261230-1505"
+      "reference_price": 48279.67,
+      "reference_ts": 1798657613,
+      "last_session_id": "2026-12-30-20h05"
     },
     "ETHUSDC": {
-      "reference_price": 1579.42,
-      "reference_ts": 1798639567,
-      "last_session_id": "heartbeat-20261230-1505"
+      "reference_price": 1558.04,
+      "reference_ts": 1798657613,
+      "last_session_id": "2026-12-30-20h05"
     },
     "LINKUSDC": {
-      "reference_price": 7.50096,
-      "reference_ts": 1798639567,
-      "last_session_id": "heartbeat-20261230-1505"
+      "reference_price": 7.36753,
+      "reference_ts": 1798657613,
+      "last_session_id": "2026-12-30-20h05"
     },
     "SOLUSDC": {
-      "reference_price": 60.36,
-      "reference_ts": 1798639567,
-      "last_session_id": "heartbeat-20261230-1505"
+      "reference_price": 58.64,
+      "reference_ts": 1798657613,
+      "last_session_id": "2026-12-30-20h05"
     }
   },
   "signaled_conflicts": []
