@@ -2123,18 +2123,18 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1798743600,
-    "ETHUSDC": 1798743600,
-    "SOLUSDC": 1798743600,
+    "XBTUSDC": 1798747200,
+    "ETHUSDC": 1798747200,
+    "SOLUSDC": 1798747200,
     "XRPUSDC": 1796997600,
-    "LINKUSDC": 1798743600
+    "LINKUSDC": 1798747200
   },
   "last_prices": {
-    "XBTUSDC": 49188.97,
-    "ETHUSDC": 1587.07,
-    "SOLUSDC": 59.33,
+    "XBTUSDC": 49188.39,
+    "ETHUSDC": 1586.48,
+    "SOLUSDC": 59.56,
     "XRPUSDC": 0.76211,
-    "LINKUSDC": 7.385
+    "LINKUSDC": 7.37313
   },
   "benchmark": {
     "pair": "XBTUSDC",
@@ -2148,8 +2148,8 @@
     "order": 137,
     "trade": 73
   },
-  "last_cycle": "2026-12-31T21:13:23+01:00",
-  "last_cycle_ts": 1798748003,
+  "last_cycle": "2026-12-31T22:09:24+01:00",
+  "last_cycle_ts": 1798751364,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2157,33 +2157,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1798747500,
-    "SOLUSDC": 1798747500,
-    "XBTUSDC": 1798747500,
+    "ETHUSDC": 1798750800,
+    "SOLUSDC": 1798750800,
+    "XBTUSDC": 1798750800,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1798747500
+    "LINKUSDC": 1798750800
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "XBTUSDC": {
-      "reference_price": 50395.32,
-      "reference_ts": 1798730135,
-      "last_session_id": "2026-12-31-16h15"
+      "reference_price": 49188.39,
+      "reference_ts": 1798751364,
+      "last_session_id": "2026-12-31-21h15"
     },
     "ETHUSDC": {
-      "reference_price": 1625.77,
-      "reference_ts": 1798730135,
-      "last_session_id": "2026-12-31-16h15"
+      "reference_price": 1586.48,
+      "reference_ts": 1798751364,
+      "last_session_id": "2026-12-31-21h15"
     },
     "LINKUSDC": {
-      "reference_price": 7.63357,
-      "reference_ts": 1798730135,
-      "last_session_id": "2026-12-31-16h15"
+      "reference_price": 7.37313,
+      "reference_ts": 1798751364,
+      "last_session_id": "2026-12-31-21h15"
     },
     "SOLUSDC": {
-      "reference_price": 60.75,
-      "reference_ts": 1798730135,
-      "last_session_id": "2026-12-31-16h15"
+      "reference_price": 59.56,
+      "reference_ts": 1798751364,
+      "last_session_id": "2026-12-31-21h15"
     }
   },
   "signaled_conflicts": []
