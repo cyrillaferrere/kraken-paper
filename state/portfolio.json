@@ -101,7 +101,27 @@
       "entry_price": 1488.2670014125165,
       "breakeven_after_tp1": true,
       "tp_filled": 0,
-      "tp_blocked_until": 1797851400
+      "tp_blocked_until": 1797851400,
+      "pending_exits": {
+        "active_from": 1798694100,
+        "action": {
+          "take_profits": [
+            {
+              "price": 1820.0,
+              "fraction": 0.5
+            },
+            {
+              "price": 1950.0,
+              "fraction": 0.5
+            }
+          ]
+        },
+        "stop_loss": 1430.0,
+        "breakeven_after_tp1": true,
+        "entry_price": 1488.2670014125165,
+        "parent": "2026-12-31-06h10",
+        "compartment": "medium"
+      }
     },
     {
       "id": "O0129",
@@ -132,33 +152,6 @@
       "breakeven_after_tp1": true,
       "tp_filled": 0,
       "tp_blocked_until": 1797864300
-    },
-    {
-      "id": "O0130",
-      "pair": "ETHUSDC",
-      "side": "buy",
-      "qty": 0.41072822,
-      "price": 1455.0,
-      "stop_loss": 1290.0,
-      "take_profit": null,
-      "created": "2026-12-23T18:12:35+01:00",
-      "active_from": 1798046100,
-      "parent": null,
-      "decision_id": "2026-12-23-18h15",
-      "compartment": "medium",
-      "take_profits": [
-        {
-          "price": 1820.0,
-          "fraction": 0.5,
-          "qty": 0.20536411
-        },
-        {
-          "price": 1950.0,
-          "fraction": 0.5,
-          "qty": 0.20536411
-        }
-      ],
-      "breakeven_after_tp1": true
     },
     {
       "id": "O0132",
@@ -205,6 +198,33 @@
           "price": 52000.0,
           "fraction": 1.0,
           "qty": 0.01290733
+        }
+      ],
+      "breakeven_after_tp1": true
+    },
+    {
+      "id": "O0134",
+      "pair": "ETHUSDC",
+      "side": "buy",
+      "qty": 0.31821595,
+      "price": 1565.0,
+      "stop_loss": 1430.0,
+      "take_profit": null,
+      "created": "2026-12-31T06:10:24+01:00",
+      "active_from": 1798694100,
+      "parent": null,
+      "decision_id": "2026-12-31-06h10",
+      "compartment": "medium",
+      "take_profits": [
+        {
+          "price": 1820.0,
+          "fraction": 0.5,
+          "qty": 0.15910797
+        },
+        {
+          "price": 1950.0,
+          "fraction": 0.5,
+          "qty": 0.15910798
         }
       ],
       "breakeven_after_tp1": true
@@ -2029,13 +2049,14 @@
     "2026-12-29-09h10",
     "2026-12-29-19h15",
     "2026-12-30-05h10",
-    "2026-12-30-20h05"
+    "2026-12-30-20h05",
+    "2026-12-31-06h10"
   ],
   "last_decision": {
-    "id": "2026-12-30-20h05",
-    "timestamp": "2026-12-30T20:05:00+01:00",
-    "rationale": "Session 20h05 (bilan quotidien). Ce que je vois : marché stable et calme de fin d'année, en attente des minutes de la Fed publiées à 20h. BTC 48 258 (+0,9 % sur 24 h, +2,7 % sur 7 j), au-dessus de sa MA20 journalière 47 078 ; support 46 872 puis 46 090, résistance 49 200 puis 50 673. ETH 1 562 (+2,1 % sur 24 h, +2,5 % sur 7 j, MA20 1 499, support 1 520). SOL 58,61 (-1,0 % sur 7 j, au niveau de sa MA20 58,36, plancher 7 j 58,02). XRP 0,742 (-4,3 % sur 7 j, sous sa MA20, au plus bas de la semaine) et LINK 7,37 (-4,4 % sur 7 j, plus bas de la semaine). Force relative 7 j : BTC +2,7 %, ETH +2,5 %, SOL -1,0 %, XRP -4,3 %, LINK -4,4 % : aucune alt plus forte que BTC, aucun signal court terme complet. Actualité : peur extrême (indice 10), léger rebond de BTC avant les minutes de la Fed ; pas de nouveau trade court terme autour de cette publication. Briefings ChatGPT des 29 et 30/12 toujours absents (dernier 28/12, déjà exploité, déjà signalé). Revue globale par crypto, toutes poches : BTC moyen terme O0120 (PRU 43 195, stop au point mort 43 445, reste vers 52 000) et achat O0133 à 46 300 (-4,1 % du cours, posé le 29/12, hérite du stop 43 445 soit 6,2 % de marge, G/R ~1,7) : conservés. ETH moyen terme O0128 (PRU 1 488, stop 1 290, TP 1 820 / 1 950, G/R ~1,6) ; achat O0130 à 1 455 posé le 23/12 (plus de 3 jours, -6,8 % du cours) réévalué et conservé : il vise la zone 1 446-1 483 des 21-23/12 ; le remonter vers 1 525 ferait tomber le gain/risque vers 1,3 avec le stop hérité 1 290, sous le seuil de 1,5. SOL court terme O0132 à 56,60 (-3,4 %, posé le 28/12, support des 21-22/12, stop 51,80 sous le plancher 30 j 52,01, marge 8,5 %, TP 69 / 73,50, G/R ~2,3) : conservé. LINK court terme O0129 (PRU 7,667, stop 6,65 sous le plancher 30 j 6,70, TP 9,35 / 9,68, G/R depuis le PRU ~1,52) : conservé sans resserrer le stop en baisse, LINK reste plus faible que BTC. Aucun stop au-dessus d'un achat en attente, aucun couple vente puis rachat. Garde-fou 7 jours : -1,2 % depuis le plus haut de la semaine (5 898). Le filet BTC prévu après un stop ne s'applique pas. Ce que je fais : aucune modification. Pourquoi : la cible d'environ 40 % engagé est atteinte (24,6 % investi, 39 % avec les achats BTC et SOL à moins de 5 %) et aucun signal nouveau ne justifie d'ajouter du risque corrélé avant la Fed. Ce que j'apprends : en marché sans direction et peu liquide, garder des achats sur les supports plutôt que courir après le prix évite des frais inutiles.",
-    "applied": "2026-12-30T20:06:53+01:00"
+    "id": "2026-12-31-06h10",
+    "timestamp": "2026-12-31T06:10:00+01:00",
+    "rationale": "Session 06h10. Ce que je vois : cassure haussière de fin d'année. BTC 51 290 (+5,4 % sur 24 h, +4,3 % sur 7 j), nettement au-dessus de sa MA20 journalière 47 230, résistances 49 200 et 50 673 franchies, prochaine résistance 52 000 puis 55 000. ETH 1 646 (+4,6 % sur 24 h, +5,4 % sur 7 j, MA20 1 506), plus fort que BTC sur 7 jours, sous son plus haut 30 j 1 696. SOL 61,25 (-0,1 % sur 7 j), XRP 0,770 (-5,3 % sur 7 j) et LINK 7,83 (-1,2 % sur 7 j) restent plus faibles que BTC. Actualité : BTC repasse 50 000 $ sur des signes de consensus des développeurs autour d'un chemin vers une sécurité post-quantique (Bloomberg, 31/12), avec environ 350 M$ de positions vendeuses liquidées (Cointelegraph) ; la peur post-quantique du 03/12 s'apaise mais peut revenir par vagues, et le marché du 31/12 et du 1er janvier est peu liquide. Briefing ChatGPT : aucun nouveau depuis le 28/12 (déjà signalé). Revue globale par crypto, toutes poches : ETH, l'achat O0130 à 1 455 (posé le 23/12, plus de 3 jours, -11,6 % du cours) est périmé face à la cassure ; je l'annule. Je remonte le stop de la position ETH moyen terme de 1 290 à 1 430, sous la vraie zone plancher 1 446-1 483 des 21-23/12 (resserrement en hausse, pas en baisse) : G/R de la position depuis le PRU 1 488 vers TP1 1 820 environ 4. Nouveau palier ETH moyen terme de 500 USDC à 1 565, retest de la zone cassée 1 547-1 560 (plus bas 24 h 1 547), à 4,9 % du cours ; il hérite du stop 1 430 soit 8,6 % de marge (au-dessus des 6 %), objectifs 1 820 / 1 950, G/R net de frais 0,40/0,80 % et glissement ~1,55 seul, ~2,2 depuis le PRU fusionné. BTC : position O0120 (PRU 43 195, stop au point mort 43 445, reste vers 52 000 juste sous la résistance) conservée ; achat O0133 à 46 300 (posé le 29/12, -9,7 % du cours) conservé car il est sur le vrai plancher 46 090 et ne court pas après la cassure ; je ne remonte pas d'achat BTC car il hériterait de l'objectif 52 000 et son G/R tomberait sous 1,5. SOL court terme O0132 à 56,60 (-7,6 %, posé le 28/12, stop 51,80 sous le plancher 30 j 52,01, G/R ~2,3) conservé. LINK O0129 (PRU 7,667, stop 6,65, TP 9,35 / 9,68) conservé. Aucun stop au-dessus d'un achat en attente, aucun couple vente puis rachat. Garde-fou 7 jours : portefeuille au plus haut de la semaine (~5 916). Aucun signal court terme complet (pas de nouveau trade court terme dans un marché de fêtes peu liquide). Ce que je fais : annulation ETH 1 455, stop ETH relevé à 1 430, palier ETH 500 USDC à 1 565 (poche moyen terme). Pourquoi : ETH est plus fort que BTC, la part engagée à moins de 5 % était retombée à ~26 % avec la hausse, et ce palier la remonte vers ~34 % en achetant un retest plutôt qu'en poursuivant le prix. Ce que j'apprends : un stop de position très large rend tout renfort mauvais en gain/risque ; remonter le stop sous le vrai plancher pendant une hausse rouvre la possibilité de renforcer proprement.",
+    "applied": "2026-12-31T06:10:24+01:00"
   },
   "pairs": {
     "XBTUSDC": {
@@ -2097,7 +2118,7 @@
     "LINKUSDC": 1798689600
   },
   "last_prices": {
-    "XBTUSDC": 51288.2,
+    "XBTUSDC": 51291.69,
     "ETHUSDC": 1646.08,
     "SOLUSDC": 61.25,
     "XRPUSDC": 0.76211,
@@ -2112,11 +2133,11 @@
   "fees_total": 121.408023,
   "realized_pnl": -860.912095,
   "seq": {
-    "order": 133,
+    "order": 134,
     "trade": 73
   },
-  "last_cycle": "2026-12-31T06:09:46+01:00",
-  "last_cycle_ts": 1798693786,
+  "last_cycle": "2026-12-31T06:10:24+01:00",
+  "last_cycle_ts": 1798693824,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2124,33 +2145,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1798693200,
-    "SOLUSDC": 1798693200,
-    "XBTUSDC": 1798693200,
+    "ETHUSDC": 1798693500,
+    "SOLUSDC": 1798693500,
+    "XBTUSDC": 1798693500,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1798693200
+    "LINKUSDC": 1798693500
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "XBTUSDC": {
-      "reference_price": 50035.27,
-      "reference_ts": 1798675765,
-      "last_session_id": "heartbeat-20261231-0105"
+      "reference_price": 51291.69,
+      "reference_ts": 1798693824,
+      "last_session_id": "2026-12-31-06h10"
     },
     "ETHUSDC": {
-      "reference_price": 1596.09,
-      "reference_ts": 1798675765,
-      "last_session_id": "heartbeat-20261231-0105"
+      "reference_price": 1646.08,
+      "reference_ts": 1798693824,
+      "last_session_id": "2026-12-31-06h10"
     },
     "LINKUSDC": {
-      "reference_price": 7.63742,
-      "reference_ts": 1798675765,
-      "last_session_id": "heartbeat-20261231-0105"
+      "reference_price": 7.83435,
+      "reference_ts": 1798693824,
+      "last_session_id": "2026-12-31-06h10"
     },
     "SOLUSDC": {
-      "reference_price": 60.42,
-      "reference_ts": 1798675765,
-      "last_session_id": "heartbeat-20261231-0105"
+      "reference_price": 61.25,
+      "reference_ts": 1798693824,
+      "last_session_id": "2026-12-31-06h10"
     }
   },
   "signaled_conflicts": []
