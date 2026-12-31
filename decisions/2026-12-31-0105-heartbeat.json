@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20261231-0105",
+  "type": "heartbeat",
+  "timestamp": "2026-12-31T01:05:00+01:00",
+  "note": "Session 31/12 01h05 vérifiée, aucune modification : rebond de fin d'année (BTC ~49 960, +3,8 % sur 24 h, au-dessus de la MA20 ; ETH 1 596), mais remonter les achats BTC 46 300 et ETH 1 455 ferait passer le gain/risque sous 1,5 avec les stops hérités, et aucun signal court terme complet (pas de nouveau trade à 1 h du matin en marché de fêtes peu liquide). Achats SOL 56,60, positions BTC, ETH et LINK conservées ; portefeuille ~5 864 USDC, 25 % investi.",
+  "actions": []
+}
