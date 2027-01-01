@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20270101-1210",
+  "type": "heartbeat",
+  "timestamp": "2027-01-01T12:10:00+01:00",
+  "note": "Session vérifiée, aucune modification, portefeuille 5 869,26 USDC. BTC 49 556 (plus bas 24 h 48 807, l'achat 48 800 n'a pas été touché de justesse), ETH 1 616 toujours la plus forte, SOL 60,9, XRP 0,751 et LINK 7,57 plus faibles que BTC sur 7 jours ; aucun signal court terme complet. Revue globale par crypto : BTC moyen terme (stop 43 445, TP 70 000 / 75 000) avec achats 48 800 (marge 11,0 %) et 46 300 (posé le 29/12, gardé sur le plancher 46 090, marge 6,2 %) ; ETH moyen terme (stop 1 430) avec achat 1 565 sur support (marge 8,6 %) ; SOL court terme achat 56,60 (posé le 28/12, -7 % du cours, gardé sur le support 56,45-56,58, stop 51,80 sous le plancher 52,01) ; LINK court terme (stop 6,65, TP 9,35 / 9,68) gardé, à revoir avant la hausse des frais vers le 04/01. Tous gain/risque ≥ 1,5, aucun stop au-dessus d'un achat en attente, garde-fou 7 jours non atteint. Briefing ChatGPT du 01/01 absent (jour férié), dernier du 31/12 déjà exploité.",
+  "actions": []
+}
