@@ -2139,18 +2139,18 @@
     }
   },
   "last_candle": {
-    "XBTUSDC": 1798812000,
-    "ETHUSDC": 1798812000,
-    "SOLUSDC": 1798812000,
+    "XBTUSDC": 1798815600,
+    "ETHUSDC": 1798815600,
+    "SOLUSDC": 1798815600,
     "XRPUSDC": 1796997600,
-    "LINKUSDC": 1798812000
+    "LINKUSDC": 1798815600
   },
   "last_prices": {
-    "XBTUSDC": 49032.87,
-    "ETHUSDC": 1614.37,
-    "SOLUSDC": 60.53,
+    "XBTUSDC": 49037.31,
+    "ETHUSDC": 1616.53,
+    "SOLUSDC": 60.51,
     "XRPUSDC": 0.76211,
-    "LINKUSDC": 7.4561
+    "LINKUSDC": 7.51597
   },
   "benchmark": {
     "pair": "XBTUSDC",
@@ -2164,8 +2164,8 @@
     "order": 137,
     "trade": 74
   },
-  "last_cycle": "2027-01-01T16:14:09+01:00",
-  "last_cycle_ts": 1798816449,
+  "last_cycle": "2027-01-01T17:07:04+01:00",
+  "last_cycle_ts": 1798819624,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2173,33 +2173,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1798815900,
-    "SOLUSDC": 1798815900,
-    "XBTUSDC": 1798815900,
+    "ETHUSDC": 1798819200,
+    "SOLUSDC": 1798819200,
+    "XBTUSDC": 1798819200,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1798815900
+    "LINKUSDC": 1798819200
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "XBTUSDC": {
-      "reference_price": 49569.61,
-      "reference_ts": 1798801932,
-      "last_session_id": "heartbeat-20270101-1210"
+      "reference_price": 49037.31,
+      "reference_ts": 1798819624,
+      "last_session_id": "heartbeat-20270101-1705"
     },
     "ETHUSDC": {
-      "reference_price": 1618.97,
-      "reference_ts": 1798801932,
-      "last_session_id": "heartbeat-20270101-1210"
+      "reference_price": 1616.53,
+      "reference_ts": 1798819624,
+      "last_session_id": "heartbeat-20270101-1705"
     },
     "LINKUSDC": {
-      "reference_price": 7.57311,
-      "reference_ts": 1798801932,
-      "last_session_id": "heartbeat-20270101-1210"
+      "reference_price": 7.51597,
+      "reference_ts": 1798819624,
+      "last_session_id": "heartbeat-20270101-1705"
     },
     "SOLUSDC": {
-      "reference_price": 60.92,
-      "reference_ts": 1798801932,
-      "last_session_id": "heartbeat-20270101-1210"
+      "reference_price": 60.51,
+      "reference_ts": 1798819624,
+      "last_session_id": "heartbeat-20270101-1705"
     }
   },
   "signaled_conflicts": []
