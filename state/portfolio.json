@@ -2147,11 +2147,11 @@
     "LINKUSDC": 1798833600
   },
   "last_prices": {
-    "XBTUSDC": 48344.72,
-    "ETHUSDC": 1585.51,
-    "SOLUSDC": 59.87,
+    "XBTUSDC": 48324.64,
+    "ETHUSDC": 1585.85,
+    "SOLUSDC": 59.76,
     "XRPUSDC": 0.76211,
-    "LINKUSDC": 7.37797
+    "LINKUSDC": 7.38018
   },
   "benchmark": {
     "pair": "XBTUSDC",
@@ -2165,8 +2165,8 @@
     "order": 137,
     "trade": 74
   },
-  "last_cycle": "2027-01-01T22:09:23+01:00",
-  "last_cycle_ts": 1798837763,
+  "last_cycle": "2027-01-01T22:11:12+01:00",
+  "last_cycle_ts": 1798837872,
   "last_cycle_errors": [],
   "fees": {
     "maker": 0.0022,
@@ -2174,33 +2174,33 @@
     "slippage": 0.001
   },
   "last_m5": {
-    "ETHUSDC": 1798837200,
-    "SOLUSDC": 1798837200,
-    "XBTUSDC": 1798837200,
+    "ETHUSDC": 1798837500,
+    "SOLUSDC": 1798837500,
+    "XBTUSDC": 1798837500,
     "XRPUSDC": 1797001200,
-    "LINKUSDC": 1798837200
+    "LINKUSDC": 1798837500
   },
   "engine_version": "0.2.3",
   "price_move_watch": {
     "XBTUSDC": {
-      "reference_price": 49037.31,
-      "reference_ts": 1798819624,
-      "last_session_id": "heartbeat-20270101-1705"
+      "reference_price": 48324.64,
+      "reference_ts": 1798837872,
+      "last_session_id": "2027-01-01-22h10"
     },
     "ETHUSDC": {
-      "reference_price": 1616.53,
-      "reference_ts": 1798819624,
-      "last_session_id": "heartbeat-20270101-1705"
+      "reference_price": 1585.85,
+      "reference_ts": 1798837872,
+      "last_session_id": "2027-01-01-22h10"
     },
     "LINKUSDC": {
-      "reference_price": 7.51597,
-      "reference_ts": 1798819624,
-      "last_session_id": "heartbeat-20270101-1705"
+      "reference_price": 7.38018,
+      "reference_ts": 1798837872,
+      "last_session_id": "2027-01-01-22h10"
     },
     "SOLUSDC": {
-      "reference_price": 60.51,
-      "reference_ts": 1798819624,
-      "last_session_id": "heartbeat-20270101-1705"
+      "reference_price": 59.76,
+      "reference_ts": 1798837872,
+      "last_session_id": "2027-01-01-22h10"
     }
   },
   "signaled_conflicts": []
