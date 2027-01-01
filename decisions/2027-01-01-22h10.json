@@ -1,0 +1,11 @@
+{
+  "id": "2027-01-01-22h10",
+  "timestamp": "2027-01-01T22:10:00+01:00",
+  "rationale": "Session 22h10 (bilan quotidien). Ce que je vois : marché calme de jour férié. BTC 48 763, revenu sur le bas de la mèche de 15h30 (plus bas 24 h 48 628), toujours au-dessus de sa MA20 journalière 47 350 ; ETH 1 600 (+0,7 % sur 7 j) reste la plus forte, SOL 60,33 (-1,7 %), LINK 7,46 (-6,2 %) et XRP 0,747 (-8,7 %, sous sa MA20) plus faibles que BTC (-2,2 %). Actualité : BTC entre en 2027 sous 50 000 après un pic à 51 691, freiné par la hausse des rendements et du pétrole (revues de presse du 01/01) ; pas d'annonce macro majeure dans les 24 h, emploi américain le 08/01. Briefing ChatGPT du 01/01 absent (jour férié), dernier du 31/12 déjà exploité. Revue globale par crypto, toutes poches : BTC moyen terme (0,02203 BTC, PRU 45 312, stop 43 445, TP 70 000 / 75 000) avec achat O0133 à 46 300 (posé le 29/12, -5,0 %, gardé juste au-dessus du plancher 46 090, marge 6,2 % au stop hérité) ; ETH moyen terme (stop 1 430, TP 1 820 / 1 950) avec achat O0134 à 1 565 (-2,2 %, support 1 552-1 576, marge 8,6 %, gain/risque 1,69) ; SOL court terme O0132 à 56,60 (posé le 28/12, -6,2 %, gardé sur le support 56,45-56,58, stop 51,80 sous le plancher 52,01, gain/risque ~2,3) ; LINK court terme O0129 (stop 6,65, TP 9,35 / 9,68, gain/risque 1,53) gardé, à revoir avant la hausse des frais vers le 04/01. Aucun stop au-dessus d'un achat en attente, pas de vente puis rachat, garde-fou 7 jours non atteint. Pas de signal court terme complet : pas de nouveau trade. Ce que je fais : rien. Ce que j'apprends : en liquidité de fête, les mèches viennent chercher les ordres posés juste sous le cours puis le prix stagne ; inutile d'en rajouter sans confirmation.",
+  "actions": [
+    {
+      "type": "note",
+      "text": "Mini-bilan 01/01 : 5863.0 USDC (-11.3 % vs -28.6 % BTC gardé, +1144.1 USDC d'avance) ; frais 122.28 USDC (+0.88 aujourd'hui) ; résultat réalisé -831.7 MT (+113.4 latent) / -29.2 CT (-6.7 latent) ; 31.8 % investi (40 % engagé à moins de 5 % avec l'achat ETH 1 565). Achat BTC moyen terme de 400 USDC exécuté à 48 800 à 15h30 ; aucun autre changement."
+    }
+  ]
+}
