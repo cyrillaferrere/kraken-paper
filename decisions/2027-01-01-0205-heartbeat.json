@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20270101-0205",
+  "type": "heartbeat",
+  "timestamp": "2027-01-01T02:05:00+01:00",
+  "note": "Session 01/01 02h05 vérifiée : aucun ordre exécuté depuis 21h15 (BTC 49 213, plus bas 24 h 48 807 juste au-dessus de l'achat 48 800), ordres toujours cohérents et pertinents, aucune modification ; portefeuille ~5 862 USDC. Briefing ChatGPT du jour pas encore déposé.",
+  "actions": []
+}
