@@ -1,0 +1,7 @@
+{
+  "id": "heartbeat-20270102-0310",
+  "type": "heartbeat",
+  "timestamp": "2027-01-02T03:10:00+01:00",
+  "note": "Session 03h10 vérifiée : repli nocturne (BTC 47 180, plus bas 46 360 ; ETH 1 548 après exécution de l'achat 1 565 à 23h09, position 0,654 ETH PRU 1 527, stop 1 430 marge 7,6 %). Ordres gardés : achat BTC 46 300 (-1,9 %, marge 6,2 % au stop hérité 43 445), achat SOL CT 56,60 (-2,7 %, SOL plus forte que BTC sur 7 j), LINK CT stop 6,65 sous le plancher 6,70. Aucune incohérence, pas de signal CT complet, emploi US le 08/01. Briefing ChatGPT absent depuis le 31/12. Valeur 5 774 USDC, ~39 % investi, aucune modification.",
+  "actions": []
+}
